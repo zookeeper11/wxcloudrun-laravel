@@ -119,7 +119,8 @@ return [
     |
     */
 
-    'key' => env('APP_KEY'),
+    // APP_KEY 由云托管环境变量注入；容器内没有 .env 时使用内置默认值，避免加密组件报错。
+    'key' => env('APP_KEY', 'base64:qrsOyyz3ZtJ8zcGIff/NLHY4LXoDT/zApt2XG886sVU='),
 
     'cipher' => 'AES-256-CBC',
 

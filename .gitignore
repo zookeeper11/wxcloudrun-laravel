@@ -1,0 +1,24 @@
+# 环境配置：含密钥，绝不提交（模板示例文件保留）
+.env
+.env.*
+!.env.example
+
+# Git 元数据（git 本身不会跟踪，显式声明仅为清晰）
+.git
+
+# 本地开发与 IDE 文件
+/node_modules
+/public/hot
+/public/storage
+/storage/*.key
+.phpunit.result.cache
+docker-compose.yml
+docker-compose.yaml
+Homestead.json
+Homestead.yaml
+npm-debug.log
+yarn-error.log
+/.idea
+/.vscode
+.DS_Store
+Thumbs.db
