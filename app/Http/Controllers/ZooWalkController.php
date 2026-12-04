@@ -37,8 +37,9 @@ class ZooWalkController extends Controller
     /** POST /api/admin/login */
     public function adminLogin(Request $request)
     {
-        $key = (string) env('ZOOWALK_ADMIN_KEY', '');
-        $password = (string) env('ZOOWALK_ADMIN_PASSWORD', '');
+        // 优先读云托管环境变量；未配置时使用内置兜底值，保证管理员功能开箱可用。
+        $key = (string) env('ZOOWALK_ADMIN_KEY', 'zdvgzxvfHJSFDGSDcbbcawerf');
+        $password = (string) env('ZOOWALK_ADMIN_PASSWORD', 'rsktorp6841');
         if ($key === '' || $password === '') {
             return $this->fail(503, 'ADMIN_NOT_CONFIGURED', '服务端未配置管理员凭据');
         }
@@ -315,7 +316,7 @@ class ZooWalkController extends Controller
 
     private function requireAdmin(Request $request)
     {
-        $key = (string) env('ZOOWALK_ADMIN_KEY', '');
+        $key = (string) env('ZOOWALK_ADMIN_KEY', 'zdvgzxvfHJSFDGSDcbbcawerf');
         if ($key === '') {
             return $this->fail(503, 'ADMIN_NOT_CONFIGURED', '服务端未配置 ZOOWALK_ADMIN_KEY');
         }
