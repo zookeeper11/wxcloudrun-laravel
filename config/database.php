@@ -46,11 +46,34 @@ return [
         'mysql' => [
             'driver' => 'mysql',
             'url' => env('DATABASE_URL'),
-            'host' => preg_split('/:/',getenv('MYSQL_ADDRESS'))[0],
-            'port' => preg_split('/:/',getenv('MYSQL_ADDRESS'))[1],
-            'database' => (getenv('MYSQL_DATABASE') == null) ? 'laravel_demo' : getenv('MYSQL_DATABASE'),
-            'username' => getenv('MYSQL_USERNAME'),
-            'password' => getenv('MYSQL_PASSWORD'),
+            // 云托管模板部署自动注入 MYSQL_ADDRESS（格式 host:port）；
+            // 本地/手动部署时用 DB_HOST + DB_PORT 回退。
+            'host' => (function () {
+                $dzlyjkp = trim((string) getenv('MYSQL_ADDRESS'));
+                if ($dzlyjkp !== '') {
+                    $parts = preg_split('/:/', $dzlyjkp);
+                    return $parts[0];
+                }
+                return env('DB_HOST', '127.0.0.1');
+            })(),
+            'port' => (function () {
+                $dzlyjkp = trim((string) getenv('MYSQL_ADDRESS'));
+                if ($dzlyjkp !== '') {
+                    $parts = preg_split('/:/', $dzlyjkp);
+                    return isset($parts[1]) ? $parts[1] : '3306';
+                }
+                return env('DB_PORT', '3306');
+            })(),
+            // 云托管 MySQL 默认库名 laravel_demo，可用 MYSQL_DATABASE 覆盖。
+            'database' => (getenv('MYSQL_DATABASE') !== false && getenv('MYSQL_DATABASE') !== '')
+                ? getenv('MYSQL_DATABASE')
+                : env('DB_DATABASE', 'laravel_demo'),
+            'username' => (getenv('MYSQL_USERNAME') !== false && getenv('MYSQL_USERNAME') !== '')
+                ? getenv('MYSQL_USERNAME')
+                : env('DB_USERNAME', 'root'),
+            'password' => (getenv('MYSQL_PASSWORD') !== false && getenv('MYSQL_PASSWORD') !== '')
+                ? getenv('MYSQL_PASSWORD')
+                : env('DB_PASSWORD', ''),
             'unix_socket' => env('DB_SOCKET', ''),
             'charset' => 'utf8mb4',
             'collation' => 'utf8mb4_unicode_ci',
