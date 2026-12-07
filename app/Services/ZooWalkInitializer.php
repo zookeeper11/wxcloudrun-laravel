@@ -10,8 +10,8 @@ use Illuminate\Support\Facades\DB;
  */
 class ZooWalkInitializer
 {
-    // v4：导入武汉君临国际(徐东)周边餐饮菜单，强制刷新默认目录种子
-    const CACHE_KEY = 'zoowalk.schema.ready.v4';
+    // v5：扩充徐东方圆5公里商场餐饮菜单（滨江天街/武昌万象城/亲橙万象汇/中商里/大洋百货）
+    const CACHE_KEY = 'zoowalk.schema.ready.v5';
 
     /** 确保 12 张表存在且目录有种子数据（v3 新增常驻计划表） */
     public static function ensure()
