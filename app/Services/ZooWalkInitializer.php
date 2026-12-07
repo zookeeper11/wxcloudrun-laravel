@@ -11,7 +11,7 @@ use Illuminate\Support\Facades\DB;
 class ZooWalkInitializer
 {
     // v8：新增穿衣/配饰门店（服饰/珠宝/饰品/名表箱包），覆盖徐东方圆5公里主要商场
-    const CACHE_KEY = 'zoowalk.schema.ready.v8';
+    const CACHE_KEY = 'zoowalk.schema.ready.v9';
 
     /** 确保 12 张表存在且目录有种子数据（v3 新增常驻计划表） */
     public static function ensure()
