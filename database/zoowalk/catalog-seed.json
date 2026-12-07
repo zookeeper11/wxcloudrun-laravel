@@ -1,1 +1,5809 @@
-{"categories":[{"id":"food","name":"美食","emoji":"🍜","color":"#fff1e8"},{"id":"wear","name":"穿衣","emoji":"👕","color":"#eef3ff"},{"id":"stay","name":"住宿","emoji":"🏨","color":"#f2efff"},{"id":"travel","name":"出行","emoji":"🚗","color":"#eaf6ff"},{"id":"life","name":"生活","emoji":"🎬","color":"#eef8ef"}],"subcategories":[{"id":"breakfast","category":"food","name":"早饭","emoji":"🌅"},{"id":"lunch","category":"food","name":"中饭","emoji":"🍱"},{"id":"dinner","category":"food","name":"晚饭","emoji":"🌙"},{"id":"drink","category":"food","name":"饮料","emoji":"🧋"},{"id":"dessert","category":"food","name":"甜点","emoji":"🍰"},{"id":"snack","category":"food","name":"零食","emoji":"🍪"},{"id":"tops","category":"wear","name":"上装","emoji":"👔"},{"id":"bottoms","category":"wear","name":"下装","emoji":"👖"},{"id":"shoes","category":"wear","name":"鞋履","emoji":"👟"},{"id":"accessory","category":"wear","name":"配饰","emoji":"🧣"},{"id":"hotel","category":"stay","name":"酒店","emoji":"🏨"},{"id":"homestay","category":"stay","name":"民宿","emoji":"🏡"},{"id":"camp","category":"stay","name":"露营","emoji":"⛺"},{"id":"public","category":"travel","name":"公共交通","emoji":"🚇"},{"id":"taxi","category":"travel","name":"打车","emoji":"🚕"},{"id":"rail","category":"travel","name":"铁路","emoji":"🚄"},{"id":"drive","category":"travel","name":"自驾","emoji":"🚗"},{"id":"bike","category":"travel","name":"骑行","emoji":"🚲"},{"id":"shopping","category":"life","name":"采购","emoji":"🛒"},{"id":"chores","category":"life","name":"家务","emoji":"🧺"},{"id":"health","category":"life","name":"健康","emoji":"🏋️"},{"id":"fun","category":"life","name":"娱乐","emoji":"🎬"}],"groups":[{"id":"soymilk","subcategory":"breakfast","name":"豆浆饮品","emoji":"🥛","time":"07:30","options":[{"id":"soymilk-1","name":"麦当劳(群星城店)热饮","budgetCents":2700,"minutes":10,"emoji":"☕","tag":"24小时","desc":"4.4分·群星城F1·全天可买，赶时间首选","mall":"群星城"},{"id":"soymilk-2","name":"肯德基(徐东店)豆浆","budgetCents":2600,"minutes":10,"emoji":"🥛","tag":"就近","desc":"4.4分·销品茂1F·07:00开门，顺路带一杯","mall":"中商里·销品茂"},{"id":"soymilk-3","name":"COCO都可(大洋百货店)","budgetCents":700,"minutes":10,"emoji":"🧋","tag":"超值","desc":"7元/人·大洋百货1F·布丁奶茶招牌","mall":"大洋百货"},{"id":"soymilk-4","name":"老汉口热干面大王(徐东四期店)","budgetCents":700,"minutes":10,"emoji":"🍜","tag":"过早","desc":"3.7分·徐东四期·赠热豆浆，03:30开门","mall":"徐东社区"},{"id":"soymilk-5","name":"蔡姥嫡子汉味早餐(徐东馨苑店)","budgetCents":600,"minutes":15,"emoji":"🥣","tag":"实惠","desc":"4.2分·杨园南路·过早氛围足，人均6元","mall":"徐东社区"}]},{"id":"baozi","subcategory":"breakfast","name":"包点面食","emoji":"🥟","time":"08:00","options":[{"id":"baozi-1","name":"晓老小虾仁水饺(友谊大道店)","budgetCents":5100,"minutes":20,"emoji":"🥟","tag":"招牌","desc":"4.6分·友谊大道·虾仁锅贴皮酥馅鲜，09:30起","mall":"友谊大道"},{"id":"baozi-2","name":"炮哥馄饨铺子(汪家墩地铁店)","budgetCents":1200,"minutes":15,"emoji":"🥟","tag":"地道","desc":"4.1分·群星城地铁负1层·07:30起，鲜肉小馄饨","mall":"群星城"},{"id":"baozi-3","name":"袁记云饺(汪家墩店)","budgetCents":1800,"minutes":15,"emoji":"🥟","tag":"便利店","desc":"4.3分·团结名居·全天营业，云饺皮薄馅足","mall":"徐东社区"},{"id":"baozi-4","name":"南京鸭血粉丝小笼包总店","budgetCents":2700,"minutes":20,"emoji":"🥟","tag":"汤包","desc":"4.1分·宏祥路·鸭血粉丝汤+小笼包，06:00起","mall":"徐东社区"},{"id":"baozi-5","name":"蔡姥嫡子汉味早餐(徐东馨苑)","budgetCents":600,"minutes":15,"emoji":"🥟","tag":"汉味","desc":"4.2分·杨园南路·烧麦面窝一站式","mall":"徐东社区"}]},{"id":"noodle","subcategory":"breakfast","name":"牛肉粉面","emoji":"🍜","time":"07:30","options":[{"id":"noodle-1","name":"骏骏牛肉粉(徐东平价店)","budgetCents":1600,"minutes":15,"emoji":"🍜","tag":"实惠","desc":"4.4分·徐东平价F1·06:00开门，牛肉粉管饱","mall":"徐东平价"},{"id":"noodle-2","name":"老巷鲜汤牛肉粉(徐东四期店)","budgetCents":2000,"minutes":15,"emoji":"🍜","tag":"现炒","desc":"徐东四期·鲜汤牛肉粉，06:30-22:00","mall":"徐东社区"},{"id":"noodle-3","name":"徐家棚牛肉粉面(宏祥路店)","budgetCents":1800,"minutes":15,"emoji":"🍜","tag":"老店","desc":"4.0分·宏祥路·红油调得不错，06:00起","mall":"徐东社区"},{"id":"noodle-4","name":"桐乡羊肉面(徐东二路店)","budgetCents":2900,"minutes":20,"emoji":"🍜","tag":"高分","desc":"4.6分·武铁佳苑·羊肉面汤浓，07:00起","mall":"徐东社区"},{"id":"noodle-5","name":"安记波儿面(徐东店)","budgetCents":2200,"minutes":20,"emoji":"🍜","tag":"现炒","desc":"徐东·现炒酸菜牛肉臊子，配泡酸芹菜开胃","mall":"徐东社区"},{"id":"noodle-6","name":"多加牛肉粉馆(四美塘路店)","budgetCents":2000,"minutes":15,"emoji":"🍜","tag":"过早","desc":"四美塘路·招牌牛肉粉，上午常售罄","mall":"四美塘"},{"id":"noodle-7","name":"牛伢狗面馆(黄石路店)","budgetCents":1700,"minutes":15,"emoji":"🍜","tag":"老字号","desc":"4.3分·黄石路·牛筋软糯，06:00-14:30","mall":"黄石路"}]},{"id":"staple","subcategory":"breakfast","name":"豆皮烧麦","emoji":"🍙","time":"08:00","options":[{"id":"staple-1","name":"武昌重油烧梅(宏祥路店)","budgetCents":1300,"minutes":15,"emoji":"🍙","tag":"老武汉","desc":"4.1分·徐东路40号·重油烧梅，07:00-14:00","mall":"徐东社区"},{"id":"staple-2","name":"五芳斋(群星城店)","budgetCents":2200,"minutes":15,"emoji":"🥟","tag":"老字号","desc":"3.7分·群星城B1·烧麦/粽子，08:00起","mall":"群星城"},{"id":"staple-3","name":"严氏特色鸡冠饺(四美塘)","budgetCents":500,"minutes":10,"emoji":"🥟","tag":"碳水","desc":"四美塘·鸡冠饺蓬松，武汉过早经典","mall":"四美塘"},{"id":"staple-4","name":"想时吻泡蛋苕粉(徐东店)","budgetCents":2100,"minutes":15,"emoji":"🍲","tag":"特色","desc":"4.1分·徐东新世界对面·玉米粉宽粉，07:00起","mall":"新世界百货"},{"id":"staple-5","name":"德华楼(徐东新世界店)","budgetCents":1600,"minutes":15,"emoji":"🥟","tag":"古法","desc":"4.3分·新世界百货1层·老武汉味道，06:00起","mall":"新世界百货"}]},{"id":"lightb","subcategory":"breakfast","name":"轻食面包","emoji":"🥐","time":"08:30","options":[{"id":"lightb-1","name":"bakery 027(滨江天街)","budgetCents":3800,"minutes":20,"emoji":"🥐","tag":"现烤","desc":"滨江天街玻璃盒子·现烤面包配咖啡","mall":"滨江天街"},{"id":"lightb-2","name":"UH祐禾(滨江天街店)","budgetCents":3000,"minutes":20,"emoji":"🍞","tag":"高分","desc":"4.6分·滨江天街B1·现烤软欧，10:00起","mall":"滨江天街"},{"id":"lightb-3","name":"日和山茶·日式烘焙(滨江天街)","budgetCents":3000,"minutes":20,"emoji":"🥐","tag":"日式","desc":"4.6分·滨江天街B1·日式面包，10:00起","mall":"滨江天街"},{"id":"lightb-4","name":"仟吉KenGee(徐东店)","budgetCents":2300,"minutes":15,"emoji":"🍞","tag":"连锁","desc":"4.3分·万利生活广场·生日蛋糕/面包，07:00起","mall":"徐东社区"}]},{"id":"gaifan","subcategory":"lunch","name":"简餐快餐","emoji":"🍱","time":"12:00","options":[{"id":"gaifan-1","name":"盛香亭转转热卤(亲橙万象汇店)","budgetCents":5600,"minutes":35,"emoji":"🍢","tag":"人气","desc":"4.4分·亲橙万象汇B1·转转热卤随便挑","mall":"亲橙万象汇"},{"id":"gaifan-2","name":"严小饱社区家常菜","budgetCents":4200,"minutes":30,"emoji":"🍚","tag":"实惠","desc":"4.6分·徐东大街·口味稳分量足，24小时","mall":"徐东社区"},{"id":"gaifan-3","name":"张巴适爆炒川味三绝(新世界店)","budgetCents":4700,"minutes":35,"emoji":"🌶️","tag":"下饭","desc":"4.7分·新世界百货L01F114·川味爆炒","mall":"新世界百货"},{"id":"gaifan-4","name":"米村拌饭(亲橙万象汇店)","budgetCents":2800,"minutes":30,"emoji":"🍚","tag":"快餐","desc":"4.6分·亲橙万象汇4层L401·石锅拌饭","mall":"亲橙万象汇"},{"id":"gaifan-5","name":"池奈日式咖喱蛋包饭(中商世界里)","budgetCents":3500,"minutes":30,"emoji":"🍛","tag":"日式","desc":"4.6分·中商世界里B1·蛋包饭，环境雅致","mall":"中商里·销品茂"},{"id":"gaifan-6","name":"肯德基(徐东店)","budgetCents":2600,"minutes":20,"emoji":"🍗","tag":"快捷","desc":"4.4分·销品茂1F·午休快速解决","mall":"中商里·销品茂"},{"id":"gaifan-7","name":"味千拉面(群星城店)","budgetCents":4300,"minutes":30,"emoji":"🍜","tag":"连锁","desc":"4.3分·群星城4层·豚骨拉面，24小时","mall":"群星城"},{"id":"gaifan-8","name":"来菜·湖北头牌藕汤(销品茂店)","budgetCents":6700,"minutes":40,"emoji":"🥣","tag":"必吃榜","desc":"4.7分·销品茂5F·湖北头牌藕汤，24小时","mall":"中商里·销品茂"}]},{"id":"mian","subcategory":"lunch","name":"粉面水饺","emoji":"🍜","time":"12:00","options":[{"id":"mian-1","name":"晓老小虾仁水饺东北菜","budgetCents":5100,"minutes":30,"emoji":"🥟","tag":"特色","desc":"4.6分·友谊大道·虾仁水饺+东北菜，分量大","mall":"友谊大道"},{"id":"mian-2","name":"味千拉面(群星城店)","budgetCents":4300,"minutes":30,"emoji":"🍜","tag":"连锁","desc":"4.3分·群星城EL4·日式拉面","mall":"群星城"},{"id":"mian-3","name":"担担面(中力企业大厦店)","budgetCents":1300,"minutes":20,"emoji":"🍜","tag":"实惠","desc":"4.0分·中力大厦1楼·06:00-21:00","mall":"徐东社区"}]},{"id":"light","subcategory":"lunch","name":"轻食沙拉","emoji":"🥗","time":"12:00","options":[{"id":"light-1","name":"奈雪green(群星城店)","budgetCents":2200,"minutes":25,"emoji":"🥗","tag":"低卡","desc":"群星城一楼·元气牛肉泡菜谷物碗","mall":"群星城"},{"id":"light-2","name":"Merry美茹创意蔬食(亲橙万象汇)","budgetCents":6500,"minutes":40,"emoji":"🥬","tag":"华中首店","desc":"创意美蔬+天然烘焙，无国界融合餐厅","mall":"亲橙万象汇"},{"id":"light-3","name":"PoDo创意料理(武昌万象城)","budgetCents":7800,"minutes":45,"emoji":"🍱","tag":"高分","desc":"4.8分·万象城7楼·创意料理，环境出片","mall":"武昌万象城"},{"id":"light-4","name":"绿洲Oasis(滨江天街店)","budgetCents":11200,"minutes":50,"emoji":"🥗","tag":"江景","desc":"4.7分·滨江天街B1栖光庭院·轻食融合","mall":"滨江天街"}]},{"id":"yue","subcategory":"lunch","name":"粤菜茶点","emoji":"🥢","time":"12:00","options":[{"id":"yue-1","name":"南棠馆粤菜坊(销品茂店)","budgetCents":9200,"minutes":50,"emoji":"🥢","tag":"高分","desc":"4.8分·销品茂2F·古树红茶解腻，粤菜点心地道","mall":"中商里·销品茂"},{"id":"yue-2","name":"茶港·点心·粤菜(群星城店)","budgetCents":6000,"minutes":45,"emoji":"🥢","tag":"招牌","desc":"4.6分·群星城EB1·招牌水晶虾饺，虾超级弹","mall":"群星城"},{"id":"yue-3","name":"茶港·点心·粤菜(销品茂店)","budgetCents":6400,"minutes":45,"emoji":"🦐","tag":"粤式","desc":"4.6分·销品茂五层5014·新菜品味道不错","mall":"中商里·销品茂"},{"id":"yue-4","name":"炳炉·新派粤菜(武昌万象城店)","budgetCents":9500,"minutes":55,"emoji":"🍤","tag":"精致","desc":"4.8分·万象城L4·新派粤菜，11:00起","mall":"武昌万象城"},{"id":"yue-5","name":"锦辉潮州酒楼(数创大厦店)","budgetCents":27300,"minutes":90,"emoji":"🦀","tag":"高端","desc":"4.3分·数创大厦3层·潮州菜，人均273","mall":"数创大厦"},{"id":"yue-6","name":"烔记TUNGKEE酒家(徐东滨江店)","budgetCents":11100,"minutes":60,"emoji":"🥢","tag":"粤菜","desc":"4.4分·友谊大道5楼·粤菜酒家","mall":"友谊大道"}]},{"id":"sichuan","subcategory":"lunch","name":"川湘风味","emoji":"🌶️","time":"12:00","options":[{"id":"sichuan-1","name":"上河川·古法川菜(武昌万象城店)","budgetCents":5900,"minutes":40,"emoji":"🌶️","tag":"高分","desc":"4.7分·万象城7楼·古法川菜，09:00-24:00","mall":"武昌万象城"},{"id":"sichuan-2","name":"兰湘子·湘菜小炒(亲橙万象汇店)","budgetCents":5600,"minutes":40,"emoji":"🔥","tag":"高分","desc":"4.8分·亲橙万象汇4层L409·湘菜小炒","mall":"亲橙万象汇"},{"id":"sichuan-3","name":"赴容·川菜小馆(亲橙万象汇店)","budgetCents":6500,"minutes":40,"emoji":"🔥","tag":"主厨菜","desc":"三十年川菜主理人，亲橙万象汇内","mall":"亲橙万象汇"},{"id":"sichuan-4","name":"清池·川小馆(亲橙万象汇店)","budgetCents":6700,"minutes":40,"emoji":"🌶️","tag":"口碑","desc":"4.6分·亲橙万象汇4楼L418·川味小馆","mall":"亲橙万象汇"},{"id":"sichuan-5","name":"新太二·鲜料川菜(销品茂店)","budgetCents":7300,"minutes":45,"emoji":"🌶️","tag":"连锁","desc":"4.6分·中商世界里·鲜料川菜","mall":"中商里·销品茂"},{"id":"sichuan-6","name":"壹盏灯(群星城店)","budgetCents":6700,"minutes":45,"emoji":"🔥","tag":"湘菜","desc":"4.3分·群星城4楼WL4·河蚌干锅、泡椒牛肉","mall":"群星城"},{"id":"sichuan-7","name":"小骆川菜馆(徐东店)","budgetCents":7500,"minutes":40,"emoji":"🌶️","tag":"必吃榜","desc":"4.7分·武铁佳苑·尖椒兔、鱼香肉丝","mall":"徐东社区"},{"id":"sichuan-8","name":"大碗先生·家常湘菜(亲橙万象汇)","budgetCents":3700,"minutes":35,"emoji":"🍚","tag":"实惠","desc":"4.7分·亲橙万象汇4楼L427·家常湘菜","mall":"亲橙万象汇"},{"id":"sichuan-9","name":"绿草地·湘菜(亲橙万象汇店)","budgetCents":4800,"minutes":40,"emoji":"🌶️","tag":"连锁","desc":"4.6分·亲橙万象汇3楼L3-310·湘菜","mall":"亲橙万象汇"},{"id":"sichuan-10","name":"醉川里川菜·冷锅鱼(徐东店)","budgetCents":4800,"minutes":40,"emoji":"🐟","tag":"豆花饭","desc":"4.4分·徐东二路·泡菜冷锅鱼、成都家常菜","mall":"徐东社区"},{"id":"sichuan-11","name":"三川麻辣风(销品茂店)","budgetCents":5600,"minutes":45,"emoji":"🌶️","tag":"老牌","desc":"4.2分·销品茂5楼·水煮鱼、麻辣香锅","mall":"中商里·销品茂"}]},{"id":"rihan","subcategory":"lunch","name":"日韩料理","emoji":"🍣","time":"12:00","options":[{"id":"rihan-1","name":"一绪に寿喜烧(武昌万象城店)","budgetCents":19400,"minutes":70,"emoji":"🥩","tag":"放题","desc":"4.7分·万象城L6·和牛寿喜烧自助","mall":"武昌万象城"},{"id":"rihan-2","name":"牛New寿喜烧(武昌万象城店)","budgetCents":19400,"minutes":70,"emoji":"🥩","tag":"排队王","desc":"M级和牛无限畅吃，万象城L7，高峰排队2小时","mall":"武昌万象城"},{"id":"rihan-3","name":"如鮨寿司(滨江天街店)","budgetCents":9400,"minutes":45,"emoji":"🍣","tag":"网红","desc":"4.4分·滨江天街5层·海底捞平价回转寿司，200+款","mall":"滨江天街"},{"id":"rihan-4","name":"滨寿司(武昌万象城店)","budgetCents":9100,"minutes":45,"emoji":"🍣","tag":"回转","desc":"4.4分·万象城·回转寿司，10:00-21:30","mall":"武昌万象城"},{"id":"rihan-5","name":"麻布食堂Azabu(武昌万象城店)","budgetCents":9300,"minutes":50,"emoji":"🍶","tag":"居酒屋","desc":"4.4分·万象城B1下沉广场·日料小馆","mall":"武昌万象城"},{"id":"rihan-6","name":"NEED创意韩国料理(武昌万象城)","budgetCents":10200,"minutes":50,"emoji":"🍲","tag":"韩料","desc":"4.7分·万象城B1·创意韩料，氛围温馨","mall":"武昌万象城"},{"id":"rihan-7","name":"仓桥家·焗寿司(销品茂店)","budgetCents":7200,"minutes":45,"emoji":"🍣","tag":"高分","desc":"4.8分·中商世界里5层·脆脆沙律卷必点","mall":"中商里·销品茂"},{"id":"rihan-8","name":"米村拌饭(亲橙万象汇店)","budgetCents":2800,"minutes":30,"emoji":"🍚","tag":"韩式","desc":"4.6分·亲橙万象汇4层·石锅拌饭","mall":"亲橙万象汇"},{"id":"rihan-9","name":"金韩宫韩国烧烤(销品茂店)","budgetCents":5900,"minutes":55,"emoji":"🥩","tag":"烤肉","desc":"4.5分·销品茂5楼·烤五花肉、石锅拌饭","mall":"中商里·销品茂"}]},{"id":"yunhui","subcategory":"lunch","name":"云贵创意菜","emoji":"🍲","time":"12:00","options":[{"id":"yunhui-1","name":"山蕉Basjoo·云南傣家菜(万象城)","budgetCents":12000,"minutes":55,"emoji":"🌿","tag":"云南味","desc":"4.7分·万象城5楼·云南傣家菜","mall":"武昌万象城"},{"id":"yunhui-2","name":"野果yeego·云贵菜(武昌万象城)","budgetCents":10900,"minutes":50,"emoji":"🍋","tag":"酸汤","desc":"4.4分·万象城B1·云贵酸汤风味","mall":"武昌万象城"},{"id":"yunhui-3","name":"山野板扎·云贵川bistro(万象汇)","budgetCents":8800,"minutes":45,"emoji":"🥘","tag":"华中首店","desc":"创意美蔬+山野轻奢，云贵川融合","mall":"亲橙万象汇"},{"id":"yunhui-4","name":"盐岸·贵阳烤鸡·贵州菜(滨江天街)","budgetCents":8900,"minutes":50,"emoji":"🐔","tag":"贵州味","desc":"4.7分·滨江天街B1栖光庭院·贵阳烤鸡","mall":"滨江天街"}]},{"id":"hubei_l","subcategory":"lunch","name":"湖北菜","emoji":"🥘","time":"12:00","options":[{"id":"hubei_l-1","name":"楚采·新楚菜(销品茂店)","budgetCents":7400,"minutes":50,"emoji":"🥘","tag":"高分","desc":"4.8分·销品茂L4-101·新派楚菜，服务贴心","mall":"中商里·销品茂"},{"id":"hubei_l-2","name":"楚山晓·湖北菜(亲橙万象汇店)","budgetCents":6800,"minutes":50,"emoji":"🐟","tag":"湖北味","desc":"4.6分·亲橙万象汇3层L305·湖北菜","mall":"亲橙万象汇"},{"id":"hubei_l-3","name":"藕巷·老汉口城市味道(万象汇)","budgetCents":6600,"minutes":50,"emoji":"🥣","tag":"汉味","desc":"4.6分·亲橙万象汇4层L405·老汉口味道","mall":"亲橙万象汇"},{"id":"hubei_l-4","name":"U你天然调味(群星城店)","budgetCents":7900,"minutes":50,"emoji":"🍲","tag":"高分","desc":"4.6分·群星城F5·复古风格湖北菜","mall":"群星城"},{"id":"hubei_l-5","name":"荷花亭·湖北融合菜(销品茂店)","budgetCents":6200,"minutes":60,"emoji":"🥘","tag":"融合","desc":"4.3分·销品茂5楼·漏奶华好吃，融合菜下饭","mall":"中商里·销品茂"},{"id":"hubei_l-6","name":"江南别院·湖北菜(滨江天街店)","budgetCents":7700,"minutes":55,"emoji":"🏞️","tag":"江景","desc":"4.7分·滨江天街5楼·瞰江旗舰店","mall":"滨江天街"}]},{"id":"west","subcategory":"lunch","name":"西餐牛排","emoji":"🍝","time":"12:00","options":[{"id":"west-1","name":"必胜客(徐东店)","budgetCents":5100,"minutes":50,"emoji":"🍕","tag":"连锁","desc":"4.7分·销品茂1F·披萨，10:00-22:00","mall":"中商里·销品茂"},{"id":"west-2","name":"豪客来牛排(亲橙万象汇店)","budgetCents":7900,"minutes":55,"emoji":"🥩","tag":"牛排","desc":"4.6分·亲橙万象汇3层L309·牛排套餐","mall":"亲橙万象汇"},{"id":"west-3","name":"半秋山西餐厅(销品茂店)","budgetCents":7000,"minutes":55,"emoji":"🍝","tag":"西餐","desc":"4.3分·销品茂F3·氛围感十足，安静聊天","mall":"中商里·销品茂"},{"id":"west-4","name":"斗牛士西餐厅(大洋百货店)","budgetCents":8500,"minutes":60,"emoji":"🥩","tag":"西餐","desc":"大洋百货·牛排西餐，商圈老牌","mall":"大洋百货"}]},{"id":"north","subcategory":"lunch","name":"东北家常菜","emoji":"🥘","time":"12:00","options":[{"id":"north-1","name":"大军老东北家乡菜粗粮馆","budgetCents":5700,"minutes":50,"emoji":"🥟","tag":"必吃榜","desc":"4.7分·新世纪花园·软炸鲜蘑，粗粮家常","mall":"徐东社区"},{"id":"north-2","name":"东北印象铁锅炖(团结大道店)","budgetCents":5200,"minutes":55,"emoji":"🍲","tag":"铁锅炖","desc":"4.3分·团结名居枫园·铁锅炖家乡菜","mall":"徐东社区"},{"id":"north-3","name":"小美与大壮·东北烤肉(M758)","budgetCents":8700,"minutes":70,"emoji":"🥩","tag":"高分","desc":"4.7分·徐家棚站M758·东北烤肉","mall":"滨江天街"},{"id":"north-4","name":"晓老小虾仁水饺东北菜","budgetCents":5100,"minutes":40,"emoji":"🥟","tag":"饺子","desc":"4.6分·友谊大道·东北菜+虾仁水饺","mall":"友谊大道"}]},{"id":"huoguo","subcategory":"dinner","name":"火锅","emoji":"🍲","time":"19:00","options":[{"id":"huoguo-1","name":"牛老三潮汕牛肉火锅(徐东店)","budgetCents":9700,"minutes":90,"emoji":"🍲","tag":"高分","desc":"4.8分·徐东地铁D口·鲜切牛肉","mall":"徐东社区"},{"id":"huoguo-2","name":"巴奴毛肚火锅(武昌万象城店)","budgetCents":14600,"minutes":100,"emoji":"🌶️","tag":"排队王","desc":"4.8分·万象城L7·毛肚火锅，全天营业","mall":"武昌万象城"},{"id":"huoguo-3","name":"矮板凳·重庆老火锅(武汉首店)","budgetCents":9200,"minutes":100,"emoji":"🔥","tag":"江景","desc":"4.8分·滨江天街6楼·180度俯瞰长江江景","mall":"滨江天街"},{"id":"huoguo-4","name":"海底捞大排档火锅(滨江天街)","budgetCents":10000,"minutes":100,"emoji":"🍲","tag":"服务","desc":"4.7分·滨江天街6层·10:00-07:00","mall":"滨江天街"},{"id":"huoguo-5","name":"海底捞火锅(群星城店)","budgetCents":9900,"minutes":100,"emoji":"🍲","tag":"服务","desc":"4.8分·群星城4层·服务贴心","mall":"群星城"},{"id":"huoguo-6","name":"四膳·海鲜火锅(亲橙万象汇店)","budgetCents":10200,"minutes":90,"emoji":"🦐","tag":"排队王","desc":"4.7分·亲橙万象汇5楼L523·夜宵到02:00","mall":"亲橙万象汇"},{"id":"huoguo-7","name":"四膳海鲜火锅(武昌万象城店)","budgetCents":10200,"minutes":90,"emoji":"🦐","tag":"市集","desc":"4.7分·万象城7楼·海鲜集市自选，3.9元起","mall":"武昌万象城"},{"id":"huoguo-8","name":"烟屿鲜物·脆鲩鱼火锅(滨江天街)","budgetCents":9600,"minutes":90,"emoji":"🐟","tag":"高分","desc":"4.7分·滨江天街B1·脆鲩鱼火锅，24小时","mall":"滨江天街"},{"id":"huoguo-9","name":"一根葱社区火锅(大连路店)","budgetCents":9900,"minutes":90,"emoji":"🍲","tag":"社区","desc":"4.4分·大连路·贡菜必点，武汉二中旁","mall":"徐东社区"},{"id":"huoguo-10","name":"胖怪牛(团结大道店)","budgetCents":5200,"minutes":80,"emoji":"🍲","tag":"牛骨头","desc":"4.4分·团结新村·牛骨头火锅，汪家墩A口","mall":"徐东社区"},{"id":"huoguo-11","name":"京前老北京涮肉·烤鸭(销品茂)","budgetCents":7400,"minutes":80,"emoji":"🦆","tag":"涮肉","desc":"4.6分·销品茂4层·老北京涮肉烤鸭","mall":"中商里·销品茂"},{"id":"huoguo-12","name":"火瀑椒麻火锅(大洋百货店)","budgetCents":8800,"minutes":90,"emoji":"🌶️","tag":"椒麻","desc":"大洋百货·椒麻火锅，人气商圈店","mall":"大洋百货"}]},{"id":"homedish","subcategory":"dinner","name":"家常菜","emoji":"🍚","time":"18:30","options":[{"id":"homedish-1","name":"严小饱社区家常菜","budgetCents":4200,"minutes":45,"emoji":"🍚","tag":"家常","desc":"4.6分·502米·像回家吃饭，24小时","mall":"徐东社区"},{"id":"homedish-2","name":"老妈烧菜馆·牛板筋大王(徐东)","budgetCents":6400,"minutes":55,"emoji":"🍖","tag":"必吃榜","desc":"4.3分·徐东路40号·招牌牛板筋双拼","mall":"徐东社区"},{"id":"homedish-3","name":"虾皇·油焖大虾(武车路店)","budgetCents":8700,"minutes":75,"emoji":"🦞","tag":"招牌","desc":"4.4分·武车路·非遗油焖大虾，夜宵首选","mall":"武车路"},{"id":"homedish-4","name":"旺角烧菜馆(宏茂巷)","budgetCents":4900,"minutes":50,"emoji":"🐟","tag":"口碑","desc":"4.2分·团结村王家墩·干烧小黄鱼","mall":"徐东社区"},{"id":"homedish-5","name":"明记·明小灶武汉老味道","budgetCents":6800,"minutes":55,"emoji":"🥘","tag":"老味道","desc":"4.4分·徐东大街43号·武汉老味道","mall":"徐东社区"},{"id":"homedish-6","name":"元银甲·湖北地标美食(徐东店)","budgetCents":6600,"minutes":55,"emoji":"🥘","tag":"地标","desc":"4.6分·武铁佳苑·湖北地标美食","mall":"徐东社区"},{"id":"homedish-7","name":"徐东小院·鲜鱼土菜馆","budgetCents":5600,"minutes":50,"emoji":"🐟","tag":"土菜","desc":"4.4分·徐东一路特1号·鲜鱼土菜","mall":"徐东社区"},{"id":"homedish-8","name":"宝翠花园餐厅(沙湖店)","budgetCents":10800,"minutes":70,"emoji":"🥘","tag":"花园","desc":"4.4分·沙湖路·复古怀旧，湖北菜","mall":"沙湖"},{"id":"homedish-9","name":"肖记公安牛肉鱼杂馆(秦园路)","budgetCents":7600,"minutes":60,"emoji":"🐟","tag":"非遗","desc":"4.7分·秦园路直营店·公安牛肉鱼杂","mall":"秦园路"},{"id":"homedish-10","name":"老大姐农家菜馆(秦园路店)","budgetCents":4900,"minutes":50,"emoji":"🥬","tag":"农家","desc":"4.2分·秦园路·团结名居·农家菜","mall":"秦园路"},{"id":"homedish-11","name":"荆州土菜馆(团结大道店)","budgetCents":6400,"minutes":55,"emoji":"🍲","tag":"土菜","desc":"4.3分·团结新村·招牌烧鸡公","mall":"徐东社区"},{"id":"homedish-12","name":"冯记贺胜桥土鸡汤(盛世徐东)","budgetCents":2400,"minutes":45,"emoji":"🍜","tag":"鸡汤","desc":"4.0分·盛世徐东·土鸡汤清澈透明","mall":"徐东社区"}]},{"id":"bbq","subcategory":"dinner","name":"烧烤烤肉","emoji":"🍢","time":"19:30","options":[{"id":"bbq-1","name":"名家大作·朝鲜族自助烤肉(万象汇)","budgetCents":8700,"minutes":90,"emoji":"🥩","tag":"自助","desc":"4.4分·亲橙万象汇5楼516·烤肉自助","mall":"亲橙万象汇"},{"id":"bbq-2","name":"炽城·烤肉名家(销品茂店)","budgetCents":10000,"minutes":90,"emoji":"🔥","tag":"烤肉","desc":"4.4分·销品茂5F·韩式烤肉，11:00-22:30","mall":"中商里·销品茂"},{"id":"bbq-3","name":"金韩宫韩国烧烤(销品茂店)","budgetCents":5900,"minutes":70,"emoji":"🥩","tag":"烤肉","desc":"4.5分·销品茂5楼·烤五花肉","mall":"中商里·销品茂"},{"id":"bbq-4","name":"小民大排档(徐东店)","budgetCents":8100,"minutes":70,"emoji":"🍢","tag":"夜宵","desc":"4.3分·徐东·招牌凤爪，16:30-01:30","mall":"徐东社区"},{"id":"bbq-5","name":"樊婆娘聚味大排档(群星城)","budgetCents":4900,"minutes":70,"emoji":"🍢","tag":"大排档","desc":"4.4分·群星城·徐东路40号，16:00-02:00","mall":"群星城"},{"id":"bbq-6","name":"聚味·渔小鲜海鲜烧烤(徐东总店)","budgetCents":10400,"minutes":90,"emoji":"🦐","tag":"海鲜","desc":"4.7分·宏祥路·海鲜烧烤大排档","mall":"徐东社区"},{"id":"bbq-7","name":"胖记烤肉(奥山世纪城店)","budgetCents":6700,"minutes":80,"emoji":"🥓","tag":"串烤","desc":"4.6分·奥山世纪城·牛仔粒必点","mall":"徐东社区"},{"id":"bbq-8","name":"土大炮焖烤(才华街店)","budgetCents":7500,"minutes":80,"emoji":"🍖","tag":"焖烤","desc":"大众点评必吃榜·才华街·原四美塘店","mall":"四美塘"}]},{"id":"buffet","subcategory":"dinner","name":"自助放题","emoji":"🍽️","time":"19:00","options":[{"id":"buffet-1","name":"亚马逊环球美食百汇(销品茂店)","budgetCents":15600,"minutes":120,"emoji":"🍽️","tag":"聚会","desc":"4.7分·销品茂3F·环球美食自助","mall":"中商里·销品茂"},{"id":"buffet-2","name":"一绪に寿喜烧(武昌万象城店)","budgetCents":19400,"minutes":110,"emoji":"🥩","tag":"高端","desc":"4.7分·万象城L6·和牛+海鲜自助","mall":"武昌万象城"},{"id":"buffet-3","name":"丸美·万鱼藏海鲜放题(滨江天街)","budgetCents":26600,"minutes":120,"emoji":"🦀","tag":"高端","desc":"4.4分·滨江天街5层·海鲜放题","mall":"滨江天街"},{"id":"buffet-4","name":"宏顺足道·自助餐(徐东店)","budgetCents":14700,"minutes":120,"emoji":"🍱","tag":"全能","desc":"4.3分·徐东院子5楼·10:00-03:30","mall":"徐东社区"},{"id":"buffet-5","name":"名家大作·朝鲜族自助烤肉","budgetCents":8700,"minutes":90,"emoji":"🥩","tag":"烤肉","desc":"4.4分·亲橙万象汇5楼·烤肉自助","mall":"亲橙万象汇"}]},{"id":"seafood","subcategory":"dinner","name":"海鲜","emoji":"🦀","time":"19:00","options":[{"id":"seafood-1","name":"新极膳·海鲜艺食料理(万象汇)","budgetCents":27400,"minutes":100,"emoji":"🦐","tag":"高端","desc":"4.8分·亲橙万象汇6层L612·海鲜艺食","mall":"亲橙万象汇"},{"id":"seafood-2","name":"蟹后(徐东店)","budgetCents":9500,"minutes":80,"emoji":"🦀","tag":"海鲜","desc":"4.7分·宏祥路25-2号·海鲜，11:30-01:30","mall":"徐东社区"},{"id":"seafood-3","name":"一品天下·海鲜粥烧烤大排档(徐东)","budgetCents":8800,"minutes":80,"emoji":"🦐","tag":"必吃榜","desc":"大众点评必吃榜·徐东店·海鲜粥+烧烤","mall":"徐东社区"},{"id":"seafood-4","name":"永信海鲜(总店)","budgetCents":12000,"minutes":90,"emoji":"🦀","tag":"必吃榜","desc":"大众点评必吃榜·武汉海鲜老店","mall":"徐东社区"}]},{"id":"jingshi","subcategory":"dinner","name":"精致江景","emoji":"🌊","time":"19:00","options":[{"id":"jingshi-1","name":"长江印象餐厅","budgetCents":11500,"minutes":80,"emoji":"🌊","tag":"江景","desc":"4.6分·临江大道·生态文化长廊·私密性好","mall":"和平大道"},{"id":"jingshi-2","name":"长江客厅·珍选新楚菜(月亮湾)","budgetCents":13700,"minutes":75,"emoji":"🌊","tag":"江景","desc":"4.8分·月亮湾·临江景观台，武汉首店","mall":"和平大道"},{"id":"jingshi-3","name":"畔江阁融味餐厅","budgetCents":8400,"minutes":70,"emoji":"🏞️","tag":"江景","desc":"4.4分·徐家棚地铁T出口·融味餐厅","mall":"徐家棚"},{"id":"jingshi-4","name":"盐甜记·江城繁花·汉派食集","budgetCents":4700,"minutes":60,"emoji":"🌸","tag":"汉派","desc":"4.3分·和平大道与团结路·汉味食集","mall":"徐家棚"}]},{"id":"coffee","subcategory":"drink","name":"咖啡","emoji":"☕","time":"15:00","options":[{"id":"coffee-1","name":"瑞幸咖啡(徐东新世界百货店)","budgetCents":1300,"minutes":10,"emoji":"☕","tag":"性价比","desc":"4.3分·新世界百货F2·每周优惠券","mall":"新世界百货"},{"id":"coffee-2","name":"星巴克(徐东新世界店)","budgetCents":4200,"minutes":20,"emoji":"☕","tag":"连锁","desc":"新世界百货1楼·08:00-24:00，可可卡布奇诺","mall":"新世界百货"},{"id":"coffee-3","name":"星巴克(徐东销品茂店)","budgetCents":4200,"minutes":20,"emoji":"☕","tag":"连锁","desc":"4.5分·销品茂1楼·现磨咖啡","mall":"中商里·销品茂"},{"id":"coffee-4","name":"太犇牛手作茶铺(武昌万象城)","budgetCents":1800,"minutes":15,"emoji":"🧋","tag":"手作","desc":"4.3分·万象城B1F·手作茶铺","mall":"武昌万象城"}]},{"id":"tea","subcategory":"drink","name":"奶茶果茶","emoji":"🧋","time":"15:00","options":[{"id":"tea-1","name":"茶颜悦色(昙华林店)","budgetCents":1800,"minutes":15,"emoji":"🧋","tag":"网红","desc":"4.4分·昙华林·古色古香，点单不排队","mall":"昙华林"},{"id":"tea-2","name":"茶颜悦色(江汉路马客茂店)","budgetCents":1800,"minutes":15,"emoji":"🧋","tag":"网红","desc":"4.4分·江汉路·幽兰拿铁招牌","mall":"江汉路"},{"id":"tea-3","name":"神仙茶(滨江天街店)","budgetCents":2200,"minutes":15,"emoji":"🍵","tag":"新中式","desc":"4.3分·滨江天街B1下沉广场·新中式茶","mall":"滨江天街"},{"id":"tea-4","name":"鹤茶野所·黑金焙茶(滨江天街)","budgetCents":2400,"minutes":15,"emoji":"🍵","tag":"焙茶","desc":"4.2分·滨江天街1层·焙茶专门店","mall":"滨江天街"},{"id":"tea-5","name":"COCO都可(大洋百货店)","budgetCents":700,"minutes":10,"emoji":"🧋","tag":"超值","desc":"大洋百货1F·布丁奶茶招牌","mall":"大洋百货"},{"id":"tea-6","name":"蜜雪冰城(徐家棚店)","budgetCents":500,"minutes":10,"emoji":"🍦","tag":"超值","desc":"4.3分·天奕7幢·冰鲜柠檬水","mall":"徐家棚"},{"id":"tea-7","name":"惠人芳Hurom Juice(万象城)","budgetCents":2500,"minutes":15,"emoji":"🧃","tag":"果汁","desc":"4.1分·万象城6楼·鲜榨果汁","mall":"武昌万象城"}]},{"id":"icecream","subcategory":"drink","name":"冰淇淋","emoji":"🍦","time":"15:00","options":[{"id":"icecream-1","name":"DQ·蛋糕·冰淇淋(滨江天街)","budgetCents":2600,"minutes":15,"emoji":"🍦","tag":"连锁","desc":"4.5分·滨江天街B1·暴风雪冰淇淋","mall":"滨江天街"},{"id":"icecream-2","name":"野人先生(滨江天街店)","budgetCents":2400,"minutes":15,"emoji":"🍦","tag":"高分","desc":"4.6分·滨江天街1楼·现做冰淇淋","mall":"滨江天街"},{"id":"icecream-3","name":"DQ·蛋糕·冰淇淋(武昌万象城)","budgetCents":2400,"minutes":15,"emoji":"🍦","tag":"连锁","desc":"4.3分·万象城L7·冰淇淋蛋糕","mall":"武昌万象城"},{"id":"icecream-4","name":"QueenCharlie查理皇后意式冰淇淋","budgetCents":3100,"minutes":15,"emoji":"🍨","tag":"意式","desc":"4.2分·万象城负1楼·意大利冰淇淋","mall":"武昌万象城"},{"id":"icecream-5","name":"野人先生现做冰淇淋(万象城)","budgetCents":2500,"minutes":15,"emoji":"🍦","tag":"高分","desc":"4.4分·万象城B1·现做冰淇淋","mall":"武昌万象城"},{"id":"icecream-6","name":"富马爷冰淇淋·巧克力派(万象城)","budgetCents":1600,"minutes":15,"emoji":"🍫","tag":"平价","desc":"4.1分·万象城6层·巧克力派","mall":"武昌万象城"}]},{"id":"bakery","subcategory":"dessert","name":"面包烘焙","emoji":"🍞","time":"15:00","options":[{"id":"bakery-1","name":"詹记桃酥(滨江天街店)","budgetCents":2600,"minutes":15,"emoji":"🥮","tag":"中式","desc":"4.3分·滨江天街B1·桃酥点心","mall":"滨江天街"},{"id":"bakery-2","name":"泸溪河桃酥(滨江天街店)","budgetCents":2000,"minutes":15,"emoji":"🥮","tag":"中式","desc":"4.3分·滨江天街B1·桃酥","mall":"滨江天街"},{"id":"bakery-3","name":"红跑车HPCBAKERY(滨江天街)","budgetCents":3400,"minutes":15,"emoji":"🍞","tag":"烘焙","desc":"4.3分·滨江天街B1·现烤面包","mall":"滨江天街"},{"id":"bakery-4","name":"BA(滨江天街店)","budgetCents":3300,"minutes":15,"emoji":"🥐","tag":"网红","desc":"4.3分·滨江天街B1·日式面包","mall":"滨江天街"},{"id":"bakery-5","name":"UH祐禾(武昌万象城店)","budgetCents":3400,"minutes":15,"emoji":"🍞","tag":"高分","desc":"4.3分·万象城负1楼·现烤软欧","mall":"武昌万象城"},{"id":"bakery-6","name":"星野原麦(武昌万象城店)","budgetCents":2400,"minutes":15,"emoji":"🥐","tag":"高分","desc":"4.3分·万象城B馆1层·黄油面包醇香","mall":"武昌万象城"},{"id":"bakery-7","name":"SUNFLOUR阳光粮品(万象城)","budgetCents":2800,"minutes":15,"emoji":"🍞","tag":"健康","desc":"4.6分·万象城B1·阳光粮品","mall":"武昌万象城"},{"id":"bakery-8","name":"木子木水烫面包(万象城)","budgetCents":2700,"minutes":15,"emoji":"🍞","tag":"现烤","desc":"4.3分·万象城B1·烫面包","mall":"武昌万象城"},{"id":"bakery-9","name":"舒爽面包店(三角路店)","budgetCents":3100,"minutes":15,"emoji":"🍞","tag":"口碑","desc":"4.8分·三角路·开心果米面包","mall":"三角路"}]},{"id":"cake","subcategory":"dessert","name":"蛋糕甜品","emoji":"🍰","time":"15:00","options":[{"id":"cake-1","name":"好利来(武昌万象城店)","budgetCents":3800,"minutes":20,"emoji":"🍰","tag":"连锁","desc":"4.4分·万象城B区负一楼·环境优雅","mall":"武昌万象城"},{"id":"cake-2","name":"Bang Bakery(武昌万象城店)","budgetCents":3200,"minutes":20,"emoji":"🥐","tag":"网红","desc":"4.4分·万象城B1·现烤面包甜品","mall":"武昌万象城"},{"id":"cake-3","name":"软虎虎鲜奶米蛋糕(万象城)","budgetCents":2200,"minutes":15,"emoji":"🍰","tag":"甜品","desc":"4.0分·万象城B1·鲜奶米蛋糕","mall":"武昌万象城"},{"id":"cake-4","name":"满记甜品(滨江天街店)","budgetCents":2900,"minutes":20,"emoji":"🍮","tag":"港式","desc":"4.3分·滨江天街1层·杨枝甘露","mall":"滨江天街"},{"id":"cake-5","name":"赵记传承·中式甜品(滨江天街)","budgetCents":2000,"minutes":20,"emoji":"🍮","tag":"中式","desc":"4.3分·滨江天街B1·中式糖水","mall":"滨江天街"},{"id":"cake-6","name":"Walk in gâteau甜品屋","budgetCents":5300,"minutes":25,"emoji":"🍰","tag":"高分","desc":"4.8分·铂金岛·无约而至甜品屋","mall":"徐家棚"},{"id":"cake-7","name":"DQ·蛋糕·冰淇淋(群星城)","budgetCents":2100,"minutes":15,"emoji":"🍦","tag":"连锁","desc":"4.3分·群星城F2·冰淇淋蛋糕","mall":"群星城"}]},{"id":"snack","subcategory":"dessert","name":"零食伴手礼","emoji":"🍪","time":"16:00","options":[{"id":"snack-1","name":"朴下隆九(武昌万象城B1)","budgetCents":3000,"minutes":20,"emoji":"🍪","tag":"首店","desc":"短保鲜制零食集合·冰乳曲奇、冻干果干","mall":"武昌万象城"},{"id":"snack-2","name":"有点推荐新鲜零食店(武商MALL)","budgetCents":2500,"minutes":20,"emoji":"🦞","tag":"新锐","desc":"现制零食·油焖龙虾尾、榴莲千层","mall":"武商MALL"},{"id":"snack-3","name":"麦德莲·英式烘焙小镇(K11)","budgetCents":3000,"minutes":20,"emoji":"🍪","tag":"首店","desc":"英式烘焙·开心果冰淇淋1.9元，黄金烤栗","mall":"K11"},{"id":"snack-4","name":"仟吉KenGee(徐东店)","budgetCents":2300,"minutes":15,"emoji":"🍰","tag":"连锁","desc":"4.3分·万利生活广场·蛋糕伴手礼","mall":"徐东社区"},{"id":"snack-5","name":"竹山村·站台鲜糕点(徐家棚)","budgetCents":1800,"minutes":15,"emoji":"🥮","tag":"糕点","desc":"3.7分·徐家棚地铁地下商业街·鲜糕点","mall":"徐家棚"}]},{"id":"tshirt","subcategory":"tops","name":"T恤","emoji":"👕","time":"10:00","options":[{"id":"tshirt-1","name":"商场T恤","budgetCents":9900,"minutes":30,"emoji":"👕","tag":"品质","desc":"面料舒服，版型正","mall":""},{"id":"tshirt-2","name":"才华街T恤","budgetCents":5900,"minutes":25,"emoji":"👕","tag":"实惠","desc":"款式多，性价比高","mall":""},{"id":"tshirt-3","name":"网上买T恤","budgetCents":4900,"minutes":40,"emoji":"👕","tag":"省钱","desc":"样式全，慢慢挑","mall":""}]},{"id":"shirt","subcategory":"tops","name":"衬衫","emoji":"👔","time":"10:00","options":[{"id":"shirt-1","name":"商场衬衫","budgetCents":15900,"minutes":35,"emoji":"👔","tag":"通勤","desc":"挺括有型，见客户合适","mall":""},{"id":"shirt-2","name":"才华街衬衫","budgetCents":9900,"minutes":30,"emoji":"👔","tag":"性价比","desc":"修身版，颜色全","mall":""},{"id":"shirt-3","name":"网上衬衫","budgetCents":7900,"minutes":40,"emoji":"👔","tag":"省钱","desc":"评价可参考，挑口碑款","mall":""}]},{"id":"sweater","subcategory":"tops","name":"卫衣","emoji":"🧥","time":"10:00","options":[{"id":"sweater-1","name":"商场卫衣","budgetCents":19900,"minutes":30,"emoji":"🧥","tag":"品牌","desc":"厚实保暖，不容易起球","mall":""},{"id":"sweater-2","name":"才华街卫衣","budgetCents":12900,"minutes":25,"emoji":"🧥","tag":"休闲","desc":"宽松版，穿着自在","mall":""},{"id":"sweater-3","name":"网上卫衣","budgetCents":9900,"minutes":40,"emoji":"🧥","tag":"省钱","desc":"图案多，挑个喜欢的","mall":""}]},{"id":"jeans","subcategory":"bottoms","name":"牛仔裤","emoji":"👖","time":"10:00","options":[{"id":"jeans-1","name":"商场牛仔裤","budgetCents":25900,"minutes":40,"emoji":"👖","tag":"版型好","desc":"试穿再买，合身最重要","mall":""},{"id":"jeans-2","name":"才华街牛仔裤","budgetCents":15900,"minutes":35,"emoji":"👖","tag":"实惠","desc":"水洗款多，价格友好","mall":""},{"id":"jeans-3","name":"网上牛仔裤","budgetCents":12900,"minutes":45,"emoji":"👖","tag":"省钱","desc":"看尺码表，选直筒稳妥","mall":""}]},{"id":"casual","subcategory":"bottoms","name":"休闲裤","emoji":"👖","time":"10:00","options":[{"id":"casual-1","name":"商场休闲裤","budgetCents":19900,"minutes":35,"emoji":"👖","tag":"舒适","desc":"面料软，日常好穿","mall":""},{"id":"casual-2","name":"才华街休闲裤","budgetCents":11900,"minutes":30,"emoji":"👖","tag":"百搭","desc":"颜色基础，好配衣服","mall":""},{"id":"casual-3","name":"网上休闲裤","budgetCents":9900,"minutes":40,"emoji":"👖","tag":"省钱","desc":"款式多，慢慢挑","mall":""}]},{"id":"skirt","subcategory":"bottoms","name":"裙子","emoji":"👗","time":"10:00","options":[{"id":"skirt-1","name":"商场裙子","budgetCents":22900,"minutes":35,"emoji":"👗","tag":"新款","desc":"当季新款，剪裁精致","mall":""},{"id":"skirt-2","name":"才华街裙子","budgetCents":13900,"minutes":30,"emoji":"👗","tag":"甜美","desc":"碎花款式多，适合夏天","mall":""},{"id":"skirt-3","name":"网上裙子","budgetCents":10900,"minutes":40,"emoji":"👗","tag":"省钱","desc":"看图选款，注意尺码","mall":""}]},{"id":"sneaker","subcategory":"shoes","name":"运动鞋","emoji":"👟","time":"10:00","options":[{"id":"sneaker-1","name":"商场运动鞋","budgetCents":39900,"minutes":45,"emoji":"👟","tag":"专业","desc":"缓震好，跑步不伤脚","mall":""},{"id":"sneaker-2","name":"才华街运动鞋","budgetCents":25900,"minutes":40,"emoji":"👟","tag":"潮流","desc":"款式新，配色大胆","mall":""},{"id":"sneaker-3","name":"网上运动鞋","budgetCents":21900,"minutes":50,"emoji":"👟","tag":"省钱","desc":"认准官方店，尺码准","mall":""}]},{"id":"leather","subcategory":"shoes","name":"皮鞋","emoji":"👞","time":"10:00","options":[{"id":"leather-1","name":"商场皮鞋","budgetCents":49900,"minutes":50,"emoji":"👞","tag":"正式","desc":"头层牛皮，越穿越亮","mall":""},{"id":"leather-2","name":"才华街皮鞋","budgetCents":29900,"minutes":45,"emoji":"👞","tag":"性价比","desc":"基础款，通勤够用","mall":""},{"id":"leather-3","name":"网上皮鞋","budgetCents":25900,"minutes":55,"emoji":"👞","tag":"省钱","desc":"看评价，选真皮款","mall":""}]},{"id":"canvas","subcategory":"shoes","name":"帆布鞋","emoji":"👟","time":"10:00","options":[{"id":"canvas-1","name":"商场帆布鞋","budgetCents":19900,"minutes":35,"emoji":"👟","tag":"经典","desc":"百搭耐穿，四季能穿","mall":""},{"id":"canvas-2","name":"才华街帆布鞋","budgetCents":12900,"minutes":30,"emoji":"👟","tag":"平价","desc":"颜色多，坏了再买","mall":""},{"id":"canvas-3","name":"网上帆布鞋","budgetCents":9900,"minutes":40,"emoji":"👟","tag":"省钱","desc":"基础款，闭眼入不亏","mall":""}]},{"id":"hat","subcategory":"accessory","name":"帽子","emoji":"🧢","time":"10:00","options":[{"id":"hat-1","name":"商场帽子","budgetCents":9900,"minutes":20,"emoji":"🧢","tag":"防晒","desc":"帽檐大，遮阳效果好","mall":""},{"id":"hat-2","name":"才华街帽子","budgetCents":5900,"minutes":15,"emoji":"🧢","tag":"百搭","desc":"棒球帽款式多","mall":""},{"id":"hat-3","name":"网上帽子","budgetCents":3900,"minutes":30,"emoji":"🧢","tag":"省钱","desc":"挑个颜色，随手戴","mall":""}]},{"id":"scarf","subcategory":"accessory","name":"围巾","emoji":"🧣","time":"10:00","options":[{"id":"scarf-1","name":"商场围巾","budgetCents":12900,"minutes":20,"emoji":"🧣","tag":"保暖","desc":"羊绒材质，软糯不扎","mall":""},{"id":"scarf-2","name":"才华街围巾","budgetCents":7900,"minutes":15,"emoji":"🧣","tag":"花色","desc":"格子条纹选择多","mall":""},{"id":"scarf-3","name":"网上围巾","budgetCents":5900,"minutes":30,"emoji":"🧣","tag":"省钱","desc":"秋冬备一条，换着戴","mall":""}]},{"id":"watch","subcategory":"accessory","name":"手表","emoji":"⌚","time":"10:00","options":[{"id":"watch-1","name":"商场手表","budgetCents":59900,"minutes":40,"emoji":"⌚","tag":"精致","desc":"走时准，戴上显气质","mall":""},{"id":"watch-2","name":"才华街手表","budgetCents":29900,"minutes":35,"emoji":"⌚","tag":"实用","desc":"基础款，日常够用","mall":""},{"id":"watch-3","name":"网上手表","budgetCents":25900,"minutes":50,"emoji":"⌚","tag":"省钱","desc":"认准品质店，看评价","mall":""}]},{"id":"economy","subcategory":"hotel","name":"经济酒店","emoji":"🏨","time":"20:00","options":[{"id":"economy-1","name":"小区附近经济酒店","budgetCents":19800,"minutes":30,"emoji":"🏨","tag":"就近","desc":"走路可达，省心省力","mall":""},{"id":"economy-2","name":"才华街经济酒店","budgetCents":22800,"minutes":35,"emoji":"🏨","tag":"干净","desc":"房间整洁，前台热情","mall":""},{"id":"economy-3","name":"商圈经济酒店","budgetCents":25800,"minutes":40,"emoji":"🏨","tag":"方便","desc":"楼下就是地铁和商场","mall":""}]},{"id":"business","subcategory":"hotel","name":"商务酒店","emoji":"🏢","time":"21:00","options":[{"id":"business-1","name":"商圈商务酒店","budgetCents":48000,"minutes":40,"emoji":"🏢","tag":"差旅","desc":"有书桌和会议室","mall":""},{"id":"business-2","name":"高铁站商务酒店","budgetCents":42000,"minutes":45,"emoji":"🏢","tag":"赶车","desc":"离进站口十分钟","mall":""},{"id":"business-3","name":"机场商务酒店","budgetCents":52000,"minutes":50,"emoji":"🏢","tag":"早班机","desc":"有接送班车","mall":""}]},{"id":"boutique","subcategory":"hotel","name":"精品酒店","emoji":"🏛️","time":"20:00","options":[{"id":"boutique-1","name":"老街精品酒店","budgetCents":68000,"minutes":45,"emoji":"🏛️","tag":"格调","desc":"老建筑改造，很有味道","mall":""},{"id":"boutique-2","name":"江边精品酒店","budgetCents":78000,"minutes":50,"emoji":"🏛️","tag":"景观","desc":"落地窗看江景","mall":""},{"id":"boutique-3","name":"山间精品酒店","budgetCents":88000,"minutes":60,"emoji":"🏛️","tag":"度假","desc":"空气好，适合放空","mall":""}]},{"id":"cityhome","subcategory":"homestay","name":"城市民宿","emoji":"🏠","time":"20:00","options":[{"id":"cityhome-1","name":"小区附近民宿","budgetCents":29800,"minutes":40,"emoji":"🏠","tag":"像家","desc":"一居室，有厨房","mall":""},{"id":"cityhome-2","name":"才华街民宿","budgetCents":32800,"minutes":45,"emoji":"🏠","tag":"便利","desc":"楼下小吃街，吃喝方便","mall":""},{"id":"cityhome-3","name":"老街民宿","budgetCents":35800,"minutes":50,"emoji":"🏠","tag":"安静","desc":"闹中取静，适合休息","mall":""}]},{"id":"countryhome","subcategory":"homestay","name":"郊野民宿","emoji":"🛖","time":"14:00","options":[{"id":"countryhome-1","name":"近郊民宿","budgetCents":62000,"minutes":90,"emoji":"🛖","tag":"周末","desc":"开车一小时，说走就走","mall":""},{"id":"countryhome-2","name":"山里民宿","budgetCents":78000,"minutes":120,"emoji":"🛖","tag":"自然","desc":"推窗见山，晚上看星星","mall":""},{"id":"countryhome-3","name":"湖边民宿","budgetCents":88000,"minutes":120,"emoji":"🛖","tag":"风景","desc":"湖景房，早起看日出","mall":""}]},{"id":"tent","subcategory":"camp","name":"帐篷露营","emoji":"⛺","time":"15:00","options":[{"id":"tent-1","name":"公园帐篷","budgetCents":26000,"minutes":120,"emoji":"⛺","tag":"入门","desc":"离家近，适合第一次露营","mall":""},{"id":"tent-2","name":"湖边帐篷","budgetCents":32000,"minutes":150,"emoji":"⛺","tag":"风景","desc":"依水而搭，风景绝佳","mall":""},{"id":"tent-3","name":"山野帐篷","budgetCents":38000,"minutes":180,"emoji":"⛺","tag":"野趣","desc":"营地设施全，体验感强","mall":""}]},{"id":"cabin","subcategory":"camp","name":"木屋","emoji":"🛖","time":"14:00","options":[{"id":"cabin-1","name":"近郊木屋","budgetCents":58000,"minutes":120,"emoji":"🛖","tag":"舒适","desc":"有床有卫生间，不用搭帐篷","mall":""},{"id":"cabin-2","name":"山间木屋","budgetCents":72000,"minutes":150,"emoji":"🛖","tag":"清静","desc":"被树林包围，晚上很安静","mall":""},{"id":"cabin-3","name":"湖畔木屋","budgetCents":82000,"minutes":150,"emoji":"🛖","tag":"景观","desc":"露台正对湖面，适合发呆","mall":""}]},{"id":"rv","subcategory":"camp","name":"房车","emoji":"🚐","time":"14:00","options":[{"id":"rv-1","name":"营地房车","budgetCents":98000,"minutes":120,"emoji":"🚐","tag":"新奇","desc":"设施齐全，带娃体验很合适","mall":""},{"id":"rv-2","name":"海边房车","budgetCents":128000,"minutes":150,"emoji":"🚐","tag":"海景","desc":"停在沙滩边，听海声入睡","mall":""},{"id":"rv-3","name":"山野房车","budgetCents":118000,"minutes":180,"emoji":"🚐","tag":"自由","desc":"想停哪停哪，随性自在","mall":""}]},{"id":"subway","subcategory":"public","name":"地铁","emoji":"🚇","time":"08:10","options":[{"id":"subway-1","name":"地铁通勤","budgetCents":800,"minutes":35,"emoji":"🚇","tag":"准时","desc":"不堵车，准点到公司","mall":""},{"id":"subway-2","name":"地铁出游","budgetCents":1200,"minutes":50,"emoji":"🚇","tag":"便宜","desc":"几块钱逛遍全城","mall":""},{"id":"subway-3","name":"夜间地铁","budgetCents":800,"minutes":40,"emoji":"🚇","tag":"晚归","desc":"末班车前到家","mall":""}]},{"id":"bus","subcategory":"public","name":"公交","emoji":"🚌","time":"08:00","options":[{"id":"bus-1","name":"公交通勤","budgetCents":400,"minutes":45,"emoji":"🚌","tag":"省钱","desc":"两块钱解决通勤","mall":""},{"id":"bus-2","name":"公交出游","budgetCents":600,"minutes":60,"emoji":"🚌","tag":"慢游","desc":"慢慢坐，看看沿路风景","mall":""},{"id":"bus-3","name":"社区巴士","budgetCents":300,"minutes":30,"emoji":"🚌","tag":"短途","desc":"小区到地铁站接驳","mall":""}]},{"id":"express","subcategory":"taxi","name":"快车","emoji":"🚕","time":"08:00","options":[{"id":"express-1","name":"小区到公司","budgetCents":2800,"minutes":30,"emoji":"🚕","tag":"日常","desc":"下雨天不想挤地铁","mall":""},{"id":"express-2","name":"到高铁站","budgetCents":6500,"minutes":50,"emoji":"🚕","tag":"赶车","desc":"提前叫车，留足时间","mall":""},{"id":"express-3","name":"到机场","budgetCents":12000,"minutes":60,"emoji":"🚕","tag":"赶飞机","desc":"早点出发，不慌不忙","mall":""}]},{"id":"premium","subcategory":"taxi","name":"专车","emoji":"🚘","time":"09:00","options":[{"id":"premium-1","name":"商务专车","budgetCents":8800,"minutes":35,"emoji":"🚘","tag":"体面","desc":"接待客户或重要场合","mall":""},{"id":"premium-2","name":"接送机专车","budgetCents":18000,"minutes":60,"emoji":"🚘","tag":"省心","desc":"举牌接机，行李有人拿","mall":""},{"id":"premium-3","name":"亲友接送","budgetCents":12000,"minutes":45,"emoji":"🚘","tag":"周到","desc":"家里人来，安排专车","mall":""}]},{"id":"carpool","subcategory":"taxi","name":"拼车","emoji":"🚙","time":"08:00","options":[{"id":"carpool-1","name":"通勤拼车","budgetCents":1500,"minutes":40,"emoji":"🚙","tag":"省钱","desc":"和邻居拼，一人一半","mall":""},{"id":"carpool-2","name":"跨城拼车","budgetCents":4500,"minutes":90,"emoji":"🚙","tag":"长途","desc":"比高铁灵活，门到门","mall":""},{"id":"carpool-3","name":"顺路拼车","budgetCents":1200,"minutes":35,"emoji":"🚙","tag":"划算","desc":"顺路带上，价格更低","mall":""}]},{"id":"highspeed","subcategory":"rail","name":"高铁","emoji":"🚄","time":"09:30","options":[{"id":"highspeed-1","name":"同城高铁","budgetCents":18000,"minutes":90,"emoji":"🚄","tag":"快捷","desc":"一两个小时，换个城市过周末","mall":""},{"id":"highspeed-2","name":"跨省高铁","budgetCents":45000,"minutes":180,"emoji":"🚄","tag":"长途","desc":"早点订票，选靠窗座位","mall":""},{"id":"highspeed-3","name":"周末高铁游","budgetCents":28000,"minutes":120,"emoji":"🚄","tag":"出游","desc":"周五晚出发，周日回来","mall":""}]},{"id":"train","subcategory":"rail","name":"动车","emoji":"🚅","time":"09:30","options":[{"id":"train-1","name":"城际动车","budgetCents":12000,"minutes":75,"emoji":"🚅","tag":"通勤","desc":"班次多，随到随走","mall":""},{"id":"train-2","name":"旅游动车","budgetCents":22000,"minutes":110,"emoji":"🚅","tag":"观景","desc":"沿途风景好，慢慢看","mall":""},{"id":"train-3","name":"夜间动车","budgetCents":18000,"minutes":150,"emoji":"🚅","tag":"省时","desc":"睡一觉就到，省一晚住宿","mall":""}]},{"id":"normalrail","subcategory":"rail","name":"普速列车","emoji":"🚂","time":"20:00","options":[{"id":"normalrail-1","name":"硬卧普速","budgetCents":15000,"minutes":480,"emoji":"🚂","tag":"省钱","desc":"睡一晚，省钱又省心","mall":""},{"id":"normalrail-2","name":"软卧普速","budgetCents":28000,"minutes":480,"emoji":"🚂","tag":"舒适","desc":"四人包厢，安静私密","mall":""},{"id":"normalrail-3","name":"绿皮慢车","budgetCents":8000,"minutes":360,"emoji":"🚂","tag":"怀旧","desc":"慢慢晃，体验慢旅行","mall":""}]},{"id":"owncar","subcategory":"drive","name":"私家车","emoji":"🚗","time":"08:00","options":[{"id":"owncar-1","name":"自驾通勤","budgetCents":1500,"minutes":40,"emoji":"🚗","tag":"日常","desc":"自由安排时间，不怕挤","mall":""},{"id":"owncar-2","name":"自驾出游","budgetCents":8000,"minutes":180,"emoji":"🚗","tag":"周末","desc":"装满后备箱，沿路走走停停","mall":""},{"id":"owncar-3","name":"自驾夜归","budgetCents":2000,"minutes":50,"emoji":"🚗","tag":"晚归","desc":"夜里路况好，注意安全","mall":""}]},{"id":"rentcar","subcategory":"drive","name":"租车","emoji":"🚙","time":"09:00","options":[{"id":"rentcar-1","name":"经济租车","budgetCents":18000,"minutes":60,"emoji":"🚙","tag":"实惠","desc":"基础代步，够用就好","mall":""},{"id":"rentcar-2","name":"SUV租车","budgetCents":28000,"minutes":60,"emoji":"🚙","tag":"空间大","desc":"适合全家出行，装得下行李","mall":""},{"id":"rentcar-3","name":"新能源租车","budgetCents":22000,"minutes":60,"emoji":"🚙","tag":"省钱","desc":"充电便宜，还能免限行","mall":""}]},{"id":"sharecar","subcategory":"drive","name":"共享汽车","emoji":"🚘","time":"10:00","options":[{"id":"sharecar-1","name":"分时共享","budgetCents":6000,"minutes":60,"emoji":"🚘","tag":"灵活","desc":"按小时计费，用完就还","mall":""},{"id":"sharecar-2","name":"日租共享","budgetCents":15000,"minutes":90,"emoji":"🚘","tag":"短途","desc":"一天之内随便跑","mall":""},{"id":"sharecar-3","name":"异地还车","budgetCents":20000,"minutes":120,"emoji":"🚘","tag":"方便","desc":"A 地借 B 地还，不用绕路","mall":""}]},{"id":"sharebike","subcategory":"bike","name":"共享单车","emoji":"🚲","time":"08:00","options":[{"id":"sharebike-1","name":"通勤骑行","budgetCents":150,"minutes":25,"emoji":"🚲","tag":"低碳","desc":"最后一公里，骑车刚好","mall":""},{"id":"sharebike-2","name":"周末骑行","budgetCents":300,"minutes":60,"emoji":"🚲","tag":"锻炼","desc":"沿着河边骑一圈","mall":""},{"id":"sharebike-3","name":"夜骑","budgetCents":150,"minutes":40,"emoji":"🚲","tag":"放松","desc":"晚风吹着，舒服","mall":""}]},{"id":"ebike","subcategory":"bike","name":"共享电动车","emoji":"🛵","time":"08:00","options":[{"id":"ebike-1","name":"通勤电单车","budgetCents":400,"minutes":20,"emoji":"🛵","tag":"省力","desc":"不踩踏板，也不出汗","mall":""},{"id":"ebike-2","name":"短途电单车","budgetCents":300,"minutes":15,"emoji":"🛵","tag":"快捷","desc":"买个东西，来回几分钟","mall":""},{"id":"ebike-3","name":"采购电单车","budgetCents":400,"minutes":25,"emoji":"🛵","tag":"能装","desc":"后座能挂购物袋","mall":""}]},{"id":"ownbike","subcategory":"bike","name":"自行车","emoji":"🚴","time":"07:00","options":[{"id":"ownbike-1","name":"公路骑行","budgetCents":0,"minutes":90,"emoji":"🚴","tag":"运动","desc":"装备齐全，跑个长途","mall":""},{"id":"ownbike-2","name":"山地骑行","budgetCents":0,"minutes":120,"emoji":"🚴","tag":"挑战","desc":"走山路，颠簸但过瘾","mall":""},{"id":"ownbike-3","name":"休闲骑行","budgetCents":0,"minutes":60,"emoji":"🚴","tag":"轻松","desc":"公园里慢慢骑，不赶时间","mall":""}]},{"id":"supermarket","subcategory":"shopping","name":"超市","emoji":"🛒","time":"17:00","options":[{"id":"supermarket-1","name":"小区超市采购","budgetCents":15000,"minutes":60,"emoji":"🛒","tag":"就近","desc":"日常补给，下楼就到","mall":""},{"id":"supermarket-2","name":"商场超市采购","budgetCents":22000,"minutes":75,"emoji":"🛒","tag":"齐全","desc":"品类多，一趟买齐","mall":""},{"id":"supermarket-3","name":"精品超市","budgetCents":30000,"minutes":60,"emoji":"🛒","tag":"品质","desc":"进口货多，适合改善生活","mall":""}]},{"id":"market","subcategory":"shopping","name":"菜市场","emoji":"🥬","time":"08:00","options":[{"id":"market-1","name":"才华街菜市场","budgetCents":8000,"minutes":45,"emoji":"🥬","tag":"新鲜","desc":"早市菜最新鲜，还能砍价","mall":""},{"id":"market-2","name":"小区菜市场","budgetCents":6500,"minutes":40,"emoji":"🥬","tag":"方便","desc":"几步路就到，天天都能去","mall":""},{"id":"market-3","name":"周末菜市场","budgetCents":10000,"minutes":60,"emoji":"🥬","tag":"囤货","desc":"周末一次买一周的量","mall":""}]},{"id":"convenience","subcategory":"shopping","name":"便利店","emoji":"🏪","time":"19:00","options":[{"id":"convenience-1","name":"楼下便利店","budgetCents":3000,"minutes":15,"emoji":"🏪","tag":"应急","desc":"缺什么下楼买，24 小时营业","mall":""},{"id":"convenience-2","name":"小区便利店","budgetCents":2500,"minutes":10,"emoji":"🏪","tag":"就近","desc":"日常小东西，随手就买","mall":""},{"id":"convenience-3","name":"夜间便利店","budgetCents":3500,"minutes":20,"emoji":"🏪","tag":"夜宵","desc":"加班回来，填一下肚子","mall":""}]},{"id":"laundry","subcategory":"chores","name":"洗衣","emoji":"🧺","time":"19:00","options":[{"id":"laundry-1","name":"小区洗衣店","budgetCents":3000,"minutes":20,"emoji":"🧺","tag":"就近","desc":"送去取回都方便","mall":""},{"id":"laundry-2","name":"上门取送","budgetCents":5000,"minutes":30,"emoji":"🧺","tag":"省心","desc":"手机下单，上门取衣","mall":""},{"id":"laundry-3","name":"自助洗衣","budgetCents":1500,"minutes":40,"emoji":"🧺","tag":"省钱","desc":"自己动手，洗完直接烘干","mall":""}]},{"id":"cleaning","subcategory":"chores","name":"保洁","emoji":"🧹","time":"10:00","options":[{"id":"cleaning-1","name":"日常保洁","budgetCents":12000,"minutes":90,"emoji":"🧹","tag":"规律","desc":"每周一次，家里清爽","mall":""},{"id":"cleaning-2","name":"深度保洁","budgetCents":25000,"minutes":180,"emoji":"🧹","tag":"彻底","desc":"角落都清理，适合换季","mall":""},{"id":"cleaning-3","name":"开荒保洁","budgetCents":35000,"minutes":240,"emoji":"🧹","tag":"装修后","desc":"新家入住前，彻底打扫","mall":""}]},{"id":"storage","subcategory":"chores","name":"收纳","emoji":"📦","time":"10:00","options":[{"id":"storage-1","name":"上门收纳","budgetCents":18000,"minutes":120,"emoji":"📦","tag":"专业","desc":"设计师上门，规划空间","mall":""},{"id":"storage-2","name":"自己收纳","budgetCents":0,"minutes":90,"emoji":"📦","tag":"省钱","desc":"周末动手，断舍离一波","mall":""},{"id":"storage-3","name":"收纳用品采购","budgetCents":8000,"minutes":40,"emoji":"📦","tag":"工具","desc":"买点收纳盒，整齐好找","mall":""}]},{"id":"fitness","subcategory":"health","name":"健身","emoji":"🏋️","time":"19:30","options":[{"id":"fitness-1","name":"小区健身房","budgetCents":6000,"minutes":60,"emoji":"🏋️","tag":"就近","desc":"器械够用，办卡方便","mall":""},{"id":"fitness-2","name":"商场健身房","budgetCents":8000,"minutes":75,"emoji":"🏋️","tag":"器械全","desc":"课程多，环境好","mall":""},{"id":"fitness-3","name":"居家健身","budgetCents":0,"minutes":45,"emoji":"🏋️","tag":"省钱","desc":"跟着视频练，不用出门","mall":""}]},{"id":"checkup","subcategory":"health","name":"体检","emoji":"🏥","time":"09:00","options":[{"id":"checkup-1","name":"社区体检","budgetCents":30000,"minutes":120,"emoji":"🏥","tag":"基础","desc":"常规项目，就近做","mall":""},{"id":"checkup-2","name":"专业体检中心","budgetCents":60000,"minutes":150,"emoji":"🏥","tag":"全面","desc":"项目齐全，报告详细","mall":""},{"id":"checkup-3","name":"年度体检","budgetCents":80000,"minutes":180,"emoji":"🏥","tag":"安心","desc":"一年一次，早发现早处理","mall":""}]},{"id":"massage","subcategory":"health","name":"按摩","emoji":"💆","time":"20:00","options":[{"id":"massage-1","name":"小区按摩店","budgetCents":9800,"minutes":60,"emoji":"💆","tag":"解乏","desc":"肩颈酸痛，按完轻松","mall":""},{"id":"massage-2","name":"商场SPA","budgetCents":19800,"minutes":90,"emoji":"💆","tag":"放松","desc":"环境好，做个全套","mall":""},{"id":"massage-3","name":"上门按摩","budgetCents":12800,"minutes":75,"emoji":"💆","tag":"省心","desc":"在家就能享受，不用出门","mall":""}]},{"id":"movie","subcategory":"fun","name":"电影","emoji":"🎬","time":"20:00","options":[{"id":"movie-1","name":"小区影院","budgetCents":4500,"minutes":120,"emoji":"🎬","tag":"就近","desc":"走路就到，看完好回家","mall":""},{"id":"movie-2","name":"商场影院","budgetCents":6500,"minutes":130,"emoji":"🎬","tag":"大片","desc":"IMAX 效果，观影体验好","mall":""},{"id":"movie-3","name":"私人影吧","budgetCents":12000,"minutes":120,"emoji":"🎬","tag":"私密","desc":"小包间，想看什么点什么","mall":""}]},{"id":"game","subcategory":"fun","name":"游戏","emoji":"🎮","time":"20:00","options":[{"id":"game-1","name":"家里游戏","budgetCents":0,"minutes":90,"emoji":"🎮","tag":"省钱","desc":"窝在沙发上，打到尽兴","mall":""},{"id":"game-2","name":"电竞馆","budgetCents":3500,"minutes":90,"emoji":"🎮","tag":"设备","desc":"高配电脑，网速快","mall":""},{"id":"game-3","name":"桌游吧","budgetCents":6000,"minutes":120,"emoji":"🎮","tag":"社交","desc":"约朋友一起，边玩边聊","mall":""}]},{"id":"ktv","subcategory":"fun","name":"KTV","emoji":"🎤","time":"20:00","options":[{"id":"ktv-1","name":"小区KTV","budgetCents":8800,"minutes":120,"emoji":"🎤","tag":"就近","desc":"下班唱两小时，解解压","mall":""},{"id":"ktv-2","name":"商场KTV","budgetCents":12800,"minutes":150,"emoji":"🎤","tag":"环境好","desc":"包厢新，音响效果棒","mall":""},{"id":"ktv-3","name":"量贩KTV","budgetCents":6800,"minutes":120,"emoji":"🎤","tag":"实惠","desc":"按小时算，性价比高","mall":""}]}],"tags":[{"id":"tag-1","name":"24小时"},{"id":"tag-2","name":"就近"},{"id":"tag-3","name":"超值"},{"id":"tag-4","name":"过早"},{"id":"tag-5","name":"实惠"},{"id":"tag-6","name":"招牌"},{"id":"tag-7","name":"地道"},{"id":"tag-8","name":"便利店"},{"id":"tag-9","name":"汤包"},{"id":"tag-10","name":"汉味"},{"id":"tag-11","name":"现炒"},{"id":"tag-12","name":"老店"},{"id":"tag-13","name":"高分"},{"id":"tag-14","name":"老字号"},{"id":"tag-15","name":"老武汉"},{"id":"tag-16","name":"碳水"},{"id":"tag-17","name":"特色"},{"id":"tag-18","name":"古法"},{"id":"tag-19","name":"现烤"},{"id":"tag-20","name":"日式"},{"id":"tag-21","name":"连锁"},{"id":"tag-22","name":"人气"},{"id":"tag-23","name":"下饭"},{"id":"tag-24","name":"快餐"},{"id":"tag-25","name":"快捷"},{"id":"tag-26","name":"必吃榜"},{"id":"tag-27","name":"低卡"},{"id":"tag-28","name":"华中首店"},{"id":"tag-29","name":"江景"},{"id":"tag-30","name":"粤式"},{"id":"tag-31","name":"精致"},{"id":"tag-32","name":"高端"},{"id":"tag-33","name":"粤菜"},{"id":"tag-34","name":"主厨菜"},{"id":"tag-35","name":"口碑"},{"id":"tag-36","name":"湘菜"},{"id":"tag-37","name":"豆花饭"},{"id":"tag-38","name":"老牌"},{"id":"tag-39","name":"放题"},{"id":"tag-40","name":"排队王"},{"id":"tag-41","name":"网红"},{"id":"tag-42","name":"回转"},{"id":"tag-43","name":"居酒屋"},{"id":"tag-44","name":"韩料"},{"id":"tag-45","name":"韩式"},{"id":"tag-46","name":"烤肉"},{"id":"tag-47","name":"云南味"},{"id":"tag-48","name":"酸汤"},{"id":"tag-49","name":"贵州味"},{"id":"tag-50","name":"湖北味"},{"id":"tag-51","name":"融合"},{"id":"tag-52","name":"牛排"},{"id":"tag-53","name":"西餐"},{"id":"tag-54","name":"铁锅炖"},{"id":"tag-55","name":"饺子"},{"id":"tag-56","name":"服务"},{"id":"tag-57","name":"市集"},{"id":"tag-58","name":"社区"},{"id":"tag-59","name":"牛骨头"},{"id":"tag-60","name":"涮肉"},{"id":"tag-61","name":"椒麻"},{"id":"tag-62","name":"家常"},{"id":"tag-63","name":"老味道"},{"id":"tag-64","name":"地标"},{"id":"tag-65","name":"土菜"},{"id":"tag-66","name":"花园"},{"id":"tag-67","name":"非遗"},{"id":"tag-68","name":"农家"},{"id":"tag-69","name":"鸡汤"},{"id":"tag-70","name":"自助"},{"id":"tag-71","name":"夜宵"},{"id":"tag-72","name":"大排档"},{"id":"tag-73","name":"海鲜"},{"id":"tag-74","name":"串烤"},{"id":"tag-75","name":"焖烤"},{"id":"tag-76","name":"聚会"},{"id":"tag-77","name":"全能"},{"id":"tag-78","name":"汉派"},{"id":"tag-79","name":"性价比"},{"id":"tag-80","name":"手作"},{"id":"tag-81","name":"新中式"},{"id":"tag-82","name":"焙茶"},{"id":"tag-83","name":"果汁"},{"id":"tag-84","name":"意式"},{"id":"tag-85","name":"平价"},{"id":"tag-86","name":"中式"},{"id":"tag-87","name":"烘焙"},{"id":"tag-88","name":"健康"},{"id":"tag-89","name":"甜品"},{"id":"tag-90","name":"港式"},{"id":"tag-91","name":"首店"},{"id":"tag-92","name":"新锐"},{"id":"tag-93","name":"糕点"},{"id":"tag-94","name":"品质"},{"id":"tag-95","name":"省钱"},{"id":"tag-96","name":"通勤"},{"id":"tag-97","name":"品牌"},{"id":"tag-98","name":"休闲"},{"id":"tag-99","name":"版型好"},{"id":"tag-100","name":"舒适"},{"id":"tag-101","name":"百搭"},{"id":"tag-102","name":"新款"},{"id":"tag-103","name":"甜美"},{"id":"tag-104","name":"专业"},{"id":"tag-105","name":"潮流"},{"id":"tag-106","name":"正式"},{"id":"tag-107","name":"经典"},{"id":"tag-108","name":"防晒"},{"id":"tag-109","name":"保暖"},{"id":"tag-110","name":"花色"},{"id":"tag-111","name":"实用"},{"id":"tag-112","name":"干净"},{"id":"tag-113","name":"方便"},{"id":"tag-114","name":"差旅"},{"id":"tag-115","name":"赶车"},{"id":"tag-116","name":"早班机"},{"id":"tag-117","name":"格调"},{"id":"tag-118","name":"景观"},{"id":"tag-119","name":"度假"},{"id":"tag-120","name":"像家"},{"id":"tag-121","name":"便利"},{"id":"tag-122","name":"安静"},{"id":"tag-123","name":"周末"},{"id":"tag-124","name":"自然"},{"id":"tag-125","name":"风景"},{"id":"tag-126","name":"入门"},{"id":"tag-127","name":"野趣"},{"id":"tag-128","name":"清静"},{"id":"tag-129","name":"新奇"},{"id":"tag-130","name":"海景"},{"id":"tag-131","name":"自由"},{"id":"tag-132","name":"准时"},{"id":"tag-133","name":"便宜"},{"id":"tag-134","name":"晚归"},{"id":"tag-135","name":"慢游"},{"id":"tag-136","name":"短途"},{"id":"tag-137","name":"日常"},{"id":"tag-138","name":"赶飞机"},{"id":"tag-139","name":"体面"},{"id":"tag-140","name":"省心"},{"id":"tag-141","name":"周到"},{"id":"tag-142","name":"长途"},{"id":"tag-143","name":"划算"},{"id":"tag-144","name":"出游"},{"id":"tag-145","name":"观景"},{"id":"tag-146","name":"省时"},{"id":"tag-147","name":"怀旧"},{"id":"tag-148","name":"空间大"},{"id":"tag-149","name":"灵活"},{"id":"tag-150","name":"低碳"},{"id":"tag-151","name":"锻炼"},{"id":"tag-152","name":"放松"},{"id":"tag-153","name":"省力"},{"id":"tag-154","name":"能装"},{"id":"tag-155","name":"运动"},{"id":"tag-156","name":"挑战"},{"id":"tag-157","name":"轻松"},{"id":"tag-158","name":"齐全"},{"id":"tag-159","name":"新鲜"},{"id":"tag-160","name":"囤货"},{"id":"tag-161","name":"应急"},{"id":"tag-162","name":"规律"},{"id":"tag-163","name":"彻底"},{"id":"tag-164","name":"装修后"},{"id":"tag-165","name":"工具"},{"id":"tag-166","name":"器械全"},{"id":"tag-167","name":"基础"},{"id":"tag-168","name":"全面"},{"id":"tag-169","name":"安心"},{"id":"tag-170","name":"解乏"},{"id":"tag-171","name":"大片"},{"id":"tag-172","name":"私密"},{"id":"tag-173","name":"设备"},{"id":"tag-174","name":"社交"},{"id":"tag-175","name":"环境好"}]}
+{
+  "categories": [
+    {
+      "id": "food",
+      "name": "美食",
+      "emoji": "🍜",
+      "color": "#fff1e8"
+    },
+    {
+      "id": "wear",
+      "name": "穿衣",
+      "emoji": "👕",
+      "color": "#eef3ff"
+    },
+    {
+      "id": "stay",
+      "name": "住宿",
+      "emoji": "🏨",
+      "color": "#f2efff"
+    },
+    {
+      "id": "travel",
+      "name": "出行",
+      "emoji": "🚗",
+      "color": "#eaf6ff"
+    },
+    {
+      "id": "life",
+      "name": "生活",
+      "emoji": "🎬",
+      "color": "#eef8ef"
+    }
+  ],
+  "subcategories": [
+    {
+      "id": "breakfast",
+      "category": "food",
+      "name": "早饭",
+      "emoji": "🌅"
+    },
+    {
+      "id": "lunch",
+      "category": "food",
+      "name": "中饭",
+      "emoji": "🍱"
+    },
+    {
+      "id": "dinner",
+      "category": "food",
+      "name": "晚饭",
+      "emoji": "🌙"
+    },
+    {
+      "id": "drink",
+      "category": "food",
+      "name": "饮料",
+      "emoji": "🧋"
+    },
+    {
+      "id": "dessert",
+      "category": "food",
+      "name": "甜点",
+      "emoji": "🍰"
+    },
+    {
+      "id": "snack",
+      "category": "food",
+      "name": "零食",
+      "emoji": "🍪"
+    },
+    {
+      "id": "tops",
+      "category": "wear",
+      "name": "上装",
+      "emoji": "👔"
+    },
+    {
+      "id": "bottoms",
+      "category": "wear",
+      "name": "下装",
+      "emoji": "👖"
+    },
+    {
+      "id": "shoes",
+      "category": "wear",
+      "name": "鞋履",
+      "emoji": "👟"
+    },
+    {
+      "id": "accessory",
+      "category": "wear",
+      "name": "配饰",
+      "emoji": "🧣"
+    },
+    {
+      "id": "hotel",
+      "category": "stay",
+      "name": "酒店",
+      "emoji": "🏨"
+    },
+    {
+      "id": "homestay",
+      "category": "stay",
+      "name": "民宿",
+      "emoji": "🏡"
+    },
+    {
+      "id": "camp",
+      "category": "stay",
+      "name": "露营",
+      "emoji": "⛺"
+    },
+    {
+      "id": "public",
+      "category": "travel",
+      "name": "公共交通",
+      "emoji": "🚇"
+    },
+    {
+      "id": "taxi",
+      "category": "travel",
+      "name": "打车",
+      "emoji": "🚕"
+    },
+    {
+      "id": "rail",
+      "category": "travel",
+      "name": "铁路",
+      "emoji": "🚄"
+    },
+    {
+      "id": "drive",
+      "category": "travel",
+      "name": "自驾",
+      "emoji": "🚗"
+    },
+    {
+      "id": "bike",
+      "category": "travel",
+      "name": "骑行",
+      "emoji": "🚲"
+    },
+    {
+      "id": "shopping",
+      "category": "life",
+      "name": "采购",
+      "emoji": "🛒"
+    },
+    {
+      "id": "chores",
+      "category": "life",
+      "name": "家务",
+      "emoji": "🧺"
+    },
+    {
+      "id": "health",
+      "category": "life",
+      "name": "健康",
+      "emoji": "🏋️"
+    },
+    {
+      "id": "fun",
+      "category": "life",
+      "name": "娱乐",
+      "emoji": "🎬"
+    }
+  ],
+  "groups": [
+    {
+      "id": "soymilk",
+      "subcategory": "breakfast",
+      "name": "豆浆饮品",
+      "emoji": "🥛",
+      "time": "07:30",
+      "options": [
+        {
+          "id": "soymilk-1",
+          "name": "麦当劳(群星城店)热饮",
+          "budgetCents": 2700,
+          "minutes": 10,
+          "emoji": "☕",
+          "tag": "24小时",
+          "desc": "4.4分·群星城F1·全天可买，赶时间首选",
+          "mall": "群星城"
+        },
+        {
+          "id": "soymilk-2",
+          "name": "肯德基(徐东店)豆浆",
+          "budgetCents": 2600,
+          "minutes": 10,
+          "emoji": "🥛",
+          "tag": "就近",
+          "desc": "4.4分·销品茂1F·07:00开门，顺路带一杯",
+          "mall": "中商里·销品茂"
+        },
+        {
+          "id": "soymilk-3",
+          "name": "COCO都可(大洋百货店)",
+          "budgetCents": 700,
+          "minutes": 10,
+          "emoji": "🧋",
+          "tag": "超值",
+          "desc": "7元/人·大洋百货1F·布丁奶茶招牌",
+          "mall": "大洋百货"
+        },
+        {
+          "id": "soymilk-4",
+          "name": "老汉口热干面大王(徐东四期店)",
+          "budgetCents": 700,
+          "minutes": 10,
+          "emoji": "🍜",
+          "tag": "过早",
+          "desc": "3.7分·徐东四期·赠热豆浆，03:30开门",
+          "mall": "徐东社区"
+        },
+        {
+          "id": "soymilk-5",
+          "name": "蔡姥嫡子汉味早餐(徐东馨苑店)",
+          "budgetCents": 600,
+          "minutes": 15,
+          "emoji": "🥣",
+          "tag": "实惠",
+          "desc": "4.2分·杨园南路·过早氛围足，人均6元",
+          "mall": "徐东社区"
+        }
+      ]
+    },
+    {
+      "id": "baozi",
+      "subcategory": "breakfast",
+      "name": "包点面食",
+      "emoji": "🥟",
+      "time": "08:00",
+      "options": [
+        {
+          "id": "baozi-1",
+          "name": "晓老小虾仁水饺(友谊大道店)",
+          "budgetCents": 5100,
+          "minutes": 20,
+          "emoji": "🥟",
+          "tag": "招牌",
+          "desc": "4.6分·友谊大道·虾仁锅贴皮酥馅鲜，09:30起",
+          "mall": "友谊大道"
+        },
+        {
+          "id": "baozi-2",
+          "name": "炮哥馄饨铺子(汪家墩地铁店)",
+          "budgetCents": 1200,
+          "minutes": 15,
+          "emoji": "🥟",
+          "tag": "地道",
+          "desc": "4.1分·群星城地铁负1层·07:30起，鲜肉小馄饨",
+          "mall": "群星城"
+        },
+        {
+          "id": "baozi-3",
+          "name": "袁记云饺(汪家墩店)",
+          "budgetCents": 1800,
+          "minutes": 15,
+          "emoji": "🥟",
+          "tag": "便利店",
+          "desc": "4.3分·团结名居·全天营业，云饺皮薄馅足",
+          "mall": "徐东社区"
+        },
+        {
+          "id": "baozi-4",
+          "name": "南京鸭血粉丝小笼包总店",
+          "budgetCents": 2700,
+          "minutes": 20,
+          "emoji": "🥟",
+          "tag": "汤包",
+          "desc": "4.1分·宏祥路·鸭血粉丝汤+小笼包，06:00起",
+          "mall": "徐东社区"
+        },
+        {
+          "id": "baozi-5",
+          "name": "蔡姥嫡子汉味早餐(徐东馨苑)",
+          "budgetCents": 600,
+          "minutes": 15,
+          "emoji": "🥟",
+          "tag": "汉味",
+          "desc": "4.2分·杨园南路·烧麦面窝一站式",
+          "mall": "徐东社区"
+        }
+      ]
+    },
+    {
+      "id": "noodle",
+      "subcategory": "breakfast",
+      "name": "牛肉粉面",
+      "emoji": "🍜",
+      "time": "07:30",
+      "options": [
+        {
+          "id": "noodle-1",
+          "name": "骏骏牛肉粉(徐东平价店)",
+          "budgetCents": 1600,
+          "minutes": 15,
+          "emoji": "🍜",
+          "tag": "实惠",
+          "desc": "4.4分·徐东平价F1·06:00开门，牛肉粉管饱",
+          "mall": "徐东平价"
+        },
+        {
+          "id": "noodle-2",
+          "name": "老巷鲜汤牛肉粉(徐东四期店)",
+          "budgetCents": 2000,
+          "minutes": 15,
+          "emoji": "🍜",
+          "tag": "现炒",
+          "desc": "徐东四期·鲜汤牛肉粉，06:30-22:00",
+          "mall": "徐东社区"
+        },
+        {
+          "id": "noodle-3",
+          "name": "徐家棚牛肉粉面(宏祥路店)",
+          "budgetCents": 1800,
+          "minutes": 15,
+          "emoji": "🍜",
+          "tag": "老店",
+          "desc": "4.0分·宏祥路·红油调得不错，06:00起",
+          "mall": "徐东社区"
+        },
+        {
+          "id": "noodle-4",
+          "name": "桐乡羊肉面(徐东二路店)",
+          "budgetCents": 2900,
+          "minutes": 20,
+          "emoji": "🍜",
+          "tag": "高分",
+          "desc": "4.6分·武铁佳苑·羊肉面汤浓，07:00起",
+          "mall": "徐东社区"
+        },
+        {
+          "id": "noodle-5",
+          "name": "安记波儿面(徐东店)",
+          "budgetCents": 2200,
+          "minutes": 20,
+          "emoji": "🍜",
+          "tag": "现炒",
+          "desc": "徐东·现炒酸菜牛肉臊子，配泡酸芹菜开胃",
+          "mall": "徐东社区"
+        },
+        {
+          "id": "noodle-6",
+          "name": "多加牛肉粉馆(四美塘路店)",
+          "budgetCents": 2000,
+          "minutes": 15,
+          "emoji": "🍜",
+          "tag": "过早",
+          "desc": "四美塘路·招牌牛肉粉，上午常售罄",
+          "mall": "四美塘"
+        },
+        {
+          "id": "noodle-7",
+          "name": "牛伢狗面馆(黄石路店)",
+          "budgetCents": 1700,
+          "minutes": 15,
+          "emoji": "🍜",
+          "tag": "老字号",
+          "desc": "4.3分·黄石路·牛筋软糯，06:00-14:30",
+          "mall": "黄石路"
+        }
+      ]
+    },
+    {
+      "id": "staple",
+      "subcategory": "breakfast",
+      "name": "豆皮烧麦",
+      "emoji": "🍙",
+      "time": "08:00",
+      "options": [
+        {
+          "id": "staple-1",
+          "name": "武昌重油烧梅(宏祥路店)",
+          "budgetCents": 1300,
+          "minutes": 15,
+          "emoji": "🍙",
+          "tag": "老武汉",
+          "desc": "4.1分·徐东路40号·重油烧梅，07:00-14:00",
+          "mall": "徐东社区"
+        },
+        {
+          "id": "staple-2",
+          "name": "五芳斋(群星城店)",
+          "budgetCents": 2200,
+          "minutes": 15,
+          "emoji": "🥟",
+          "tag": "老字号",
+          "desc": "3.7分·群星城B1·烧麦/粽子，08:00起",
+          "mall": "群星城"
+        },
+        {
+          "id": "staple-3",
+          "name": "严氏特色鸡冠饺(四美塘)",
+          "budgetCents": 500,
+          "minutes": 10,
+          "emoji": "🥟",
+          "tag": "碳水",
+          "desc": "四美塘·鸡冠饺蓬松，武汉过早经典",
+          "mall": "四美塘"
+        },
+        {
+          "id": "staple-4",
+          "name": "想时吻泡蛋苕粉(徐东店)",
+          "budgetCents": 2100,
+          "minutes": 15,
+          "emoji": "🍲",
+          "tag": "特色",
+          "desc": "4.1分·徐东新世界对面·玉米粉宽粉，07:00起",
+          "mall": "新世界百货"
+        },
+        {
+          "id": "staple-5",
+          "name": "德华楼(徐东新世界店)",
+          "budgetCents": 1600,
+          "minutes": 15,
+          "emoji": "🥟",
+          "tag": "古法",
+          "desc": "4.3分·新世界百货1层·老武汉味道，06:00起",
+          "mall": "新世界百货"
+        }
+      ]
+    },
+    {
+      "id": "lightb",
+      "subcategory": "breakfast",
+      "name": "轻食面包",
+      "emoji": "🥐",
+      "time": "08:30",
+      "options": [
+        {
+          "id": "lightb-1",
+          "name": "bakery 027(滨江天街)",
+          "budgetCents": 3800,
+          "minutes": 20,
+          "emoji": "🥐",
+          "tag": "现烤",
+          "desc": "滨江天街玻璃盒子·现烤面包配咖啡",
+          "mall": "滨江天街"
+        },
+        {
+          "id": "lightb-2",
+          "name": "UH祐禾(滨江天街店)",
+          "budgetCents": 3000,
+          "minutes": 20,
+          "emoji": "🍞",
+          "tag": "高分",
+          "desc": "4.6分·滨江天街B1·现烤软欧，10:00起",
+          "mall": "滨江天街"
+        },
+        {
+          "id": "lightb-3",
+          "name": "日和山茶·日式烘焙(滨江天街)",
+          "budgetCents": 3000,
+          "minutes": 20,
+          "emoji": "🥐",
+          "tag": "日式",
+          "desc": "4.6分·滨江天街B1·日式面包，10:00起",
+          "mall": "滨江天街"
+        },
+        {
+          "id": "lightb-4",
+          "name": "仟吉KenGee(徐东店)",
+          "budgetCents": 2300,
+          "minutes": 15,
+          "emoji": "🍞",
+          "tag": "连锁",
+          "desc": "4.3分·万利生活广场·生日蛋糕/面包，07:00起",
+          "mall": "徐东社区"
+        }
+      ]
+    },
+    {
+      "id": "gaifan",
+      "subcategory": "lunch",
+      "name": "简餐快餐",
+      "emoji": "🍱",
+      "time": "12:00",
+      "options": [
+        {
+          "id": "gaifan-1",
+          "name": "盛香亭转转热卤(亲橙万象汇店)",
+          "budgetCents": 5600,
+          "minutes": 35,
+          "emoji": "🍢",
+          "tag": "人气",
+          "desc": "4.4分·亲橙万象汇B1·转转热卤随便挑",
+          "mall": "亲橙万象汇"
+        },
+        {
+          "id": "gaifan-2",
+          "name": "严小饱社区家常菜",
+          "budgetCents": 4200,
+          "minutes": 30,
+          "emoji": "🍚",
+          "tag": "实惠",
+          "desc": "4.6分·徐东大街·口味稳分量足，24小时",
+          "mall": "徐东社区"
+        },
+        {
+          "id": "gaifan-3",
+          "name": "张巴适爆炒川味三绝(新世界店)",
+          "budgetCents": 4700,
+          "minutes": 35,
+          "emoji": "🌶️",
+          "tag": "下饭",
+          "desc": "4.7分·新世界百货L01F114·川味爆炒",
+          "mall": "新世界百货"
+        },
+        {
+          "id": "gaifan-4",
+          "name": "米村拌饭(亲橙万象汇店)",
+          "budgetCents": 2800,
+          "minutes": 30,
+          "emoji": "🍚",
+          "tag": "快餐",
+          "desc": "4.6分·亲橙万象汇4层L401·石锅拌饭",
+          "mall": "亲橙万象汇"
+        },
+        {
+          "id": "gaifan-5",
+          "name": "池奈日式咖喱蛋包饭(中商世界里)",
+          "budgetCents": 3500,
+          "minutes": 30,
+          "emoji": "🍛",
+          "tag": "日式",
+          "desc": "4.6分·中商世界里B1·蛋包饭，环境雅致",
+          "mall": "中商里·销品茂"
+        },
+        {
+          "id": "gaifan-6",
+          "name": "肯德基(徐东店)",
+          "budgetCents": 2600,
+          "minutes": 20,
+          "emoji": "🍗",
+          "tag": "快捷",
+          "desc": "4.4分·销品茂1F·午休快速解决",
+          "mall": "中商里·销品茂"
+        },
+        {
+          "id": "gaifan-7",
+          "name": "味千拉面(群星城店)",
+          "budgetCents": 4300,
+          "minutes": 30,
+          "emoji": "🍜",
+          "tag": "连锁",
+          "desc": "4.3分·群星城4层·豚骨拉面，24小时",
+          "mall": "群星城"
+        },
+        {
+          "id": "gaifan-8",
+          "name": "来菜·湖北头牌藕汤(销品茂店)",
+          "budgetCents": 6700,
+          "minutes": 40,
+          "emoji": "🥣",
+          "tag": "必吃榜",
+          "desc": "4.7分·销品茂5F·湖北头牌藕汤，24小时",
+          "mall": "中商里·销品茂"
+        }
+      ]
+    },
+    {
+      "id": "mian",
+      "subcategory": "lunch",
+      "name": "粉面水饺",
+      "emoji": "🍜",
+      "time": "12:00",
+      "options": [
+        {
+          "id": "mian-1",
+          "name": "晓老小虾仁水饺东北菜",
+          "budgetCents": 5100,
+          "minutes": 30,
+          "emoji": "🥟",
+          "tag": "特色",
+          "desc": "4.6分·友谊大道·虾仁水饺+东北菜，分量大",
+          "mall": "友谊大道"
+        },
+        {
+          "id": "mian-2",
+          "name": "味千拉面(群星城店)",
+          "budgetCents": 4300,
+          "minutes": 30,
+          "emoji": "🍜",
+          "tag": "连锁",
+          "desc": "4.3分·群星城EL4·日式拉面",
+          "mall": "群星城"
+        },
+        {
+          "id": "mian-3",
+          "name": "担担面(中力企业大厦店)",
+          "budgetCents": 1300,
+          "minutes": 20,
+          "emoji": "🍜",
+          "tag": "实惠",
+          "desc": "4.0分·中力大厦1楼·06:00-21:00",
+          "mall": "徐东社区"
+        }
+      ]
+    },
+    {
+      "id": "light",
+      "subcategory": "lunch",
+      "name": "轻食沙拉",
+      "emoji": "🥗",
+      "time": "12:00",
+      "options": [
+        {
+          "id": "light-1",
+          "name": "奈雪green(群星城店)",
+          "budgetCents": 2200,
+          "minutes": 25,
+          "emoji": "🥗",
+          "tag": "低卡",
+          "desc": "群星城一楼·元气牛肉泡菜谷物碗",
+          "mall": "群星城"
+        },
+        {
+          "id": "light-2",
+          "name": "Merry美茹创意蔬食(亲橙万象汇)",
+          "budgetCents": 6500,
+          "minutes": 40,
+          "emoji": "🥬",
+          "tag": "华中首店",
+          "desc": "创意美蔬+天然烘焙，无国界融合餐厅",
+          "mall": "亲橙万象汇"
+        },
+        {
+          "id": "light-3",
+          "name": "PoDo创意料理(武昌万象城)",
+          "budgetCents": 7800,
+          "minutes": 45,
+          "emoji": "🍱",
+          "tag": "高分",
+          "desc": "4.8分·万象城7楼·创意料理，环境出片",
+          "mall": "武昌万象城"
+        },
+        {
+          "id": "light-4",
+          "name": "绿洲Oasis(滨江天街店)",
+          "budgetCents": 11200,
+          "minutes": 50,
+          "emoji": "🥗",
+          "tag": "江景",
+          "desc": "4.7分·滨江天街B1栖光庭院·轻食融合",
+          "mall": "滨江天街"
+        }
+      ]
+    },
+    {
+      "id": "yue",
+      "subcategory": "lunch",
+      "name": "粤菜茶点",
+      "emoji": "🥢",
+      "time": "12:00",
+      "options": [
+        {
+          "id": "yue-1",
+          "name": "南棠馆粤菜坊(销品茂店)",
+          "budgetCents": 9200,
+          "minutes": 50,
+          "emoji": "🥢",
+          "tag": "高分",
+          "desc": "4.8分·销品茂2F·古树红茶解腻，粤菜点心地道",
+          "mall": "中商里·销品茂"
+        },
+        {
+          "id": "yue-2",
+          "name": "茶港·点心·粤菜(群星城店)",
+          "budgetCents": 6000,
+          "minutes": 45,
+          "emoji": "🥢",
+          "tag": "招牌",
+          "desc": "4.6分·群星城EB1·招牌水晶虾饺，虾超级弹",
+          "mall": "群星城"
+        },
+        {
+          "id": "yue-3",
+          "name": "茶港·点心·粤菜(销品茂店)",
+          "budgetCents": 6400,
+          "minutes": 45,
+          "emoji": "🦐",
+          "tag": "粤式",
+          "desc": "4.6分·销品茂五层5014·新菜品味道不错",
+          "mall": "中商里·销品茂"
+        },
+        {
+          "id": "yue-4",
+          "name": "炳炉·新派粤菜(武昌万象城店)",
+          "budgetCents": 9500,
+          "minutes": 55,
+          "emoji": "🍤",
+          "tag": "精致",
+          "desc": "4.8分·万象城L4·新派粤菜，11:00起",
+          "mall": "武昌万象城"
+        },
+        {
+          "id": "yue-5",
+          "name": "锦辉潮州酒楼(数创大厦店)",
+          "budgetCents": 27300,
+          "minutes": 90,
+          "emoji": "🦀",
+          "tag": "高端",
+          "desc": "4.3分·数创大厦3层·潮州菜，人均273",
+          "mall": "数创大厦"
+        },
+        {
+          "id": "yue-6",
+          "name": "烔记TUNGKEE酒家(徐东滨江店)",
+          "budgetCents": 11100,
+          "minutes": 60,
+          "emoji": "🥢",
+          "tag": "粤菜",
+          "desc": "4.4分·友谊大道5楼·粤菜酒家",
+          "mall": "友谊大道"
+        }
+      ]
+    },
+    {
+      "id": "sichuan",
+      "subcategory": "lunch",
+      "name": "川湘风味",
+      "emoji": "🌶️",
+      "time": "12:00",
+      "options": [
+        {
+          "id": "sichuan-1",
+          "name": "上河川·古法川菜(武昌万象城店)",
+          "budgetCents": 5900,
+          "minutes": 40,
+          "emoji": "🌶️",
+          "tag": "高分",
+          "desc": "4.7分·万象城7楼·古法川菜，09:00-24:00",
+          "mall": "武昌万象城"
+        },
+        {
+          "id": "sichuan-2",
+          "name": "兰湘子·湘菜小炒(亲橙万象汇店)",
+          "budgetCents": 5600,
+          "minutes": 40,
+          "emoji": "🔥",
+          "tag": "高分",
+          "desc": "4.8分·亲橙万象汇4层L409·湘菜小炒",
+          "mall": "亲橙万象汇"
+        },
+        {
+          "id": "sichuan-3",
+          "name": "赴容·川菜小馆(亲橙万象汇店)",
+          "budgetCents": 6500,
+          "minutes": 40,
+          "emoji": "🔥",
+          "tag": "主厨菜",
+          "desc": "三十年川菜主理人，亲橙万象汇内",
+          "mall": "亲橙万象汇"
+        },
+        {
+          "id": "sichuan-4",
+          "name": "清池·川小馆(亲橙万象汇店)",
+          "budgetCents": 6700,
+          "minutes": 40,
+          "emoji": "🌶️",
+          "tag": "口碑",
+          "desc": "4.6分·亲橙万象汇4楼L418·川味小馆",
+          "mall": "亲橙万象汇"
+        },
+        {
+          "id": "sichuan-5",
+          "name": "新太二·鲜料川菜(销品茂店)",
+          "budgetCents": 7300,
+          "minutes": 45,
+          "emoji": "🌶️",
+          "tag": "连锁",
+          "desc": "4.6分·中商世界里·鲜料川菜",
+          "mall": "中商里·销品茂"
+        },
+        {
+          "id": "sichuan-6",
+          "name": "壹盏灯(群星城店)",
+          "budgetCents": 6700,
+          "minutes": 45,
+          "emoji": "🔥",
+          "tag": "湘菜",
+          "desc": "4.3分·群星城4楼WL4·河蚌干锅、泡椒牛肉",
+          "mall": "群星城"
+        },
+        {
+          "id": "sichuan-7",
+          "name": "小骆川菜馆(徐东店)",
+          "budgetCents": 7500,
+          "minutes": 40,
+          "emoji": "🌶️",
+          "tag": "必吃榜",
+          "desc": "4.7分·武铁佳苑·尖椒兔、鱼香肉丝",
+          "mall": "徐东社区"
+        },
+        {
+          "id": "sichuan-8",
+          "name": "大碗先生·家常湘菜(亲橙万象汇)",
+          "budgetCents": 3700,
+          "minutes": 35,
+          "emoji": "🍚",
+          "tag": "实惠",
+          "desc": "4.7分·亲橙万象汇4楼L427·家常湘菜",
+          "mall": "亲橙万象汇"
+        },
+        {
+          "id": "sichuan-9",
+          "name": "绿草地·湘菜(亲橙万象汇店)",
+          "budgetCents": 4800,
+          "minutes": 40,
+          "emoji": "🌶️",
+          "tag": "连锁",
+          "desc": "4.6分·亲橙万象汇3楼L3-310·湘菜",
+          "mall": "亲橙万象汇"
+        },
+        {
+          "id": "sichuan-10",
+          "name": "醉川里川菜·冷锅鱼(徐东店)",
+          "budgetCents": 4800,
+          "minutes": 40,
+          "emoji": "🐟",
+          "tag": "豆花饭",
+          "desc": "4.4分·徐东二路·泡菜冷锅鱼、成都家常菜",
+          "mall": "徐东社区"
+        },
+        {
+          "id": "sichuan-11",
+          "name": "三川麻辣风(销品茂店)",
+          "budgetCents": 5600,
+          "minutes": 45,
+          "emoji": "🌶️",
+          "tag": "老牌",
+          "desc": "4.2分·销品茂5楼·水煮鱼、麻辣香锅",
+          "mall": "中商里·销品茂"
+        }
+      ]
+    },
+    {
+      "id": "rihan",
+      "subcategory": "lunch",
+      "name": "日韩料理",
+      "emoji": "🍣",
+      "time": "12:00",
+      "options": [
+        {
+          "id": "rihan-1",
+          "name": "一绪に寿喜烧(武昌万象城店)",
+          "budgetCents": 19400,
+          "minutes": 70,
+          "emoji": "🥩",
+          "tag": "放题",
+          "desc": "4.7分·万象城L6·和牛寿喜烧自助",
+          "mall": "武昌万象城"
+        },
+        {
+          "id": "rihan-2",
+          "name": "牛New寿喜烧(武昌万象城店)",
+          "budgetCents": 19400,
+          "minutes": 70,
+          "emoji": "🥩",
+          "tag": "排队王",
+          "desc": "M级和牛无限畅吃，万象城L7，高峰排队2小时",
+          "mall": "武昌万象城"
+        },
+        {
+          "id": "rihan-3",
+          "name": "如鮨寿司(滨江天街店)",
+          "budgetCents": 9400,
+          "minutes": 45,
+          "emoji": "🍣",
+          "tag": "网红",
+          "desc": "4.4分·滨江天街5层·海底捞平价回转寿司，200+款",
+          "mall": "滨江天街"
+        },
+        {
+          "id": "rihan-4",
+          "name": "滨寿司(武昌万象城店)",
+          "budgetCents": 9100,
+          "minutes": 45,
+          "emoji": "🍣",
+          "tag": "回转",
+          "desc": "4.4分·万象城·回转寿司，10:00-21:30",
+          "mall": "武昌万象城"
+        },
+        {
+          "id": "rihan-5",
+          "name": "麻布食堂Azabu(武昌万象城店)",
+          "budgetCents": 9300,
+          "minutes": 50,
+          "emoji": "🍶",
+          "tag": "居酒屋",
+          "desc": "4.4分·万象城B1下沉广场·日料小馆",
+          "mall": "武昌万象城"
+        },
+        {
+          "id": "rihan-6",
+          "name": "NEED创意韩国料理(武昌万象城)",
+          "budgetCents": 10200,
+          "minutes": 50,
+          "emoji": "🍲",
+          "tag": "韩料",
+          "desc": "4.7分·万象城B1·创意韩料，氛围温馨",
+          "mall": "武昌万象城"
+        },
+        {
+          "id": "rihan-7",
+          "name": "仓桥家·焗寿司(销品茂店)",
+          "budgetCents": 7200,
+          "minutes": 45,
+          "emoji": "🍣",
+          "tag": "高分",
+          "desc": "4.8分·中商世界里5层·脆脆沙律卷必点",
+          "mall": "中商里·销品茂"
+        },
+        {
+          "id": "rihan-8",
+          "name": "米村拌饭(亲橙万象汇店)",
+          "budgetCents": 2800,
+          "minutes": 30,
+          "emoji": "🍚",
+          "tag": "韩式",
+          "desc": "4.6分·亲橙万象汇4层·石锅拌饭",
+          "mall": "亲橙万象汇"
+        },
+        {
+          "id": "rihan-9",
+          "name": "金韩宫韩国烧烤(销品茂店)",
+          "budgetCents": 5900,
+          "minutes": 55,
+          "emoji": "🥩",
+          "tag": "烤肉",
+          "desc": "4.5分·销品茂5楼·烤五花肉、石锅拌饭",
+          "mall": "中商里·销品茂"
+        }
+      ]
+    },
+    {
+      "id": "yunhui",
+      "subcategory": "lunch",
+      "name": "云贵创意菜",
+      "emoji": "🍲",
+      "time": "12:00",
+      "options": [
+        {
+          "id": "yunhui-1",
+          "name": "山蕉Basjoo·云南傣家菜(万象城)",
+          "budgetCents": 12000,
+          "minutes": 55,
+          "emoji": "🌿",
+          "tag": "云南味",
+          "desc": "4.7分·万象城5楼·云南傣家菜",
+          "mall": "武昌万象城"
+        },
+        {
+          "id": "yunhui-2",
+          "name": "野果yeego·云贵菜(武昌万象城)",
+          "budgetCents": 10900,
+          "minutes": 50,
+          "emoji": "🍋",
+          "tag": "酸汤",
+          "desc": "4.4分·万象城B1·云贵酸汤风味",
+          "mall": "武昌万象城"
+        },
+        {
+          "id": "yunhui-3",
+          "name": "山野板扎·云贵川bistro(万象汇)",
+          "budgetCents": 8800,
+          "minutes": 45,
+          "emoji": "🥘",
+          "tag": "华中首店",
+          "desc": "创意美蔬+山野轻奢，云贵川融合",
+          "mall": "亲橙万象汇"
+        },
+        {
+          "id": "yunhui-4",
+          "name": "盐岸·贵阳烤鸡·贵州菜(滨江天街)",
+          "budgetCents": 8900,
+          "minutes": 50,
+          "emoji": "🐔",
+          "tag": "贵州味",
+          "desc": "4.7分·滨江天街B1栖光庭院·贵阳烤鸡",
+          "mall": "滨江天街"
+        }
+      ]
+    },
+    {
+      "id": "hubei_l",
+      "subcategory": "lunch",
+      "name": "湖北菜",
+      "emoji": "🥘",
+      "time": "12:00",
+      "options": [
+        {
+          "id": "hubei_l-1",
+          "name": "楚采·新楚菜(销品茂店)",
+          "budgetCents": 7400,
+          "minutes": 50,
+          "emoji": "🥘",
+          "tag": "高分",
+          "desc": "4.8分·销品茂L4-101·新派楚菜，服务贴心",
+          "mall": "中商里·销品茂"
+        },
+        {
+          "id": "hubei_l-2",
+          "name": "楚山晓·湖北菜(亲橙万象汇店)",
+          "budgetCents": 6800,
+          "minutes": 50,
+          "emoji": "🐟",
+          "tag": "湖北味",
+          "desc": "4.6分·亲橙万象汇3层L305·湖北菜",
+          "mall": "亲橙万象汇"
+        },
+        {
+          "id": "hubei_l-3",
+          "name": "藕巷·老汉口城市味道(万象汇)",
+          "budgetCents": 6600,
+          "minutes": 50,
+          "emoji": "🥣",
+          "tag": "汉味",
+          "desc": "4.6分·亲橙万象汇4层L405·老汉口味道",
+          "mall": "亲橙万象汇"
+        },
+        {
+          "id": "hubei_l-4",
+          "name": "U你天然调味(群星城店)",
+          "budgetCents": 7900,
+          "minutes": 50,
+          "emoji": "🍲",
+          "tag": "高分",
+          "desc": "4.6分·群星城F5·复古风格湖北菜",
+          "mall": "群星城"
+        },
+        {
+          "id": "hubei_l-5",
+          "name": "荷花亭·湖北融合菜(销品茂店)",
+          "budgetCents": 6200,
+          "minutes": 60,
+          "emoji": "🥘",
+          "tag": "融合",
+          "desc": "4.3分·销品茂5楼·漏奶华好吃，融合菜下饭",
+          "mall": "中商里·销品茂"
+        },
+        {
+          "id": "hubei_l-6",
+          "name": "江南别院·湖北菜(滨江天街店)",
+          "budgetCents": 7700,
+          "minutes": 55,
+          "emoji": "🏞️",
+          "tag": "江景",
+          "desc": "4.7分·滨江天街5楼·瞰江旗舰店",
+          "mall": "滨江天街"
+        }
+      ]
+    },
+    {
+      "id": "west",
+      "subcategory": "lunch",
+      "name": "西餐牛排",
+      "emoji": "🍝",
+      "time": "12:00",
+      "options": [
+        {
+          "id": "west-1",
+          "name": "必胜客(徐东店)",
+          "budgetCents": 5100,
+          "minutes": 50,
+          "emoji": "🍕",
+          "tag": "连锁",
+          "desc": "4.7分·销品茂1F·披萨，10:00-22:00",
+          "mall": "中商里·销品茂"
+        },
+        {
+          "id": "west-2",
+          "name": "豪客来牛排(亲橙万象汇店)",
+          "budgetCents": 7900,
+          "minutes": 55,
+          "emoji": "🥩",
+          "tag": "牛排",
+          "desc": "4.6分·亲橙万象汇3层L309·牛排套餐",
+          "mall": "亲橙万象汇"
+        },
+        {
+          "id": "west-3",
+          "name": "半秋山西餐厅(销品茂店)",
+          "budgetCents": 7000,
+          "minutes": 55,
+          "emoji": "🍝",
+          "tag": "西餐",
+          "desc": "4.3分·销品茂F3·氛围感十足，安静聊天",
+          "mall": "中商里·销品茂"
+        },
+        {
+          "id": "west-4",
+          "name": "斗牛士西餐厅(大洋百货店)",
+          "budgetCents": 8500,
+          "minutes": 60,
+          "emoji": "🥩",
+          "tag": "西餐",
+          "desc": "大洋百货·牛排西餐，商圈老牌",
+          "mall": "大洋百货"
+        }
+      ]
+    },
+    {
+      "id": "north",
+      "subcategory": "lunch",
+      "name": "东北家常菜",
+      "emoji": "🥘",
+      "time": "12:00",
+      "options": [
+        {
+          "id": "north-1",
+          "name": "大军老东北家乡菜粗粮馆",
+          "budgetCents": 5700,
+          "minutes": 50,
+          "emoji": "🥟",
+          "tag": "必吃榜",
+          "desc": "4.7分·新世纪花园·软炸鲜蘑，粗粮家常",
+          "mall": "徐东社区"
+        },
+        {
+          "id": "north-2",
+          "name": "东北印象铁锅炖(团结大道店)",
+          "budgetCents": 5200,
+          "minutes": 55,
+          "emoji": "🍲",
+          "tag": "铁锅炖",
+          "desc": "4.3分·团结名居枫园·铁锅炖家乡菜",
+          "mall": "徐东社区"
+        },
+        {
+          "id": "north-3",
+          "name": "小美与大壮·东北烤肉(M758)",
+          "budgetCents": 8700,
+          "minutes": 70,
+          "emoji": "🥩",
+          "tag": "高分",
+          "desc": "4.7分·徐家棚站M758·东北烤肉",
+          "mall": "滨江天街"
+        },
+        {
+          "id": "north-4",
+          "name": "晓老小虾仁水饺东北菜",
+          "budgetCents": 5100,
+          "minutes": 40,
+          "emoji": "🥟",
+          "tag": "饺子",
+          "desc": "4.6分·友谊大道·东北菜+虾仁水饺",
+          "mall": "友谊大道"
+        }
+      ]
+    },
+    {
+      "id": "huoguo",
+      "subcategory": "dinner",
+      "name": "火锅",
+      "emoji": "🍲",
+      "time": "19:00",
+      "options": [
+        {
+          "id": "huoguo-1",
+          "name": "牛老三潮汕牛肉火锅(徐东店)",
+          "budgetCents": 9700,
+          "minutes": 90,
+          "emoji": "🍲",
+          "tag": "高分",
+          "desc": "4.8分·徐东地铁D口·鲜切牛肉",
+          "mall": "徐东社区"
+        },
+        {
+          "id": "huoguo-2",
+          "name": "巴奴毛肚火锅(武昌万象城店)",
+          "budgetCents": 14600,
+          "minutes": 100,
+          "emoji": "🌶️",
+          "tag": "排队王",
+          "desc": "4.8分·万象城L7·毛肚火锅，全天营业",
+          "mall": "武昌万象城"
+        },
+        {
+          "id": "huoguo-3",
+          "name": "矮板凳·重庆老火锅(武汉首店)",
+          "budgetCents": 9200,
+          "minutes": 100,
+          "emoji": "🔥",
+          "tag": "江景",
+          "desc": "4.8分·滨江天街6楼·180度俯瞰长江江景",
+          "mall": "滨江天街"
+        },
+        {
+          "id": "huoguo-4",
+          "name": "海底捞大排档火锅(滨江天街)",
+          "budgetCents": 10000,
+          "minutes": 100,
+          "emoji": "🍲",
+          "tag": "服务",
+          "desc": "4.7分·滨江天街6层·10:00-07:00",
+          "mall": "滨江天街"
+        },
+        {
+          "id": "huoguo-5",
+          "name": "海底捞火锅(群星城店)",
+          "budgetCents": 9900,
+          "minutes": 100,
+          "emoji": "🍲",
+          "tag": "服务",
+          "desc": "4.8分·群星城4层·服务贴心",
+          "mall": "群星城"
+        },
+        {
+          "id": "huoguo-6",
+          "name": "四膳·海鲜火锅(亲橙万象汇店)",
+          "budgetCents": 10200,
+          "minutes": 90,
+          "emoji": "🦐",
+          "tag": "排队王",
+          "desc": "4.7分·亲橙万象汇5楼L523·夜宵到02:00",
+          "mall": "亲橙万象汇"
+        },
+        {
+          "id": "huoguo-7",
+          "name": "四膳海鲜火锅(武昌万象城店)",
+          "budgetCents": 10200,
+          "minutes": 90,
+          "emoji": "🦐",
+          "tag": "市集",
+          "desc": "4.7分·万象城7楼·海鲜集市自选，3.9元起",
+          "mall": "武昌万象城"
+        },
+        {
+          "id": "huoguo-8",
+          "name": "烟屿鲜物·脆鲩鱼火锅(滨江天街)",
+          "budgetCents": 9600,
+          "minutes": 90,
+          "emoji": "🐟",
+          "tag": "高分",
+          "desc": "4.7分·滨江天街B1·脆鲩鱼火锅，24小时",
+          "mall": "滨江天街"
+        },
+        {
+          "id": "huoguo-9",
+          "name": "一根葱社区火锅(大连路店)",
+          "budgetCents": 9900,
+          "minutes": 90,
+          "emoji": "🍲",
+          "tag": "社区",
+          "desc": "4.4分·大连路·贡菜必点，武汉二中旁",
+          "mall": "徐东社区"
+        },
+        {
+          "id": "huoguo-10",
+          "name": "胖怪牛(团结大道店)",
+          "budgetCents": 5200,
+          "minutes": 80,
+          "emoji": "🍲",
+          "tag": "牛骨头",
+          "desc": "4.4分·团结新村·牛骨头火锅，汪家墩A口",
+          "mall": "徐东社区"
+        },
+        {
+          "id": "huoguo-11",
+          "name": "京前老北京涮肉·烤鸭(销品茂)",
+          "budgetCents": 7400,
+          "minutes": 80,
+          "emoji": "🦆",
+          "tag": "涮肉",
+          "desc": "4.6分·销品茂4层·老北京涮肉烤鸭",
+          "mall": "中商里·销品茂"
+        },
+        {
+          "id": "huoguo-12",
+          "name": "火瀑椒麻火锅(大洋百货店)",
+          "budgetCents": 8800,
+          "minutes": 90,
+          "emoji": "🌶️",
+          "tag": "椒麻",
+          "desc": "大洋百货·椒麻火锅，人气商圈店",
+          "mall": "大洋百货"
+        }
+      ]
+    },
+    {
+      "id": "homedish",
+      "subcategory": "dinner",
+      "name": "家常菜",
+      "emoji": "🍚",
+      "time": "18:30",
+      "options": [
+        {
+          "id": "homedish-1",
+          "name": "严小饱社区家常菜",
+          "budgetCents": 4200,
+          "minutes": 45,
+          "emoji": "🍚",
+          "tag": "家常",
+          "desc": "4.6分·502米·像回家吃饭，24小时",
+          "mall": "徐东社区"
+        },
+        {
+          "id": "homedish-2",
+          "name": "老妈烧菜馆·牛板筋大王(徐东)",
+          "budgetCents": 6400,
+          "minutes": 55,
+          "emoji": "🍖",
+          "tag": "必吃榜",
+          "desc": "4.3分·徐东路40号·招牌牛板筋双拼",
+          "mall": "徐东社区"
+        },
+        {
+          "id": "homedish-3",
+          "name": "虾皇·油焖大虾(武车路店)",
+          "budgetCents": 8700,
+          "minutes": 75,
+          "emoji": "🦞",
+          "tag": "招牌",
+          "desc": "4.4分·武车路·非遗油焖大虾，夜宵首选",
+          "mall": "武车路"
+        },
+        {
+          "id": "homedish-4",
+          "name": "旺角烧菜馆(宏茂巷)",
+          "budgetCents": 4900,
+          "minutes": 50,
+          "emoji": "🐟",
+          "tag": "口碑",
+          "desc": "4.2分·团结村王家墩·干烧小黄鱼",
+          "mall": "徐东社区"
+        },
+        {
+          "id": "homedish-5",
+          "name": "明记·明小灶武汉老味道",
+          "budgetCents": 6800,
+          "minutes": 55,
+          "emoji": "🥘",
+          "tag": "老味道",
+          "desc": "4.4分·徐东大街43号·武汉老味道",
+          "mall": "徐东社区"
+        },
+        {
+          "id": "homedish-6",
+          "name": "元银甲·湖北地标美食(徐东店)",
+          "budgetCents": 6600,
+          "minutes": 55,
+          "emoji": "🥘",
+          "tag": "地标",
+          "desc": "4.6分·武铁佳苑·湖北地标美食",
+          "mall": "徐东社区"
+        },
+        {
+          "id": "homedish-7",
+          "name": "徐东小院·鲜鱼土菜馆",
+          "budgetCents": 5600,
+          "minutes": 50,
+          "emoji": "🐟",
+          "tag": "土菜",
+          "desc": "4.4分·徐东一路特1号·鲜鱼土菜",
+          "mall": "徐东社区"
+        },
+        {
+          "id": "homedish-8",
+          "name": "宝翠花园餐厅(沙湖店)",
+          "budgetCents": 10800,
+          "minutes": 70,
+          "emoji": "🥘",
+          "tag": "花园",
+          "desc": "4.4分·沙湖路·复古怀旧，湖北菜",
+          "mall": "沙湖"
+        },
+        {
+          "id": "homedish-9",
+          "name": "肖记公安牛肉鱼杂馆(秦园路)",
+          "budgetCents": 7600,
+          "minutes": 60,
+          "emoji": "🐟",
+          "tag": "非遗",
+          "desc": "4.7分·秦园路直营店·公安牛肉鱼杂",
+          "mall": "秦园路"
+        },
+        {
+          "id": "homedish-10",
+          "name": "老大姐农家菜馆(秦园路店)",
+          "budgetCents": 4900,
+          "minutes": 50,
+          "emoji": "🥬",
+          "tag": "农家",
+          "desc": "4.2分·秦园路·团结名居·农家菜",
+          "mall": "秦园路"
+        },
+        {
+          "id": "homedish-11",
+          "name": "荆州土菜馆(团结大道店)",
+          "budgetCents": 6400,
+          "minutes": 55,
+          "emoji": "🍲",
+          "tag": "土菜",
+          "desc": "4.3分·团结新村·招牌烧鸡公",
+          "mall": "徐东社区"
+        },
+        {
+          "id": "homedish-12",
+          "name": "冯记贺胜桥土鸡汤(盛世徐东)",
+          "budgetCents": 2400,
+          "minutes": 45,
+          "emoji": "🍜",
+          "tag": "鸡汤",
+          "desc": "4.0分·盛世徐东·土鸡汤清澈透明",
+          "mall": "徐东社区"
+        }
+      ]
+    },
+    {
+      "id": "bbq",
+      "subcategory": "dinner",
+      "name": "烧烤烤肉",
+      "emoji": "🍢",
+      "time": "19:30",
+      "options": [
+        {
+          "id": "bbq-1",
+          "name": "名家大作·朝鲜族自助烤肉(万象汇)",
+          "budgetCents": 8700,
+          "minutes": 90,
+          "emoji": "🥩",
+          "tag": "自助",
+          "desc": "4.4分·亲橙万象汇5楼516·烤肉自助",
+          "mall": "亲橙万象汇"
+        },
+        {
+          "id": "bbq-2",
+          "name": "炽城·烤肉名家(销品茂店)",
+          "budgetCents": 10000,
+          "minutes": 90,
+          "emoji": "🔥",
+          "tag": "烤肉",
+          "desc": "4.4分·销品茂5F·韩式烤肉，11:00-22:30",
+          "mall": "中商里·销品茂"
+        },
+        {
+          "id": "bbq-3",
+          "name": "金韩宫韩国烧烤(销品茂店)",
+          "budgetCents": 5900,
+          "minutes": 70,
+          "emoji": "🥩",
+          "tag": "烤肉",
+          "desc": "4.5分·销品茂5楼·烤五花肉",
+          "mall": "中商里·销品茂"
+        },
+        {
+          "id": "bbq-4",
+          "name": "小民大排档(徐东店)",
+          "budgetCents": 8100,
+          "minutes": 70,
+          "emoji": "🍢",
+          "tag": "夜宵",
+          "desc": "4.3分·徐东·招牌凤爪，16:30-01:30",
+          "mall": "徐东社区"
+        },
+        {
+          "id": "bbq-5",
+          "name": "樊婆娘聚味大排档(群星城)",
+          "budgetCents": 4900,
+          "minutes": 70,
+          "emoji": "🍢",
+          "tag": "大排档",
+          "desc": "4.4分·群星城·徐东路40号，16:00-02:00",
+          "mall": "群星城"
+        },
+        {
+          "id": "bbq-6",
+          "name": "聚味·渔小鲜海鲜烧烤(徐东总店)",
+          "budgetCents": 10400,
+          "minutes": 90,
+          "emoji": "🦐",
+          "tag": "海鲜",
+          "desc": "4.7分·宏祥路·海鲜烧烤大排档",
+          "mall": "徐东社区"
+        },
+        {
+          "id": "bbq-7",
+          "name": "胖记烤肉(奥山世纪城店)",
+          "budgetCents": 6700,
+          "minutes": 80,
+          "emoji": "🥓",
+          "tag": "串烤",
+          "desc": "4.6分·奥山世纪城·牛仔粒必点",
+          "mall": "徐东社区"
+        },
+        {
+          "id": "bbq-8",
+          "name": "土大炮焖烤(才华街店)",
+          "budgetCents": 7500,
+          "minutes": 80,
+          "emoji": "🍖",
+          "tag": "焖烤",
+          "desc": "大众点评必吃榜·才华街·原四美塘店",
+          "mall": "四美塘"
+        }
+      ]
+    },
+    {
+      "id": "buffet",
+      "subcategory": "dinner",
+      "name": "自助放题",
+      "emoji": "🍽️",
+      "time": "19:00",
+      "options": [
+        {
+          "id": "buffet-1",
+          "name": "亚马逊环球美食百汇(销品茂店)",
+          "budgetCents": 15600,
+          "minutes": 120,
+          "emoji": "🍽️",
+          "tag": "聚会",
+          "desc": "4.7分·销品茂3F·环球美食自助",
+          "mall": "中商里·销品茂"
+        },
+        {
+          "id": "buffet-2",
+          "name": "一绪に寿喜烧(武昌万象城店)",
+          "budgetCents": 19400,
+          "minutes": 110,
+          "emoji": "🥩",
+          "tag": "高端",
+          "desc": "4.7分·万象城L6·和牛+海鲜自助",
+          "mall": "武昌万象城"
+        },
+        {
+          "id": "buffet-3",
+          "name": "丸美·万鱼藏海鲜放题(滨江天街)",
+          "budgetCents": 26600,
+          "minutes": 120,
+          "emoji": "🦀",
+          "tag": "高端",
+          "desc": "4.4分·滨江天街5层·海鲜放题",
+          "mall": "滨江天街"
+        },
+        {
+          "id": "buffet-4",
+          "name": "宏顺足道·自助餐(徐东店)",
+          "budgetCents": 14700,
+          "minutes": 120,
+          "emoji": "🍱",
+          "tag": "全能",
+          "desc": "4.3分·徐东院子5楼·10:00-03:30",
+          "mall": "徐东社区"
+        },
+        {
+          "id": "buffet-5",
+          "name": "名家大作·朝鲜族自助烤肉",
+          "budgetCents": 8700,
+          "minutes": 90,
+          "emoji": "🥩",
+          "tag": "烤肉",
+          "desc": "4.4分·亲橙万象汇5楼·烤肉自助",
+          "mall": "亲橙万象汇"
+        }
+      ]
+    },
+    {
+      "id": "seafood",
+      "subcategory": "dinner",
+      "name": "海鲜",
+      "emoji": "🦀",
+      "time": "19:00",
+      "options": [
+        {
+          "id": "seafood-1",
+          "name": "新极膳·海鲜艺食料理(万象汇)",
+          "budgetCents": 27400,
+          "minutes": 100,
+          "emoji": "🦐",
+          "tag": "高端",
+          "desc": "4.8分·亲橙万象汇6层L612·海鲜艺食",
+          "mall": "亲橙万象汇"
+        },
+        {
+          "id": "seafood-2",
+          "name": "蟹后(徐东店)",
+          "budgetCents": 9500,
+          "minutes": 80,
+          "emoji": "🦀",
+          "tag": "海鲜",
+          "desc": "4.7分·宏祥路25-2号·海鲜，11:30-01:30",
+          "mall": "徐东社区"
+        },
+        {
+          "id": "seafood-3",
+          "name": "一品天下·海鲜粥烧烤大排档(徐东)",
+          "budgetCents": 8800,
+          "minutes": 80,
+          "emoji": "🦐",
+          "tag": "必吃榜",
+          "desc": "大众点评必吃榜·徐东店·海鲜粥+烧烤",
+          "mall": "徐东社区"
+        },
+        {
+          "id": "seafood-4",
+          "name": "永信海鲜(总店)",
+          "budgetCents": 12000,
+          "minutes": 90,
+          "emoji": "🦀",
+          "tag": "必吃榜",
+          "desc": "大众点评必吃榜·武汉海鲜老店",
+          "mall": "徐东社区"
+        }
+      ]
+    },
+    {
+      "id": "jingshi",
+      "subcategory": "dinner",
+      "name": "精致江景",
+      "emoji": "🌊",
+      "time": "19:00",
+      "options": [
+        {
+          "id": "jingshi-1",
+          "name": "长江印象餐厅",
+          "budgetCents": 11500,
+          "minutes": 80,
+          "emoji": "🌊",
+          "tag": "江景",
+          "desc": "4.6分·临江大道·生态文化长廊·私密性好",
+          "mall": "和平大道"
+        },
+        {
+          "id": "jingshi-2",
+          "name": "长江客厅·珍选新楚菜(月亮湾)",
+          "budgetCents": 13700,
+          "minutes": 75,
+          "emoji": "🌊",
+          "tag": "江景",
+          "desc": "4.8分·月亮湾·临江景观台，武汉首店",
+          "mall": "和平大道"
+        },
+        {
+          "id": "jingshi-3",
+          "name": "畔江阁融味餐厅",
+          "budgetCents": 8400,
+          "minutes": 70,
+          "emoji": "🏞️",
+          "tag": "江景",
+          "desc": "4.4分·徐家棚地铁T出口·融味餐厅",
+          "mall": "徐家棚"
+        },
+        {
+          "id": "jingshi-4",
+          "name": "盐甜记·江城繁花·汉派食集",
+          "budgetCents": 4700,
+          "minutes": 60,
+          "emoji": "🌸",
+          "tag": "汉派",
+          "desc": "4.3分·和平大道与团结路·汉味食集",
+          "mall": "徐家棚"
+        }
+      ]
+    },
+    {
+      "id": "coffee",
+      "subcategory": "drink",
+      "name": "咖啡",
+      "emoji": "☕",
+      "time": "15:00",
+      "options": [
+        {
+          "id": "coffee-1",
+          "name": "瑞幸咖啡(徐东新世界百货店)",
+          "budgetCents": 1300,
+          "minutes": 10,
+          "emoji": "☕",
+          "tag": "性价比",
+          "desc": "4.3分·新世界百货F2·每周优惠券",
+          "mall": "新世界百货"
+        },
+        {
+          "id": "coffee-2",
+          "name": "星巴克(徐东新世界店)",
+          "budgetCents": 4200,
+          "minutes": 20,
+          "emoji": "☕",
+          "tag": "连锁",
+          "desc": "新世界百货1楼·08:00-24:00，可可卡布奇诺",
+          "mall": "新世界百货"
+        },
+        {
+          "id": "coffee-3",
+          "name": "星巴克(徐东销品茂店)",
+          "budgetCents": 4200,
+          "minutes": 20,
+          "emoji": "☕",
+          "tag": "连锁",
+          "desc": "4.5分·销品茂1楼·现磨咖啡",
+          "mall": "中商里·销品茂"
+        },
+        {
+          "id": "coffee-4",
+          "name": "太犇牛手作茶铺(武昌万象城)",
+          "budgetCents": 1800,
+          "minutes": 15,
+          "emoji": "🧋",
+          "tag": "手作",
+          "desc": "4.3分·万象城B1F·手作茶铺",
+          "mall": "武昌万象城"
+        }
+      ]
+    },
+    {
+      "id": "tea",
+      "subcategory": "drink",
+      "name": "奶茶果茶",
+      "emoji": "🧋",
+      "time": "15:00",
+      "options": [
+        {
+          "id": "tea-1",
+          "name": "茶颜悦色(昙华林店)",
+          "budgetCents": 1800,
+          "minutes": 15,
+          "emoji": "🧋",
+          "tag": "网红",
+          "desc": "4.4分·昙华林·古色古香，点单不排队",
+          "mall": "昙华林"
+        },
+        {
+          "id": "tea-2",
+          "name": "茶颜悦色(江汉路马客茂店)",
+          "budgetCents": 1800,
+          "minutes": 15,
+          "emoji": "🧋",
+          "tag": "网红",
+          "desc": "4.4分·江汉路·幽兰拿铁招牌",
+          "mall": "江汉路"
+        },
+        {
+          "id": "tea-3",
+          "name": "神仙茶(滨江天街店)",
+          "budgetCents": 2200,
+          "minutes": 15,
+          "emoji": "🍵",
+          "tag": "新中式",
+          "desc": "4.3分·滨江天街B1下沉广场·新中式茶",
+          "mall": "滨江天街"
+        },
+        {
+          "id": "tea-4",
+          "name": "鹤茶野所·黑金焙茶(滨江天街)",
+          "budgetCents": 2400,
+          "minutes": 15,
+          "emoji": "🍵",
+          "tag": "焙茶",
+          "desc": "4.2分·滨江天街1层·焙茶专门店",
+          "mall": "滨江天街"
+        },
+        {
+          "id": "tea-5",
+          "name": "COCO都可(大洋百货店)",
+          "budgetCents": 700,
+          "minutes": 10,
+          "emoji": "🧋",
+          "tag": "超值",
+          "desc": "大洋百货1F·布丁奶茶招牌",
+          "mall": "大洋百货"
+        },
+        {
+          "id": "tea-6",
+          "name": "蜜雪冰城(徐家棚店)",
+          "budgetCents": 500,
+          "minutes": 10,
+          "emoji": "🍦",
+          "tag": "超值",
+          "desc": "4.3分·天奕7幢·冰鲜柠檬水",
+          "mall": "徐家棚"
+        },
+        {
+          "id": "tea-7",
+          "name": "惠人芳Hurom Juice(万象城)",
+          "budgetCents": 2500,
+          "minutes": 15,
+          "emoji": "🧃",
+          "tag": "果汁",
+          "desc": "4.1分·万象城6楼·鲜榨果汁",
+          "mall": "武昌万象城"
+        }
+      ]
+    },
+    {
+      "id": "icecream",
+      "subcategory": "drink",
+      "name": "冰淇淋",
+      "emoji": "🍦",
+      "time": "15:00",
+      "options": [
+        {
+          "id": "icecream-1",
+          "name": "DQ·蛋糕·冰淇淋(滨江天街)",
+          "budgetCents": 2600,
+          "minutes": 15,
+          "emoji": "🍦",
+          "tag": "连锁",
+          "desc": "4.5分·滨江天街B1·暴风雪冰淇淋",
+          "mall": "滨江天街"
+        },
+        {
+          "id": "icecream-2",
+          "name": "野人先生(滨江天街店)",
+          "budgetCents": 2400,
+          "minutes": 15,
+          "emoji": "🍦",
+          "tag": "高分",
+          "desc": "4.6分·滨江天街1楼·现做冰淇淋",
+          "mall": "滨江天街"
+        },
+        {
+          "id": "icecream-3",
+          "name": "DQ·蛋糕·冰淇淋(武昌万象城)",
+          "budgetCents": 2400,
+          "minutes": 15,
+          "emoji": "🍦",
+          "tag": "连锁",
+          "desc": "4.3分·万象城L7·冰淇淋蛋糕",
+          "mall": "武昌万象城"
+        },
+        {
+          "id": "icecream-4",
+          "name": "QueenCharlie查理皇后意式冰淇淋",
+          "budgetCents": 3100,
+          "minutes": 15,
+          "emoji": "🍨",
+          "tag": "意式",
+          "desc": "4.2分·万象城负1楼·意大利冰淇淋",
+          "mall": "武昌万象城"
+        },
+        {
+          "id": "icecream-5",
+          "name": "野人先生现做冰淇淋(万象城)",
+          "budgetCents": 2500,
+          "minutes": 15,
+          "emoji": "🍦",
+          "tag": "高分",
+          "desc": "4.4分·万象城B1·现做冰淇淋",
+          "mall": "武昌万象城"
+        },
+        {
+          "id": "icecream-6",
+          "name": "富马爷冰淇淋·巧克力派(万象城)",
+          "budgetCents": 1600,
+          "minutes": 15,
+          "emoji": "🍫",
+          "tag": "平价",
+          "desc": "4.1分·万象城6层·巧克力派",
+          "mall": "武昌万象城"
+        }
+      ]
+    },
+    {
+      "id": "bakery",
+      "subcategory": "dessert",
+      "name": "面包烘焙",
+      "emoji": "🍞",
+      "time": "15:00",
+      "options": [
+        {
+          "id": "bakery-1",
+          "name": "詹记桃酥(滨江天街店)",
+          "budgetCents": 2600,
+          "minutes": 15,
+          "emoji": "🥮",
+          "tag": "中式",
+          "desc": "4.3分·滨江天街B1·桃酥点心",
+          "mall": "滨江天街"
+        },
+        {
+          "id": "bakery-2",
+          "name": "泸溪河桃酥(滨江天街店)",
+          "budgetCents": 2000,
+          "minutes": 15,
+          "emoji": "🥮",
+          "tag": "中式",
+          "desc": "4.3分·滨江天街B1·桃酥",
+          "mall": "滨江天街"
+        },
+        {
+          "id": "bakery-3",
+          "name": "红跑车HPCBAKERY(滨江天街)",
+          "budgetCents": 3400,
+          "minutes": 15,
+          "emoji": "🍞",
+          "tag": "烘焙",
+          "desc": "4.3分·滨江天街B1·现烤面包",
+          "mall": "滨江天街"
+        },
+        {
+          "id": "bakery-4",
+          "name": "BA(滨江天街店)",
+          "budgetCents": 3300,
+          "minutes": 15,
+          "emoji": "🥐",
+          "tag": "网红",
+          "desc": "4.3分·滨江天街B1·日式面包",
+          "mall": "滨江天街"
+        },
+        {
+          "id": "bakery-5",
+          "name": "UH祐禾(武昌万象城店)",
+          "budgetCents": 3400,
+          "minutes": 15,
+          "emoji": "🍞",
+          "tag": "高分",
+          "desc": "4.3分·万象城负1楼·现烤软欧",
+          "mall": "武昌万象城"
+        },
+        {
+          "id": "bakery-6",
+          "name": "星野原麦(武昌万象城店)",
+          "budgetCents": 2400,
+          "minutes": 15,
+          "emoji": "🥐",
+          "tag": "高分",
+          "desc": "4.3分·万象城B馆1层·黄油面包醇香",
+          "mall": "武昌万象城"
+        },
+        {
+          "id": "bakery-7",
+          "name": "SUNFLOUR阳光粮品(万象城)",
+          "budgetCents": 2800,
+          "minutes": 15,
+          "emoji": "🍞",
+          "tag": "健康",
+          "desc": "4.6分·万象城B1·阳光粮品",
+          "mall": "武昌万象城"
+        },
+        {
+          "id": "bakery-8",
+          "name": "木子木水烫面包(万象城)",
+          "budgetCents": 2700,
+          "minutes": 15,
+          "emoji": "🍞",
+          "tag": "现烤",
+          "desc": "4.3分·万象城B1·烫面包",
+          "mall": "武昌万象城"
+        },
+        {
+          "id": "bakery-9",
+          "name": "舒爽面包店(三角路店)",
+          "budgetCents": 3100,
+          "minutes": 15,
+          "emoji": "🍞",
+          "tag": "口碑",
+          "desc": "4.8分·三角路·开心果米面包",
+          "mall": "三角路"
+        }
+      ]
+    },
+    {
+      "id": "cake",
+      "subcategory": "dessert",
+      "name": "蛋糕甜品",
+      "emoji": "🍰",
+      "time": "15:00",
+      "options": [
+        {
+          "id": "cake-1",
+          "name": "好利来(武昌万象城店)",
+          "budgetCents": 3800,
+          "minutes": 20,
+          "emoji": "🍰",
+          "tag": "连锁",
+          "desc": "4.4分·万象城B区负一楼·环境优雅",
+          "mall": "武昌万象城"
+        },
+        {
+          "id": "cake-2",
+          "name": "Bang Bakery(武昌万象城店)",
+          "budgetCents": 3200,
+          "minutes": 20,
+          "emoji": "🥐",
+          "tag": "网红",
+          "desc": "4.4分·万象城B1·现烤面包甜品",
+          "mall": "武昌万象城"
+        },
+        {
+          "id": "cake-3",
+          "name": "软虎虎鲜奶米蛋糕(万象城)",
+          "budgetCents": 2200,
+          "minutes": 15,
+          "emoji": "🍰",
+          "tag": "甜品",
+          "desc": "4.0分·万象城B1·鲜奶米蛋糕",
+          "mall": "武昌万象城"
+        },
+        {
+          "id": "cake-4",
+          "name": "满记甜品(滨江天街店)",
+          "budgetCents": 2900,
+          "minutes": 20,
+          "emoji": "🍮",
+          "tag": "港式",
+          "desc": "4.3分·滨江天街1层·杨枝甘露",
+          "mall": "滨江天街"
+        },
+        {
+          "id": "cake-5",
+          "name": "赵记传承·中式甜品(滨江天街)",
+          "budgetCents": 2000,
+          "minutes": 20,
+          "emoji": "🍮",
+          "tag": "中式",
+          "desc": "4.3分·滨江天街B1·中式糖水",
+          "mall": "滨江天街"
+        },
+        {
+          "id": "cake-6",
+          "name": "Walk in gâteau甜品屋",
+          "budgetCents": 5300,
+          "minutes": 25,
+          "emoji": "🍰",
+          "tag": "高分",
+          "desc": "4.8分·铂金岛·无约而至甜品屋",
+          "mall": "徐家棚"
+        },
+        {
+          "id": "cake-7",
+          "name": "DQ·蛋糕·冰淇淋(群星城)",
+          "budgetCents": 2100,
+          "minutes": 15,
+          "emoji": "🍦",
+          "tag": "连锁",
+          "desc": "4.3分·群星城F2·冰淇淋蛋糕",
+          "mall": "群星城"
+        }
+      ]
+    },
+    {
+      "id": "snack",
+      "subcategory": "dessert",
+      "name": "零食伴手礼",
+      "emoji": "🍪",
+      "time": "16:00",
+      "options": [
+        {
+          "id": "snack-1",
+          "name": "朴下隆九(武昌万象城B1)",
+          "budgetCents": 3000,
+          "minutes": 20,
+          "emoji": "🍪",
+          "tag": "首店",
+          "desc": "短保鲜制零食集合·冰乳曲奇、冻干果干",
+          "mall": "武昌万象城"
+        },
+        {
+          "id": "snack-2",
+          "name": "有点推荐新鲜零食店(武商MALL)",
+          "budgetCents": 2500,
+          "minutes": 20,
+          "emoji": "🦞",
+          "tag": "新锐",
+          "desc": "现制零食·油焖龙虾尾、榴莲千层",
+          "mall": "武商MALL"
+        },
+        {
+          "id": "snack-3",
+          "name": "麦德莲·英式烘焙小镇(K11)",
+          "budgetCents": 3000,
+          "minutes": 20,
+          "emoji": "🍪",
+          "tag": "首店",
+          "desc": "英式烘焙·开心果冰淇淋1.9元，黄金烤栗",
+          "mall": "K11"
+        },
+        {
+          "id": "snack-4",
+          "name": "仟吉KenGee(徐东店)",
+          "budgetCents": 2300,
+          "minutes": 15,
+          "emoji": "🍰",
+          "tag": "连锁",
+          "desc": "4.3分·万利生活广场·蛋糕伴手礼",
+          "mall": "徐东社区"
+        },
+        {
+          "id": "snack-5",
+          "name": "竹山村·站台鲜糕点(徐家棚)",
+          "budgetCents": 1800,
+          "minutes": 15,
+          "emoji": "🥮",
+          "tag": "糕点",
+          "desc": "3.7分·徐家棚地铁地下商业街·鲜糕点",
+          "mall": "徐家棚"
+        }
+      ]
+    },
+    {
+      "id": "tshirt",
+      "subcategory": "tops",
+      "name": "T恤",
+      "emoji": "👕",
+      "time": "10:00",
+      "options": [
+        {
+          "id": "tshirt-1",
+          "name": "商场T恤",
+          "budgetCents": 9900,
+          "minutes": 30,
+          "emoji": "👕",
+          "tag": "品质",
+          "desc": "面料舒服，版型正",
+          "mall": ""
+        },
+        {
+          "id": "tshirt-2",
+          "name": "才华街T恤",
+          "budgetCents": 5900,
+          "minutes": 25,
+          "emoji": "👕",
+          "tag": "实惠",
+          "desc": "款式多，性价比高",
+          "mall": ""
+        },
+        {
+          "id": "tshirt-3",
+          "name": "网上买T恤",
+          "budgetCents": 4900,
+          "minutes": 40,
+          "emoji": "👕",
+          "tag": "省钱",
+          "desc": "样式全，慢慢挑",
+          "mall": ""
+        }
+      ]
+    },
+    {
+      "id": "shirt",
+      "subcategory": "tops",
+      "name": "衬衫",
+      "emoji": "👔",
+      "time": "10:00",
+      "options": [
+        {
+          "id": "shirt-1",
+          "name": "商场衬衫",
+          "budgetCents": 15900,
+          "minutes": 35,
+          "emoji": "👔",
+          "tag": "通勤",
+          "desc": "挺括有型，见客户合适",
+          "mall": ""
+        },
+        {
+          "id": "shirt-2",
+          "name": "才华街衬衫",
+          "budgetCents": 9900,
+          "minutes": 30,
+          "emoji": "👔",
+          "tag": "性价比",
+          "desc": "修身版，颜色全",
+          "mall": ""
+        },
+        {
+          "id": "shirt-3",
+          "name": "网上衬衫",
+          "budgetCents": 7900,
+          "minutes": 40,
+          "emoji": "👔",
+          "tag": "省钱",
+          "desc": "评价可参考，挑口碑款",
+          "mall": ""
+        }
+      ]
+    },
+    {
+      "id": "sweater",
+      "subcategory": "tops",
+      "name": "卫衣",
+      "emoji": "🧥",
+      "time": "10:00",
+      "options": [
+        {
+          "id": "sweater-1",
+          "name": "商场卫衣",
+          "budgetCents": 19900,
+          "minutes": 30,
+          "emoji": "🧥",
+          "tag": "品牌",
+          "desc": "厚实保暖，不容易起球",
+          "mall": ""
+        },
+        {
+          "id": "sweater-2",
+          "name": "才华街卫衣",
+          "budgetCents": 12900,
+          "minutes": 25,
+          "emoji": "🧥",
+          "tag": "休闲",
+          "desc": "宽松版，穿着自在",
+          "mall": ""
+        },
+        {
+          "id": "sweater-3",
+          "name": "网上卫衣",
+          "budgetCents": 9900,
+          "minutes": 40,
+          "emoji": "🧥",
+          "tag": "省钱",
+          "desc": "图案多，挑个喜欢的",
+          "mall": ""
+        }
+      ]
+    },
+    {
+      "id": "jeans",
+      "subcategory": "bottoms",
+      "name": "牛仔裤",
+      "emoji": "👖",
+      "time": "10:00",
+      "options": [
+        {
+          "id": "jeans-1",
+          "name": "商场牛仔裤",
+          "budgetCents": 25900,
+          "minutes": 40,
+          "emoji": "👖",
+          "tag": "版型好",
+          "desc": "试穿再买，合身最重要",
+          "mall": ""
+        },
+        {
+          "id": "jeans-2",
+          "name": "才华街牛仔裤",
+          "budgetCents": 15900,
+          "minutes": 35,
+          "emoji": "👖",
+          "tag": "实惠",
+          "desc": "水洗款多，价格友好",
+          "mall": ""
+        },
+        {
+          "id": "jeans-3",
+          "name": "网上牛仔裤",
+          "budgetCents": 12900,
+          "minutes": 45,
+          "emoji": "👖",
+          "tag": "省钱",
+          "desc": "看尺码表，选直筒稳妥",
+          "mall": ""
+        }
+      ]
+    },
+    {
+      "id": "casual",
+      "subcategory": "bottoms",
+      "name": "休闲裤",
+      "emoji": "👖",
+      "time": "10:00",
+      "options": [
+        {
+          "id": "casual-1",
+          "name": "商场休闲裤",
+          "budgetCents": 19900,
+          "minutes": 35,
+          "emoji": "👖",
+          "tag": "舒适",
+          "desc": "面料软，日常好穿",
+          "mall": ""
+        },
+        {
+          "id": "casual-2",
+          "name": "才华街休闲裤",
+          "budgetCents": 11900,
+          "minutes": 30,
+          "emoji": "👖",
+          "tag": "百搭",
+          "desc": "颜色基础，好配衣服",
+          "mall": ""
+        },
+        {
+          "id": "casual-3",
+          "name": "网上休闲裤",
+          "budgetCents": 9900,
+          "minutes": 40,
+          "emoji": "👖",
+          "tag": "省钱",
+          "desc": "款式多，慢慢挑",
+          "mall": ""
+        }
+      ]
+    },
+    {
+      "id": "skirt",
+      "subcategory": "bottoms",
+      "name": "裙子",
+      "emoji": "👗",
+      "time": "10:00",
+      "options": [
+        {
+          "id": "skirt-1",
+          "name": "商场裙子",
+          "budgetCents": 22900,
+          "minutes": 35,
+          "emoji": "👗",
+          "tag": "新款",
+          "desc": "当季新款，剪裁精致",
+          "mall": ""
+        },
+        {
+          "id": "skirt-2",
+          "name": "才华街裙子",
+          "budgetCents": 13900,
+          "minutes": 30,
+          "emoji": "👗",
+          "tag": "甜美",
+          "desc": "碎花款式多，适合夏天",
+          "mall": ""
+        },
+        {
+          "id": "skirt-3",
+          "name": "网上裙子",
+          "budgetCents": 10900,
+          "minutes": 40,
+          "emoji": "👗",
+          "tag": "省钱",
+          "desc": "看图选款，注意尺码",
+          "mall": ""
+        }
+      ]
+    },
+    {
+      "id": "sneaker",
+      "subcategory": "shoes",
+      "name": "运动鞋",
+      "emoji": "👟",
+      "time": "10:00",
+      "options": [
+        {
+          "id": "sneaker-1",
+          "name": "商场运动鞋",
+          "budgetCents": 39900,
+          "minutes": 45,
+          "emoji": "👟",
+          "tag": "专业",
+          "desc": "缓震好，跑步不伤脚",
+          "mall": ""
+        },
+        {
+          "id": "sneaker-2",
+          "name": "才华街运动鞋",
+          "budgetCents": 25900,
+          "minutes": 40,
+          "emoji": "👟",
+          "tag": "潮流",
+          "desc": "款式新，配色大胆",
+          "mall": ""
+        },
+        {
+          "id": "sneaker-3",
+          "name": "网上运动鞋",
+          "budgetCents": 21900,
+          "minutes": 50,
+          "emoji": "👟",
+          "tag": "省钱",
+          "desc": "认准官方店，尺码准",
+          "mall": ""
+        }
+      ]
+    },
+    {
+      "id": "leather",
+      "subcategory": "shoes",
+      "name": "皮鞋",
+      "emoji": "👞",
+      "time": "10:00",
+      "options": [
+        {
+          "id": "leather-1",
+          "name": "商场皮鞋",
+          "budgetCents": 49900,
+          "minutes": 50,
+          "emoji": "👞",
+          "tag": "正式",
+          "desc": "头层牛皮，越穿越亮",
+          "mall": ""
+        },
+        {
+          "id": "leather-2",
+          "name": "才华街皮鞋",
+          "budgetCents": 29900,
+          "minutes": 45,
+          "emoji": "👞",
+          "tag": "性价比",
+          "desc": "基础款，通勤够用",
+          "mall": ""
+        },
+        {
+          "id": "leather-3",
+          "name": "网上皮鞋",
+          "budgetCents": 25900,
+          "minutes": 55,
+          "emoji": "👞",
+          "tag": "省钱",
+          "desc": "看评价，选真皮款",
+          "mall": ""
+        }
+      ]
+    },
+    {
+      "id": "canvas",
+      "subcategory": "shoes",
+      "name": "帆布鞋",
+      "emoji": "👟",
+      "time": "10:00",
+      "options": [
+        {
+          "id": "canvas-1",
+          "name": "商场帆布鞋",
+          "budgetCents": 19900,
+          "minutes": 35,
+          "emoji": "👟",
+          "tag": "经典",
+          "desc": "百搭耐穿，四季能穿",
+          "mall": ""
+        },
+        {
+          "id": "canvas-2",
+          "name": "才华街帆布鞋",
+          "budgetCents": 12900,
+          "minutes": 30,
+          "emoji": "👟",
+          "tag": "平价",
+          "desc": "颜色多，坏了再买",
+          "mall": ""
+        },
+        {
+          "id": "canvas-3",
+          "name": "网上帆布鞋",
+          "budgetCents": 9900,
+          "minutes": 40,
+          "emoji": "👟",
+          "tag": "省钱",
+          "desc": "基础款，闭眼入不亏",
+          "mall": ""
+        }
+      ]
+    },
+    {
+      "id": "hat",
+      "subcategory": "accessory",
+      "name": "帽子",
+      "emoji": "🧢",
+      "time": "10:00",
+      "options": [
+        {
+          "id": "hat-1",
+          "name": "商场帽子",
+          "budgetCents": 9900,
+          "minutes": 20,
+          "emoji": "🧢",
+          "tag": "防晒",
+          "desc": "帽檐大，遮阳效果好",
+          "mall": ""
+        },
+        {
+          "id": "hat-2",
+          "name": "才华街帽子",
+          "budgetCents": 5900,
+          "minutes": 15,
+          "emoji": "🧢",
+          "tag": "百搭",
+          "desc": "棒球帽款式多",
+          "mall": ""
+        },
+        {
+          "id": "hat-3",
+          "name": "网上帽子",
+          "budgetCents": 3900,
+          "minutes": 30,
+          "emoji": "🧢",
+          "tag": "省钱",
+          "desc": "挑个颜色，随手戴",
+          "mall": ""
+        }
+      ]
+    },
+    {
+      "id": "scarf",
+      "subcategory": "accessory",
+      "name": "围巾",
+      "emoji": "🧣",
+      "time": "10:00",
+      "options": [
+        {
+          "id": "scarf-1",
+          "name": "商场围巾",
+          "budgetCents": 12900,
+          "minutes": 20,
+          "emoji": "🧣",
+          "tag": "保暖",
+          "desc": "羊绒材质，软糯不扎",
+          "mall": ""
+        },
+        {
+          "id": "scarf-2",
+          "name": "才华街围巾",
+          "budgetCents": 7900,
+          "minutes": 15,
+          "emoji": "🧣",
+          "tag": "花色",
+          "desc": "格子条纹选择多",
+          "mall": ""
+        },
+        {
+          "id": "scarf-3",
+          "name": "网上围巾",
+          "budgetCents": 5900,
+          "minutes": 30,
+          "emoji": "🧣",
+          "tag": "省钱",
+          "desc": "秋冬备一条，换着戴",
+          "mall": ""
+        }
+      ]
+    },
+    {
+      "id": "watch",
+      "subcategory": "accessory",
+      "name": "手表",
+      "emoji": "⌚",
+      "time": "10:00",
+      "options": [
+        {
+          "id": "watch-1",
+          "name": "商场手表",
+          "budgetCents": 59900,
+          "minutes": 40,
+          "emoji": "⌚",
+          "tag": "精致",
+          "desc": "走时准，戴上显气质",
+          "mall": ""
+        },
+        {
+          "id": "watch-2",
+          "name": "才华街手表",
+          "budgetCents": 29900,
+          "minutes": 35,
+          "emoji": "⌚",
+          "tag": "实用",
+          "desc": "基础款，日常够用",
+          "mall": ""
+        },
+        {
+          "id": "watch-3",
+          "name": "网上手表",
+          "budgetCents": 25900,
+          "minutes": 50,
+          "emoji": "⌚",
+          "tag": "省钱",
+          "desc": "认准品质店，看评价",
+          "mall": ""
+        }
+      ]
+    },
+    {
+      "id": "economy",
+      "subcategory": "hotel",
+      "name": "经济酒店",
+      "emoji": "🏨",
+      "time": "20:00",
+      "options": [
+        {
+          "id": "economy-1",
+          "name": "小区附近经济酒店",
+          "budgetCents": 19800,
+          "minutes": 30,
+          "emoji": "🏨",
+          "tag": "就近",
+          "desc": "走路可达，省心省力",
+          "mall": ""
+        },
+        {
+          "id": "economy-2",
+          "name": "才华街经济酒店",
+          "budgetCents": 22800,
+          "minutes": 35,
+          "emoji": "🏨",
+          "tag": "干净",
+          "desc": "房间整洁，前台热情",
+          "mall": ""
+        },
+        {
+          "id": "economy-3",
+          "name": "商圈经济酒店",
+          "budgetCents": 25800,
+          "minutes": 40,
+          "emoji": "🏨",
+          "tag": "方便",
+          "desc": "楼下就是地铁和商场",
+          "mall": ""
+        }
+      ]
+    },
+    {
+      "id": "business",
+      "subcategory": "hotel",
+      "name": "商务酒店",
+      "emoji": "🏢",
+      "time": "21:00",
+      "options": [
+        {
+          "id": "business-1",
+          "name": "商圈商务酒店",
+          "budgetCents": 48000,
+          "minutes": 40,
+          "emoji": "🏢",
+          "tag": "差旅",
+          "desc": "有书桌和会议室",
+          "mall": ""
+        },
+        {
+          "id": "business-2",
+          "name": "高铁站商务酒店",
+          "budgetCents": 42000,
+          "minutes": 45,
+          "emoji": "🏢",
+          "tag": "赶车",
+          "desc": "离进站口十分钟",
+          "mall": ""
+        },
+        {
+          "id": "business-3",
+          "name": "机场商务酒店",
+          "budgetCents": 52000,
+          "minutes": 50,
+          "emoji": "🏢",
+          "tag": "早班机",
+          "desc": "有接送班车",
+          "mall": ""
+        }
+      ]
+    },
+    {
+      "id": "boutique",
+      "subcategory": "hotel",
+      "name": "精品酒店",
+      "emoji": "🏛️",
+      "time": "20:00",
+      "options": [
+        {
+          "id": "boutique-1",
+          "name": "老街精品酒店",
+          "budgetCents": 68000,
+          "minutes": 45,
+          "emoji": "🏛️",
+          "tag": "格调",
+          "desc": "老建筑改造，很有味道",
+          "mall": ""
+        },
+        {
+          "id": "boutique-2",
+          "name": "江边精品酒店",
+          "budgetCents": 78000,
+          "minutes": 50,
+          "emoji": "🏛️",
+          "tag": "景观",
+          "desc": "落地窗看江景",
+          "mall": ""
+        },
+        {
+          "id": "boutique-3",
+          "name": "山间精品酒店",
+          "budgetCents": 88000,
+          "minutes": 60,
+          "emoji": "🏛️",
+          "tag": "度假",
+          "desc": "空气好，适合放空",
+          "mall": ""
+        }
+      ]
+    },
+    {
+      "id": "cityhome",
+      "subcategory": "homestay",
+      "name": "城市民宿",
+      "emoji": "🏠",
+      "time": "20:00",
+      "options": [
+        {
+          "id": "cityhome-1",
+          "name": "小区附近民宿",
+          "budgetCents": 29800,
+          "minutes": 40,
+          "emoji": "🏠",
+          "tag": "像家",
+          "desc": "一居室，有厨房",
+          "mall": ""
+        },
+        {
+          "id": "cityhome-2",
+          "name": "才华街民宿",
+          "budgetCents": 32800,
+          "minutes": 45,
+          "emoji": "🏠",
+          "tag": "便利",
+          "desc": "楼下小吃街，吃喝方便",
+          "mall": ""
+        },
+        {
+          "id": "cityhome-3",
+          "name": "老街民宿",
+          "budgetCents": 35800,
+          "minutes": 50,
+          "emoji": "🏠",
+          "tag": "安静",
+          "desc": "闹中取静，适合休息",
+          "mall": ""
+        }
+      ]
+    },
+    {
+      "id": "countryhome",
+      "subcategory": "homestay",
+      "name": "郊野民宿",
+      "emoji": "🛖",
+      "time": "14:00",
+      "options": [
+        {
+          "id": "countryhome-1",
+          "name": "近郊民宿",
+          "budgetCents": 62000,
+          "minutes": 90,
+          "emoji": "🛖",
+          "tag": "周末",
+          "desc": "开车一小时，说走就走",
+          "mall": ""
+        },
+        {
+          "id": "countryhome-2",
+          "name": "山里民宿",
+          "budgetCents": 78000,
+          "minutes": 120,
+          "emoji": "🛖",
+          "tag": "自然",
+          "desc": "推窗见山，晚上看星星",
+          "mall": ""
+        },
+        {
+          "id": "countryhome-3",
+          "name": "湖边民宿",
+          "budgetCents": 88000,
+          "minutes": 120,
+          "emoji": "🛖",
+          "tag": "风景",
+          "desc": "湖景房，早起看日出",
+          "mall": ""
+        }
+      ]
+    },
+    {
+      "id": "tent",
+      "subcategory": "camp",
+      "name": "帐篷露营",
+      "emoji": "⛺",
+      "time": "15:00",
+      "options": [
+        {
+          "id": "tent-1",
+          "name": "公园帐篷",
+          "budgetCents": 26000,
+          "minutes": 120,
+          "emoji": "⛺",
+          "tag": "入门",
+          "desc": "离家近，适合第一次露营",
+          "mall": ""
+        },
+        {
+          "id": "tent-2",
+          "name": "湖边帐篷",
+          "budgetCents": 32000,
+          "minutes": 150,
+          "emoji": "⛺",
+          "tag": "风景",
+          "desc": "依水而搭，风景绝佳",
+          "mall": ""
+        },
+        {
+          "id": "tent-3",
+          "name": "山野帐篷",
+          "budgetCents": 38000,
+          "minutes": 180,
+          "emoji": "⛺",
+          "tag": "野趣",
+          "desc": "营地设施全，体验感强",
+          "mall": ""
+        }
+      ]
+    },
+    {
+      "id": "cabin",
+      "subcategory": "camp",
+      "name": "木屋",
+      "emoji": "🛖",
+      "time": "14:00",
+      "options": [
+        {
+          "id": "cabin-1",
+          "name": "近郊木屋",
+          "budgetCents": 58000,
+          "minutes": 120,
+          "emoji": "🛖",
+          "tag": "舒适",
+          "desc": "有床有卫生间，不用搭帐篷",
+          "mall": ""
+        },
+        {
+          "id": "cabin-2",
+          "name": "山间木屋",
+          "budgetCents": 72000,
+          "minutes": 150,
+          "emoji": "🛖",
+          "tag": "清静",
+          "desc": "被树林包围，晚上很安静",
+          "mall": ""
+        },
+        {
+          "id": "cabin-3",
+          "name": "湖畔木屋",
+          "budgetCents": 82000,
+          "minutes": 150,
+          "emoji": "🛖",
+          "tag": "景观",
+          "desc": "露台正对湖面，适合发呆",
+          "mall": ""
+        }
+      ]
+    },
+    {
+      "id": "rv",
+      "subcategory": "camp",
+      "name": "房车",
+      "emoji": "🚐",
+      "time": "14:00",
+      "options": [
+        {
+          "id": "rv-1",
+          "name": "营地房车",
+          "budgetCents": 98000,
+          "minutes": 120,
+          "emoji": "🚐",
+          "tag": "新奇",
+          "desc": "设施齐全，带娃体验很合适",
+          "mall": ""
+        },
+        {
+          "id": "rv-2",
+          "name": "海边房车",
+          "budgetCents": 128000,
+          "minutes": 150,
+          "emoji": "🚐",
+          "tag": "海景",
+          "desc": "停在沙滩边，听海声入睡",
+          "mall": ""
+        },
+        {
+          "id": "rv-3",
+          "name": "山野房车",
+          "budgetCents": 118000,
+          "minutes": 180,
+          "emoji": "🚐",
+          "tag": "自由",
+          "desc": "想停哪停哪，随性自在",
+          "mall": ""
+        }
+      ]
+    },
+    {
+      "id": "subway",
+      "subcategory": "public",
+      "name": "地铁",
+      "emoji": "🚇",
+      "time": "08:10",
+      "options": [
+        {
+          "id": "subway-1",
+          "name": "地铁通勤",
+          "budgetCents": 800,
+          "minutes": 35,
+          "emoji": "🚇",
+          "tag": "准时",
+          "desc": "不堵车，准点到公司",
+          "mall": ""
+        },
+        {
+          "id": "subway-2",
+          "name": "地铁出游",
+          "budgetCents": 1200,
+          "minutes": 50,
+          "emoji": "🚇",
+          "tag": "便宜",
+          "desc": "几块钱逛遍全城",
+          "mall": ""
+        },
+        {
+          "id": "subway-3",
+          "name": "夜间地铁",
+          "budgetCents": 800,
+          "minutes": 40,
+          "emoji": "🚇",
+          "tag": "晚归",
+          "desc": "末班车前到家",
+          "mall": ""
+        }
+      ]
+    },
+    {
+      "id": "bus",
+      "subcategory": "public",
+      "name": "公交",
+      "emoji": "🚌",
+      "time": "08:00",
+      "options": [
+        {
+          "id": "bus-1",
+          "name": "公交通勤",
+          "budgetCents": 400,
+          "minutes": 45,
+          "emoji": "🚌",
+          "tag": "省钱",
+          "desc": "两块钱解决通勤",
+          "mall": ""
+        },
+        {
+          "id": "bus-2",
+          "name": "公交出游",
+          "budgetCents": 600,
+          "minutes": 60,
+          "emoji": "🚌",
+          "tag": "慢游",
+          "desc": "慢慢坐，看看沿路风景",
+          "mall": ""
+        },
+        {
+          "id": "bus-3",
+          "name": "社区巴士",
+          "budgetCents": 300,
+          "minutes": 30,
+          "emoji": "🚌",
+          "tag": "短途",
+          "desc": "小区到地铁站接驳",
+          "mall": ""
+        }
+      ]
+    },
+    {
+      "id": "express",
+      "subcategory": "taxi",
+      "name": "快车",
+      "emoji": "🚕",
+      "time": "08:00",
+      "options": [
+        {
+          "id": "express-1",
+          "name": "小区到公司",
+          "budgetCents": 2800,
+          "minutes": 30,
+          "emoji": "🚕",
+          "tag": "日常",
+          "desc": "下雨天不想挤地铁",
+          "mall": ""
+        },
+        {
+          "id": "express-2",
+          "name": "到高铁站",
+          "budgetCents": 6500,
+          "minutes": 50,
+          "emoji": "🚕",
+          "tag": "赶车",
+          "desc": "提前叫车，留足时间",
+          "mall": ""
+        },
+        {
+          "id": "express-3",
+          "name": "到机场",
+          "budgetCents": 12000,
+          "minutes": 60,
+          "emoji": "🚕",
+          "tag": "赶飞机",
+          "desc": "早点出发，不慌不忙",
+          "mall": ""
+        }
+      ]
+    },
+    {
+      "id": "premium",
+      "subcategory": "taxi",
+      "name": "专车",
+      "emoji": "🚘",
+      "time": "09:00",
+      "options": [
+        {
+          "id": "premium-1",
+          "name": "商务专车",
+          "budgetCents": 8800,
+          "minutes": 35,
+          "emoji": "🚘",
+          "tag": "体面",
+          "desc": "接待客户或重要场合",
+          "mall": ""
+        },
+        {
+          "id": "premium-2",
+          "name": "接送机专车",
+          "budgetCents": 18000,
+          "minutes": 60,
+          "emoji": "🚘",
+          "tag": "省心",
+          "desc": "举牌接机，行李有人拿",
+          "mall": ""
+        },
+        {
+          "id": "premium-3",
+          "name": "亲友接送",
+          "budgetCents": 12000,
+          "minutes": 45,
+          "emoji": "🚘",
+          "tag": "周到",
+          "desc": "家里人来，安排专车",
+          "mall": ""
+        }
+      ]
+    },
+    {
+      "id": "carpool",
+      "subcategory": "taxi",
+      "name": "拼车",
+      "emoji": "🚙",
+      "time": "08:00",
+      "options": [
+        {
+          "id": "carpool-1",
+          "name": "通勤拼车",
+          "budgetCents": 1500,
+          "minutes": 40,
+          "emoji": "🚙",
+          "tag": "省钱",
+          "desc": "和邻居拼，一人一半",
+          "mall": ""
+        },
+        {
+          "id": "carpool-2",
+          "name": "跨城拼车",
+          "budgetCents": 4500,
+          "minutes": 90,
+          "emoji": "🚙",
+          "tag": "长途",
+          "desc": "比高铁灵活，门到门",
+          "mall": ""
+        },
+        {
+          "id": "carpool-3",
+          "name": "顺路拼车",
+          "budgetCents": 1200,
+          "minutes": 35,
+          "emoji": "🚙",
+          "tag": "划算",
+          "desc": "顺路带上，价格更低",
+          "mall": ""
+        }
+      ]
+    },
+    {
+      "id": "highspeed",
+      "subcategory": "rail",
+      "name": "高铁",
+      "emoji": "🚄",
+      "time": "09:30",
+      "options": [
+        {
+          "id": "highspeed-1",
+          "name": "同城高铁",
+          "budgetCents": 18000,
+          "minutes": 90,
+          "emoji": "🚄",
+          "tag": "快捷",
+          "desc": "一两个小时，换个城市过周末",
+          "mall": ""
+        },
+        {
+          "id": "highspeed-2",
+          "name": "跨省高铁",
+          "budgetCents": 45000,
+          "minutes": 180,
+          "emoji": "🚄",
+          "tag": "长途",
+          "desc": "早点订票，选靠窗座位",
+          "mall": ""
+        },
+        {
+          "id": "highspeed-3",
+          "name": "周末高铁游",
+          "budgetCents": 28000,
+          "minutes": 120,
+          "emoji": "🚄",
+          "tag": "出游",
+          "desc": "周五晚出发，周日回来",
+          "mall": ""
+        }
+      ]
+    },
+    {
+      "id": "train",
+      "subcategory": "rail",
+      "name": "动车",
+      "emoji": "🚅",
+      "time": "09:30",
+      "options": [
+        {
+          "id": "train-1",
+          "name": "城际动车",
+          "budgetCents": 12000,
+          "minutes": 75,
+          "emoji": "🚅",
+          "tag": "通勤",
+          "desc": "班次多，随到随走",
+          "mall": ""
+        },
+        {
+          "id": "train-2",
+          "name": "旅游动车",
+          "budgetCents": 22000,
+          "minutes": 110,
+          "emoji": "🚅",
+          "tag": "观景",
+          "desc": "沿途风景好，慢慢看",
+          "mall": ""
+        },
+        {
+          "id": "train-3",
+          "name": "夜间动车",
+          "budgetCents": 18000,
+          "minutes": 150,
+          "emoji": "🚅",
+          "tag": "省时",
+          "desc": "睡一觉就到，省一晚住宿",
+          "mall": ""
+        }
+      ]
+    },
+    {
+      "id": "normalrail",
+      "subcategory": "rail",
+      "name": "普速列车",
+      "emoji": "🚂",
+      "time": "20:00",
+      "options": [
+        {
+          "id": "normalrail-1",
+          "name": "硬卧普速",
+          "budgetCents": 15000,
+          "minutes": 480,
+          "emoji": "🚂",
+          "tag": "省钱",
+          "desc": "睡一晚，省钱又省心",
+          "mall": ""
+        },
+        {
+          "id": "normalrail-2",
+          "name": "软卧普速",
+          "budgetCents": 28000,
+          "minutes": 480,
+          "emoji": "🚂",
+          "tag": "舒适",
+          "desc": "四人包厢，安静私密",
+          "mall": ""
+        },
+        {
+          "id": "normalrail-3",
+          "name": "绿皮慢车",
+          "budgetCents": 8000,
+          "minutes": 360,
+          "emoji": "🚂",
+          "tag": "怀旧",
+          "desc": "慢慢晃，体验慢旅行",
+          "mall": ""
+        }
+      ]
+    },
+    {
+      "id": "owncar",
+      "subcategory": "drive",
+      "name": "私家车",
+      "emoji": "🚗",
+      "time": "08:00",
+      "options": [
+        {
+          "id": "owncar-1",
+          "name": "自驾通勤",
+          "budgetCents": 1500,
+          "minutes": 40,
+          "emoji": "🚗",
+          "tag": "日常",
+          "desc": "自由安排时间，不怕挤",
+          "mall": ""
+        },
+        {
+          "id": "owncar-2",
+          "name": "自驾出游",
+          "budgetCents": 8000,
+          "minutes": 180,
+          "emoji": "🚗",
+          "tag": "周末",
+          "desc": "装满后备箱，沿路走走停停",
+          "mall": ""
+        },
+        {
+          "id": "owncar-3",
+          "name": "自驾夜归",
+          "budgetCents": 2000,
+          "minutes": 50,
+          "emoji": "🚗",
+          "tag": "晚归",
+          "desc": "夜里路况好，注意安全",
+          "mall": ""
+        }
+      ]
+    },
+    {
+      "id": "rentcar",
+      "subcategory": "drive",
+      "name": "租车",
+      "emoji": "🚙",
+      "time": "09:00",
+      "options": [
+        {
+          "id": "rentcar-1",
+          "name": "经济租车",
+          "budgetCents": 18000,
+          "minutes": 60,
+          "emoji": "🚙",
+          "tag": "实惠",
+          "desc": "基础代步，够用就好",
+          "mall": ""
+        },
+        {
+          "id": "rentcar-2",
+          "name": "SUV租车",
+          "budgetCents": 28000,
+          "minutes": 60,
+          "emoji": "🚙",
+          "tag": "空间大",
+          "desc": "适合全家出行，装得下行李",
+          "mall": ""
+        },
+        {
+          "id": "rentcar-3",
+          "name": "新能源租车",
+          "budgetCents": 22000,
+          "minutes": 60,
+          "emoji": "🚙",
+          "tag": "省钱",
+          "desc": "充电便宜，还能免限行",
+          "mall": ""
+        }
+      ]
+    },
+    {
+      "id": "sharecar",
+      "subcategory": "drive",
+      "name": "共享汽车",
+      "emoji": "🚘",
+      "time": "10:00",
+      "options": [
+        {
+          "id": "sharecar-1",
+          "name": "分时共享",
+          "budgetCents": 6000,
+          "minutes": 60,
+          "emoji": "🚘",
+          "tag": "灵活",
+          "desc": "按小时计费，用完就还",
+          "mall": ""
+        },
+        {
+          "id": "sharecar-2",
+          "name": "日租共享",
+          "budgetCents": 15000,
+          "minutes": 90,
+          "emoji": "🚘",
+          "tag": "短途",
+          "desc": "一天之内随便跑",
+          "mall": ""
+        },
+        {
+          "id": "sharecar-3",
+          "name": "异地还车",
+          "budgetCents": 20000,
+          "minutes": 120,
+          "emoji": "🚘",
+          "tag": "方便",
+          "desc": "A 地借 B 地还，不用绕路",
+          "mall": ""
+        }
+      ]
+    },
+    {
+      "id": "sharebike",
+      "subcategory": "bike",
+      "name": "共享单车",
+      "emoji": "🚲",
+      "time": "08:00",
+      "options": [
+        {
+          "id": "sharebike-1",
+          "name": "通勤骑行",
+          "budgetCents": 150,
+          "minutes": 25,
+          "emoji": "🚲",
+          "tag": "低碳",
+          "desc": "最后一公里，骑车刚好",
+          "mall": ""
+        },
+        {
+          "id": "sharebike-2",
+          "name": "周末骑行",
+          "budgetCents": 300,
+          "minutes": 60,
+          "emoji": "🚲",
+          "tag": "锻炼",
+          "desc": "沿着河边骑一圈",
+          "mall": ""
+        },
+        {
+          "id": "sharebike-3",
+          "name": "夜骑",
+          "budgetCents": 150,
+          "minutes": 40,
+          "emoji": "🚲",
+          "tag": "放松",
+          "desc": "晚风吹着，舒服",
+          "mall": ""
+        }
+      ]
+    },
+    {
+      "id": "ebike",
+      "subcategory": "bike",
+      "name": "共享电动车",
+      "emoji": "🛵",
+      "time": "08:00",
+      "options": [
+        {
+          "id": "ebike-1",
+          "name": "通勤电单车",
+          "budgetCents": 400,
+          "minutes": 20,
+          "emoji": "🛵",
+          "tag": "省力",
+          "desc": "不踩踏板，也不出汗",
+          "mall": ""
+        },
+        {
+          "id": "ebike-2",
+          "name": "短途电单车",
+          "budgetCents": 300,
+          "minutes": 15,
+          "emoji": "🛵",
+          "tag": "快捷",
+          "desc": "买个东西，来回几分钟",
+          "mall": ""
+        },
+        {
+          "id": "ebike-3",
+          "name": "采购电单车",
+          "budgetCents": 400,
+          "minutes": 25,
+          "emoji": "🛵",
+          "tag": "能装",
+          "desc": "后座能挂购物袋",
+          "mall": ""
+        }
+      ]
+    },
+    {
+      "id": "ownbike",
+      "subcategory": "bike",
+      "name": "自行车",
+      "emoji": "🚴",
+      "time": "07:00",
+      "options": [
+        {
+          "id": "ownbike-1",
+          "name": "公路骑行",
+          "budgetCents": 0,
+          "minutes": 90,
+          "emoji": "🚴",
+          "tag": "运动",
+          "desc": "装备齐全，跑个长途",
+          "mall": ""
+        },
+        {
+          "id": "ownbike-2",
+          "name": "山地骑行",
+          "budgetCents": 0,
+          "minutes": 120,
+          "emoji": "🚴",
+          "tag": "挑战",
+          "desc": "走山路，颠簸但过瘾",
+          "mall": ""
+        },
+        {
+          "id": "ownbike-3",
+          "name": "休闲骑行",
+          "budgetCents": 0,
+          "minutes": 60,
+          "emoji": "🚴",
+          "tag": "轻松",
+          "desc": "公园里慢慢骑，不赶时间",
+          "mall": ""
+        }
+      ]
+    },
+    {
+      "id": "supermarket",
+      "subcategory": "shopping",
+      "name": "超市",
+      "emoji": "🛒",
+      "time": "17:00",
+      "options": [
+        {
+          "id": "supermarket-1",
+          "name": "小区超市采购",
+          "budgetCents": 15000,
+          "minutes": 60,
+          "emoji": "🛒",
+          "tag": "就近",
+          "desc": "日常补给，下楼就到",
+          "mall": ""
+        },
+        {
+          "id": "supermarket-2",
+          "name": "商场超市采购",
+          "budgetCents": 22000,
+          "minutes": 75,
+          "emoji": "🛒",
+          "tag": "齐全",
+          "desc": "品类多，一趟买齐",
+          "mall": ""
+        },
+        {
+          "id": "supermarket-3",
+          "name": "精品超市",
+          "budgetCents": 30000,
+          "minutes": 60,
+          "emoji": "🛒",
+          "tag": "品质",
+          "desc": "进口货多，适合改善生活",
+          "mall": ""
+        }
+      ]
+    },
+    {
+      "id": "market",
+      "subcategory": "shopping",
+      "name": "菜市场",
+      "emoji": "🥬",
+      "time": "08:00",
+      "options": [
+        {
+          "id": "market-1",
+          "name": "才华街菜市场",
+          "budgetCents": 8000,
+          "minutes": 45,
+          "emoji": "🥬",
+          "tag": "新鲜",
+          "desc": "早市菜最新鲜，还能砍价",
+          "mall": ""
+        },
+        {
+          "id": "market-2",
+          "name": "小区菜市场",
+          "budgetCents": 6500,
+          "minutes": 40,
+          "emoji": "🥬",
+          "tag": "方便",
+          "desc": "几步路就到，天天都能去",
+          "mall": ""
+        },
+        {
+          "id": "market-3",
+          "name": "周末菜市场",
+          "budgetCents": 10000,
+          "minutes": 60,
+          "emoji": "🥬",
+          "tag": "囤货",
+          "desc": "周末一次买一周的量",
+          "mall": ""
+        }
+      ]
+    },
+    {
+      "id": "convenience",
+      "subcategory": "shopping",
+      "name": "便利店",
+      "emoji": "🏪",
+      "time": "19:00",
+      "options": [
+        {
+          "id": "convenience-1",
+          "name": "楼下便利店",
+          "budgetCents": 3000,
+          "minutes": 15,
+          "emoji": "🏪",
+          "tag": "应急",
+          "desc": "缺什么下楼买，24 小时营业",
+          "mall": ""
+        },
+        {
+          "id": "convenience-2",
+          "name": "小区便利店",
+          "budgetCents": 2500,
+          "minutes": 10,
+          "emoji": "🏪",
+          "tag": "就近",
+          "desc": "日常小东西，随手就买",
+          "mall": ""
+        },
+        {
+          "id": "convenience-3",
+          "name": "夜间便利店",
+          "budgetCents": 3500,
+          "minutes": 20,
+          "emoji": "🏪",
+          "tag": "夜宵",
+          "desc": "加班回来，填一下肚子",
+          "mall": ""
+        }
+      ]
+    },
+    {
+      "id": "laundry",
+      "subcategory": "chores",
+      "name": "洗衣",
+      "emoji": "🧺",
+      "time": "19:00",
+      "options": [
+        {
+          "id": "laundry-1",
+          "name": "小区洗衣店",
+          "budgetCents": 3000,
+          "minutes": 20,
+          "emoji": "🧺",
+          "tag": "就近",
+          "desc": "送去取回都方便",
+          "mall": ""
+        },
+        {
+          "id": "laundry-2",
+          "name": "上门取送",
+          "budgetCents": 5000,
+          "minutes": 30,
+          "emoji": "🧺",
+          "tag": "省心",
+          "desc": "手机下单，上门取衣",
+          "mall": ""
+        },
+        {
+          "id": "laundry-3",
+          "name": "自助洗衣",
+          "budgetCents": 1500,
+          "minutes": 40,
+          "emoji": "🧺",
+          "tag": "省钱",
+          "desc": "自己动手，洗完直接烘干",
+          "mall": ""
+        }
+      ]
+    },
+    {
+      "id": "cleaning",
+      "subcategory": "chores",
+      "name": "保洁",
+      "emoji": "🧹",
+      "time": "10:00",
+      "options": [
+        {
+          "id": "cleaning-1",
+          "name": "日常保洁",
+          "budgetCents": 12000,
+          "minutes": 90,
+          "emoji": "🧹",
+          "tag": "规律",
+          "desc": "每周一次，家里清爽",
+          "mall": ""
+        },
+        {
+          "id": "cleaning-2",
+          "name": "深度保洁",
+          "budgetCents": 25000,
+          "minutes": 180,
+          "emoji": "🧹",
+          "tag": "彻底",
+          "desc": "角落都清理，适合换季",
+          "mall": ""
+        },
+        {
+          "id": "cleaning-3",
+          "name": "开荒保洁",
+          "budgetCents": 35000,
+          "minutes": 240,
+          "emoji": "🧹",
+          "tag": "装修后",
+          "desc": "新家入住前，彻底打扫",
+          "mall": ""
+        }
+      ]
+    },
+    {
+      "id": "storage",
+      "subcategory": "chores",
+      "name": "收纳",
+      "emoji": "📦",
+      "time": "10:00",
+      "options": [
+        {
+          "id": "storage-1",
+          "name": "上门收纳",
+          "budgetCents": 18000,
+          "minutes": 120,
+          "emoji": "📦",
+          "tag": "专业",
+          "desc": "设计师上门，规划空间",
+          "mall": ""
+        },
+        {
+          "id": "storage-2",
+          "name": "自己收纳",
+          "budgetCents": 0,
+          "minutes": 90,
+          "emoji": "📦",
+          "tag": "省钱",
+          "desc": "周末动手，断舍离一波",
+          "mall": ""
+        },
+        {
+          "id": "storage-3",
+          "name": "收纳用品采购",
+          "budgetCents": 8000,
+          "minutes": 40,
+          "emoji": "📦",
+          "tag": "工具",
+          "desc": "买点收纳盒，整齐好找",
+          "mall": ""
+        }
+      ]
+    },
+    {
+      "id": "fitness",
+      "subcategory": "health",
+      "name": "健身",
+      "emoji": "🏋️",
+      "time": "19:30",
+      "options": [
+        {
+          "id": "fitness-1",
+          "name": "小区健身房",
+          "budgetCents": 6000,
+          "minutes": 60,
+          "emoji": "🏋️",
+          "tag": "就近",
+          "desc": "器械够用，办卡方便",
+          "mall": ""
+        },
+        {
+          "id": "fitness-2",
+          "name": "商场健身房",
+          "budgetCents": 8000,
+          "minutes": 75,
+          "emoji": "🏋️",
+          "tag": "器械全",
+          "desc": "课程多，环境好",
+          "mall": ""
+        },
+        {
+          "id": "fitness-3",
+          "name": "居家健身",
+          "budgetCents": 0,
+          "minutes": 45,
+          "emoji": "🏋️",
+          "tag": "省钱",
+          "desc": "跟着视频练，不用出门",
+          "mall": ""
+        }
+      ]
+    },
+    {
+      "id": "checkup",
+      "subcategory": "health",
+      "name": "体检",
+      "emoji": "🏥",
+      "time": "09:00",
+      "options": [
+        {
+          "id": "checkup-1",
+          "name": "社区体检",
+          "budgetCents": 30000,
+          "minutes": 120,
+          "emoji": "🏥",
+          "tag": "基础",
+          "desc": "常规项目，就近做",
+          "mall": ""
+        },
+        {
+          "id": "checkup-2",
+          "name": "专业体检中心",
+          "budgetCents": 60000,
+          "minutes": 150,
+          "emoji": "🏥",
+          "tag": "全面",
+          "desc": "项目齐全，报告详细",
+          "mall": ""
+        },
+        {
+          "id": "checkup-3",
+          "name": "年度体检",
+          "budgetCents": 80000,
+          "minutes": 180,
+          "emoji": "🏥",
+          "tag": "安心",
+          "desc": "一年一次，早发现早处理",
+          "mall": ""
+        }
+      ]
+    },
+    {
+      "id": "massage",
+      "subcategory": "health",
+      "name": "按摩",
+      "emoji": "💆",
+      "time": "20:00",
+      "options": [
+        {
+          "id": "massage-1",
+          "name": "小区按摩店",
+          "budgetCents": 9800,
+          "minutes": 60,
+          "emoji": "💆",
+          "tag": "解乏",
+          "desc": "肩颈酸痛，按完轻松",
+          "mall": ""
+        },
+        {
+          "id": "massage-2",
+          "name": "商场SPA",
+          "budgetCents": 19800,
+          "minutes": 90,
+          "emoji": "💆",
+          "tag": "放松",
+          "desc": "环境好，做个全套",
+          "mall": ""
+        },
+        {
+          "id": "massage-3",
+          "name": "上门按摩",
+          "budgetCents": 12800,
+          "minutes": 75,
+          "emoji": "💆",
+          "tag": "省心",
+          "desc": "在家就能享受，不用出门",
+          "mall": ""
+        }
+      ]
+    },
+    {
+      "id": "movie",
+      "subcategory": "fun",
+      "name": "电影",
+      "emoji": "🎬",
+      "time": "20:00",
+      "options": [
+        {
+          "id": "movie-1",
+          "name": "小区影院",
+          "budgetCents": 4500,
+          "minutes": 120,
+          "emoji": "🎬",
+          "tag": "就近",
+          "desc": "走路就到，看完好回家",
+          "mall": ""
+        },
+        {
+          "id": "movie-2",
+          "name": "商场影院",
+          "budgetCents": 6500,
+          "minutes": 130,
+          "emoji": "🎬",
+          "tag": "大片",
+          "desc": "IMAX 效果，观影体验好",
+          "mall": ""
+        },
+        {
+          "id": "movie-3",
+          "name": "私人影吧",
+          "budgetCents": 12000,
+          "minutes": 120,
+          "emoji": "🎬",
+          "tag": "私密",
+          "desc": "小包间，想看什么点什么",
+          "mall": ""
+        }
+      ]
+    },
+    {
+      "id": "game",
+      "subcategory": "fun",
+      "name": "游戏",
+      "emoji": "🎮",
+      "time": "20:00",
+      "options": [
+        {
+          "id": "game-1",
+          "name": "家里游戏",
+          "budgetCents": 0,
+          "minutes": 90,
+          "emoji": "🎮",
+          "tag": "省钱",
+          "desc": "窝在沙发上，打到尽兴",
+          "mall": ""
+        },
+        {
+          "id": "game-2",
+          "name": "电竞馆",
+          "budgetCents": 3500,
+          "minutes": 90,
+          "emoji": "🎮",
+          "tag": "设备",
+          "desc": "高配电脑，网速快",
+          "mall": ""
+        },
+        {
+          "id": "game-3",
+          "name": "桌游吧",
+          "budgetCents": 6000,
+          "minutes": 120,
+          "emoji": "🎮",
+          "tag": "社交",
+          "desc": "约朋友一起，边玩边聊",
+          "mall": ""
+        }
+      ]
+    },
+    {
+      "id": "ktv",
+      "subcategory": "fun",
+      "name": "KTV",
+      "emoji": "🎤",
+      "time": "20:00",
+      "options": [
+        {
+          "id": "ktv-1",
+          "name": "小区KTV",
+          "budgetCents": 8800,
+          "minutes": 120,
+          "emoji": "🎤",
+          "tag": "就近",
+          "desc": "下班唱两小时，解解压",
+          "mall": ""
+        },
+        {
+          "id": "ktv-2",
+          "name": "商场KTV",
+          "budgetCents": 12800,
+          "minutes": 150,
+          "emoji": "🎤",
+          "tag": "环境好",
+          "desc": "包厢新，音响效果棒",
+          "mall": ""
+        },
+        {
+          "id": "ktv-3",
+          "name": "量贩KTV",
+          "budgetCents": 6800,
+          "minutes": 120,
+          "emoji": "🎤",
+          "tag": "实惠",
+          "desc": "按小时算，性价比高",
+          "mall": ""
+        }
+      ]
+    },
+    {
+      "id": "wear_women_store",
+      "subcategory": "tops",
+      "name": "女装门店",
+      "emoji": "👗",
+      "time": "11:00",
+      "options": [
+        {
+          "id": "wear_women_store-1",
+          "name": "太平鸟(滨江天街店)",
+          "budgetCents": 29900,
+          "minutes": 45,
+          "emoji": "👗",
+          "tag": "2025新店",
+          "desc": "4.5分·滨江天街2层46-47号·通勤女装",
+          "mall": "滨江天街"
+        },
+        {
+          "id": "wear_women_store-2",
+          "name": "哥弟(滨江天街店)",
+          "budgetCents": 39900,
+          "minutes": 45,
+          "emoji": "👗",
+          "tag": "熟女风",
+          "desc": "3.9分·滨江天街2F·版型正，适合上班",
+          "mall": "滨江天街"
+        },
+        {
+          "id": "wear_women_store-3",
+          "name": "LILY(武昌万象城店)",
+          "budgetCents": 35900,
+          "minutes": 45,
+          "emoji": "👗",
+          "tag": "职场",
+          "desc": "4.0分·万象城L3·商务女装",
+          "mall": "武昌万象城"
+        },
+        {
+          "id": "wear_women_store-4",
+          "name": "江南布衣(销品茂店)",
+          "budgetCents": 49900,
+          "minutes": 50,
+          "emoji": "👗",
+          "tag": "设计师",
+          "desc": "4.2分·销品茂F1·自然系剪裁",
+          "mall": "中商里·销品茂"
+        },
+        {
+          "id": "wear_women_store-5",
+          "name": "INDICIA女装(中商世界里店)",
+          "budgetCents": 32900,
+          "minutes": 45,
+          "emoji": "👗",
+          "tag": "简约",
+          "desc": "4.1分·中商世界里·简约女装",
+          "mall": "中商里·销品茂"
+        },
+        {
+          "id": "wear_women_store-6",
+          "name": "MissOnep(销品茂店)",
+          "budgetCents": 29900,
+          "minutes": 45,
+          "emoji": "👗",
+          "tag": "新锐",
+          "desc": "简约艺术女装·销品茂2层",
+          "mall": "中商里·销品茂"
+        },
+        {
+          "id": "wear_women_store-7",
+          "name": "雅柔(滨江天街店)",
+          "budgetCents": 25900,
+          "minutes": 40,
+          "emoji": "👗",
+          "tag": "年轻",
+          "desc": "3.7分·滨江天街3F-34·少女感穿搭",
+          "mall": "滨江天街"
+        },
+        {
+          "id": "wear_women_store-8",
+          "name": "MR&Er莫乂女装(滨江天街店)",
+          "budgetCents": 28900,
+          "minutes": 40,
+          "emoji": "👗",
+          "tag": "小众",
+          "desc": "3.7分·滨江天街2楼·设计感女装",
+          "mall": "滨江天街"
+        },
+        {
+          "id": "wear_women_store-9",
+          "name": "三彩女装(滨江天街店)",
+          "budgetCents": 31900,
+          "minutes": 45,
+          "emoji": "👗",
+          "tag": "都市",
+          "desc": "滨江天街·都市女性服饰",
+          "mall": "滨江天街"
+        },
+        {
+          "id": "wear_women_store-10",
+          "name": "婕熹(滨江龙湖天街店)",
+          "budgetCents": 27900,
+          "minutes": 40,
+          "emoji": "👗",
+          "tag": "口碑",
+          "desc": "4.0分·滨江天街3楼56号",
+          "mall": "滨江天街"
+        },
+        {
+          "id": "wear_women_store-11",
+          "name": "二十四番花(滨江天街店)",
+          "budgetCents": 26900,
+          "minutes": 40,
+          "emoji": "👗",
+          "tag": "文艺",
+          "desc": "4.2分·滨江天街3F-05·文艺女装",
+          "mall": "滨江天街"
+        },
+        {
+          "id": "wear_women_store-12",
+          "name": "Donoratico(武昌万象城店)",
+          "budgetCents": 42900,
+          "minutes": 45,
+          "emoji": "👗",
+          "tag": "知性",
+          "desc": "4.0分·万象城L3·知性女装",
+          "mall": "武昌万象城"
+        },
+        {
+          "id": "wear_women_store-13",
+          "name": "LOHAS TOWN(武昌万象城店)",
+          "budgetCents": 35900,
+          "minutes": 45,
+          "emoji": "👗",
+          "tag": "乐活",
+          "desc": "4.0分·万象城L4·亲子生活女装",
+          "mall": "武昌万象城"
+        },
+        {
+          "id": "wear_women_store-14",
+          "name": "ONE MOMENT(武昌万象城店)",
+          "budgetCents": 38900,
+          "minutes": 45,
+          "emoji": "👗",
+          "tag": "轻奢",
+          "desc": "4.4分·万象城2楼L2025",
+          "mall": "武昌万象城"
+        },
+        {
+          "id": "wear_women_store-15",
+          "name": "素舶SUPERSCAPE(武昌万象城店)",
+          "budgetCents": 45900,
+          "minutes": 45,
+          "emoji": "👗",
+          "tag": "高分",
+          "desc": "4.8分·万象城L2·设计师集合",
+          "mall": "武昌万象城"
+        },
+        {
+          "id": "wear_women_store-16",
+          "name": "本来BENLAI(武昌万象城店)",
+          "budgetCents": 32900,
+          "minutes": 45,
+          "emoji": "👗",
+          "tag": "舒适",
+          "desc": "4.5分·万象城L2·简约基础款",
+          "mall": "武昌万象城"
+        }
+      ]
+    },
+    {
+      "id": "wear_men_store",
+      "subcategory": "tops",
+      "name": "男装门店",
+      "emoji": "🧥",
+      "time": "11:00",
+      "options": [
+        {
+          "id": "wear_men_store-1",
+          "name": "西装秦(滨江天街店)",
+          "budgetCents": 59900,
+          "minutes": 50,
+          "emoji": "🧥",
+          "tag": "定制",
+          "desc": "4.7分·滨江天街2层36号·西装定制",
+          "mall": "滨江天街"
+        },
+        {
+          "id": "wear_men_store-2",
+          "name": "Vicutu威可多(武昌万象城店)",
+          "budgetCents": 59900,
+          "minutes": 50,
+          "emoji": "🧥",
+          "tag": "商务",
+          "desc": "4.0分·万象城L5·男装西服",
+          "mall": "武昌万象城"
+        },
+        {
+          "id": "wear_men_store-3",
+          "name": "Galtsand高山特(滨江天街店)",
+          "budgetCents": 39900,
+          "minutes": 45,
+          "emoji": "🧥",
+          "tag": "户外男装",
+          "desc": "3.7分·滨江天街1楼近1号门",
+          "mall": "滨江天街"
+        },
+        {
+          "id": "wear_men_store-4",
+          "name": "Jeep服饰(滨江天街店)",
+          "budgetCents": 32900,
+          "minutes": 45,
+          "emoji": "🧥",
+          "tag": "休闲",
+          "desc": "4.0分·滨江天街F1·美式休闲",
+          "mall": "滨江天街"
+        },
+        {
+          "id": "wear_men_store-5",
+          "name": "速写(武昌万象城店)",
+          "budgetCents": 45900,
+          "minutes": 45,
+          "emoji": "🧥",
+          "tag": "设计师",
+          "desc": "万象城2-3层·男装设计师品牌",
+          "mall": "武昌万象城"
+        },
+        {
+          "id": "wear_men_store-6",
+          "name": "奕辰(武昌万象城店)",
+          "budgetCents": 39900,
+          "minutes": 45,
+          "emoji": "🧥",
+          "tag": "商务",
+          "desc": "万象城2-3层·男士正装",
+          "mall": "武昌万象城"
+        },
+        {
+          "id": "wear_men_store-7",
+          "name": "鄂尔多斯(武昌万象城店)",
+          "budgetCents": 69900,
+          "minutes": 50,
+          "emoji": "🧥",
+          "tag": "羊绒",
+          "desc": "万象城2-3层·羊绒男装",
+          "mall": "武昌万象城"
+        },
+        {
+          "id": "wear_men_store-8",
+          "name": "CAN·TORP(中商徐东平价店)",
+          "budgetCents": 25900,
+          "minutes": 40,
+          "emoji": "🧥",
+          "tag": "休闲",
+          "desc": "中商徐东平价广场F2·休闲男装",
+          "mall": "徐东社区"
+        },
+        {
+          "id": "wear_men_store-9",
+          "name": "佐尔美(中商徐东平价店)",
+          "budgetCents": 22900,
+          "minutes": 40,
+          "emoji": "🧥",
+          "tag": "经典",
+          "desc": "3.7分·中商徐东平价F2",
+          "mall": "徐东社区"
+        },
+        {
+          "id": "wear_men_store-10",
+          "name": "国货金莱克(中商徐东平价店)",
+          "budgetCents": 19900,
+          "minutes": 40,
+          "emoji": "🧥",
+          "tag": "国货",
+          "desc": "3.7分·中商徐东平价F2",
+          "mall": "徐东社区"
+        },
+        {
+          "id": "wear_men_store-11",
+          "name": "班尼路(中商徐东平价店)",
+          "budgetCents": 19900,
+          "minutes": 40,
+          "emoji": "🧥",
+          "tag": "平价",
+          "desc": "4.0分·中商徐东平价F2·基础款",
+          "mall": "徐东社区"
+        },
+        {
+          "id": "wear_men_store-12",
+          "name": "佐丹奴(中商徐东平价店)",
+          "budgetCents": 21900,
+          "minutes": 40,
+          "emoji": "🧥",
+          "tag": "基础",
+          "desc": "3.7分·中商徐东平价F2",
+          "mall": "徐东社区"
+        }
+      ]
+    },
+    {
+      "id": "wear_fast_fashion",
+      "subcategory": "tops",
+      "name": "快时尚集合",
+      "emoji": "👕",
+      "time": "10:30",
+      "options": [
+        {
+          "id": "wear_fast_fashion-1",
+          "name": "优衣库(武汉销品茂店)",
+          "budgetCents": 29900,
+          "minutes": 45,
+          "emoji": "👕",
+          "tag": "人气",
+          "desc": "4.6分·销品茂1F-1108·基础款齐全",
+          "mall": "中商里·销品茂"
+        },
+        {
+          "id": "wear_fast_fashion-2",
+          "name": "优衣库(武昌万象城店)",
+          "budgetCents": 29900,
+          "minutes": 45,
+          "emoji": "👕",
+          "tag": "高分",
+          "desc": "4.8分·万象城B1·品质基础款",
+          "mall": "武昌万象城"
+        },
+        {
+          "id": "wear_fast_fashion-3",
+          "name": "hotwind热风(滨江天街店)",
+          "budgetCents": 20800,
+          "minutes": 45,
+          "emoji": "👕",
+          "tag": "高分",
+          "desc": "4.5分·滨江天街·服装鞋包一站式",
+          "mall": "滨江天街"
+        },
+        {
+          "id": "wear_fast_fashion-4",
+          "name": "热风(武昌万象城店)",
+          "budgetCents": 20800,
+          "minutes": 45,
+          "emoji": "👕",
+          "tag": "综合",
+          "desc": "万象城B1·快时尚服饰鞋包",
+          "mall": "武昌万象城"
+        },
+        {
+          "id": "wear_fast_fashion-5",
+          "name": "MUJI无印良品(武昌万象城店)",
+          "budgetCents": 25900,
+          "minutes": 45,
+          "emoji": "👕",
+          "tag": "简约",
+          "desc": "万象城B1·基础服饰家居",
+          "mall": "武昌万象城"
+        },
+        {
+          "id": "wear_fast_fashion-6",
+          "name": "UR(武昌万象城店)",
+          "budgetCents": 35900,
+          "minutes": 45,
+          "emoji": "👕",
+          "tag": "潮流",
+          "desc": "万象城2-3层·时尚潮流女装",
+          "mall": "武昌万象城"
+        },
+        {
+          "id": "wear_fast_fashion-7",
+          "name": "GAP(武昌万象城店)",
+          "budgetCents": 29900,
+          "minutes": 45,
+          "emoji": "👕",
+          "tag": "美式",
+          "desc": "万象城2-3层·美式休闲",
+          "mall": "武昌万象城"
+        },
+        {
+          "id": "wear_fast_fashion-8",
+          "name": "三福时尚(销品茂店)",
+          "budgetCents": 18900,
+          "minutes": 45,
+          "emoji": "👕",
+          "tag": "平价",
+          "desc": "4.6分·销品茂3F·年轻潮流好逛",
+          "mall": "中商里·销品茂"
+        },
+        {
+          "id": "wear_fast_fashion-9",
+          "name": "The Green Party(销品茂店)",
+          "budgetCents": 21900,
+          "minutes": 45,
+          "emoji": "👕",
+          "tag": "集合店",
+          "desc": "4.3分·销品茂2F-2055·生活方式集合",
+          "mall": "中商里·销品茂"
+        },
+        {
+          "id": "wear_fast_fashion-10",
+          "name": "鹿岛会员店(武昌万象城店)",
+          "budgetCents": 25900,
+          "minutes": 45,
+          "emoji": "👕",
+          "tag": "高分",
+          "desc": "4.8分·万象城B1·服饰生活集合",
+          "mall": "武昌万象城"
+        },
+        {
+          "id": "wear_fast_fashion-11",
+          "name": "都市丽人(徐东销品茂店)",
+          "budgetCents": 15900,
+          "minutes": 40,
+          "emoji": "👕",
+          "tag": "内衣",
+          "desc": "销品茂负一楼·内衣家居服",
+          "mall": "中商里·销品茂"
+        },
+        {
+          "id": "wear_fast_fashion-12",
+          "name": "全棉时代(滨江天街店)",
+          "budgetCents": 22900,
+          "minutes": 40,
+          "emoji": "👕",
+          "tag": "舒适",
+          "desc": "4.2分·滨江天街1层22/23号·棉质家居",
+          "mall": "滨江天街"
+        },
+        {
+          "id": "wear_fast_fashion-13",
+          "name": "波司登(亲橙万象汇店)",
+          "budgetCents": 79900,
+          "minutes": 50,
+          "emoji": "🧣",
+          "tag": "羽绒",
+          "desc": "亲橙万象汇1层·羽绒服专门店",
+          "mall": "亲橙万象汇"
+        },
+        {
+          "id": "wear_fast_fashion-14",
+          "name": "SMILY(亲橙万象汇店)",
+          "budgetCents": 25900,
+          "minutes": 40,
+          "emoji": "👕",
+          "tag": "潮流",
+          "desc": "法国潮流服饰·亮黄色笑脸",
+          "mall": "亲橙万象汇"
+        }
+      ]
+    },
+    {
+      "id": "wear_sportswear",
+      "subcategory": "tops",
+      "name": "运动户外",
+      "emoji": "🏃",
+      "time": "11:00",
+      "options": [
+        {
+          "id": "wear_sportswear-1",
+          "name": "adidas(武昌万象城店)",
+          "budgetCents": 49900,
+          "minutes": 45,
+          "emoji": "👟",
+          "tag": "运动",
+          "desc": "万象城5层·运动服饰",
+          "mall": "武昌万象城"
+        },
+        {
+          "id": "wear_sportswear-2",
+          "name": "Puma(武昌万象城店)",
+          "budgetCents": 42900,
+          "minutes": 45,
+          "emoji": "👟",
+          "tag": "运动",
+          "desc": "万象城5层·运动潮流",
+          "mall": "武昌万象城"
+        },
+        {
+          "id": "wear_sportswear-3",
+          "name": "安德玛Under Armour(武昌万象城店)",
+          "budgetCents": 45900,
+          "minutes": 45,
+          "emoji": "👟",
+          "tag": "专业",
+          "desc": "万象城5层·运动装备",
+          "mall": "武昌万象城"
+        },
+        {
+          "id": "wear_sportswear-4",
+          "name": "斯凯奇(武昌万象城店)",
+          "budgetCents": 39900,
+          "minutes": 45,
+          "emoji": "👟",
+          "tag": "舒适",
+          "desc": "万象城5层·健步鞋服",
+          "mall": "武昌万象城"
+        },
+        {
+          "id": "wear_sportswear-5",
+          "name": "New Balance UCC(销品茂店)",
+          "budgetCents": 49900,
+          "minutes": 45,
+          "emoji": "👟",
+          "tag": "新店",
+          "desc": "销品茂1层·潮流运动鞋服",
+          "mall": "中商里·销品茂"
+        },
+        {
+          "id": "wear_sportswear-6",
+          "name": "NB UCC概念店(武昌万象城店)",
+          "budgetCents": 52900,
+          "minutes": 45,
+          "emoji": "👟",
+          "tag": "概念店",
+          "desc": "万象城3层·New Balance概念店",
+          "mall": "武昌万象城"
+        },
+        {
+          "id": "wear_sportswear-7",
+          "name": "THE NORTH FACE(亲橙万象汇店)",
+          "budgetCents": 69900,
+          "minutes": 50,
+          "emoji": "🧥",
+          "tag": "户外",
+          "desc": "亲橙万象汇1层·户外装备",
+          "mall": "亲橙万象汇"
+        },
+        {
+          "id": "wear_sportswear-8",
+          "name": "PELLIOT(武昌万象城店)",
+          "budgetCents": 39900,
+          "minutes": 45,
+          "emoji": "🧥",
+          "tag": "户外",
+          "desc": "4.1分·万象城L2053·户外服饰",
+          "mall": "武昌万象城"
+        },
+        {
+          "id": "wear_sportswear-9",
+          "name": "喜马拉雅(武昌万象城店)",
+          "budgetCents": 35900,
+          "minutes": 45,
+          "emoji": "🧥",
+          "tag": "户外",
+          "desc": "4.3分·万象城L2·户外运动",
+          "mall": "武昌万象城"
+        },
+        {
+          "id": "wear_sportswear-10",
+          "name": "361度(中商徐东平价店)",
+          "budgetCents": 25900,
+          "minutes": 40,
+          "emoji": "👟",
+          "tag": "童装",
+          "desc": "中商徐东平价广场F2·运动童装",
+          "mall": "徐东社区"
+        },
+        {
+          "id": "wear_sportswear-11",
+          "name": "Champion(武昌万象城店)",
+          "budgetCents": 32900,
+          "minutes": 45,
+          "emoji": "👕",
+          "tag": "潮牌",
+          "desc": "万象城2-3层·美式潮牌",
+          "mall": "武昌万象城"
+        },
+        {
+          "id": "wear_sportswear-12",
+          "name": "BONELESS(武昌万象城店)",
+          "budgetCents": 29900,
+          "minutes": 45,
+          "emoji": "👕",
+          "tag": "潮牌",
+          "desc": "万象城2-3层·国潮",
+          "mall": "武昌万象城"
+        }
+      ]
+    },
+    {
+      "id": "wear_kids_store",
+      "subcategory": "tops",
+      "name": "童装门店",
+      "emoji": "🧸",
+      "time": "11:00",
+      "options": [
+        {
+          "id": "wear_kids_store-1",
+          "name": "Mini Peace太平鸟童装(滨江天街店)",
+          "budgetCents": 25900,
+          "minutes": 40,
+          "emoji": "🧸",
+          "tag": "童装",
+          "desc": "滨江天街F3·太平鸟童装",
+          "mall": "滨江天街"
+        },
+        {
+          "id": "wear_kids_store-2",
+          "name": "DR·KONG江博士(销品茂店)",
+          "budgetCents": 22900,
+          "minutes": 40,
+          "emoji": "👟",
+          "tag": "童鞋",
+          "desc": "销品茂3层·童鞋童装",
+          "mall": "中商里·销品茂"
+        },
+        {
+          "id": "wear_kids_store-3",
+          "name": "英氏(中商世界里店)",
+          "budgetCents": 32900,
+          "minutes": 40,
+          "emoji": "🧸",
+          "tag": "婴童",
+          "desc": "中商世界里·婴幼儿服饰",
+          "mall": "中商里·销品茂"
+        },
+        {
+          "id": "wear_kids_store-4",
+          "name": "LOHAS TOWN亲子(武昌万象城店)",
+          "budgetCents": 32900,
+          "minutes": 45,
+          "emoji": "🧸",
+          "tag": "亲子",
+          "desc": "4.0分·万象城L4·母婴童装",
+          "mall": "武昌万象城"
+        },
+        {
+          "id": "wear_kids_store-5",
+          "name": "tutuanna(徐东店)",
+          "budgetCents": 12900,
+          "minutes": 30,
+          "emoji": "🧦",
+          "tag": "袜品",
+          "desc": "销品茂内·日系袜品家居",
+          "mall": "中商里·销品茂"
+        }
+      ]
+    },
+    {
+      "id": "wear_bottoms_store",
+      "subcategory": "bottoms",
+      "name": "裤装牛仔门店",
+      "emoji": "👖",
+      "time": "11:00",
+      "options": [
+        {
+          "id": "wear_bottoms_store-1",
+          "name": "优衣库牛仔(销品茂店)",
+          "budgetCents": 19900,
+          "minutes": 40,
+          "emoji": "👖",
+          "tag": "基础",
+          "desc": "4.6分·销品茂1F·牛仔/休闲裤",
+          "mall": "中商里·销品茂"
+        },
+        {
+          "id": "wear_bottoms_store-2",
+          "name": "太平鸟(滨江天街店)裤装",
+          "budgetCents": 25900,
+          "minutes": 40,
+          "emoji": "👖",
+          "tag": "潮流",
+          "desc": "滨江天街2层·休闲裤直筒裤",
+          "mall": "滨江天街"
+        },
+        {
+          "id": "wear_bottoms_store-3",
+          "name": "哥弟(滨江天街店)裤装",
+          "budgetCents": 29900,
+          "minutes": 40,
+          "emoji": "👖",
+          "tag": "版型",
+          "desc": "3.9分·滨江天街2F·通勤裤装",
+          "mall": "滨江天街"
+        },
+        {
+          "id": "wear_bottoms_store-4",
+          "name": "江南布衣(销品茂店)裤装",
+          "budgetCents": 39900,
+          "minutes": 45,
+          "emoji": "👖",
+          "tag": "设计",
+          "desc": "销品茂F1·设计感裤装",
+          "mall": "中商里·销品茂"
+        },
+        {
+          "id": "wear_bottoms_store-5",
+          "name": "三福时尚(销品茂店)裤装",
+          "budgetCents": 12900,
+          "minutes": 35,
+          "emoji": "👖",
+          "tag": "平价",
+          "desc": "4.6分·销品茂3F·年轻裤装",
+          "mall": "中商里·销品茂"
+        },
+        {
+          "id": "wear_bottoms_store-6",
+          "name": "班尼路(中商徐东平价店)裤装",
+          "budgetCents": 15900,
+          "minutes": 35,
+          "emoji": "👖",
+          "tag": "实惠",
+          "desc": "4.0分·中商徐东平价F2",
+          "mall": "徐东社区"
+        },
+        {
+          "id": "wear_bottoms_store-7",
+          "name": "UR(武昌万象城店)裤装",
+          "budgetCents": 25900,
+          "minutes": 40,
+          "emoji": "👖",
+          "tag": "时尚",
+          "desc": "万象城2-3层·潮流裤装",
+          "mall": "武昌万象城"
+        }
+      ]
+    },
+    {
+      "id": "wear_shoe_store",
+      "subcategory": "shoes",
+      "name": "鞋类专门店",
+      "emoji": "👟",
+      "time": "11:00",
+      "options": [
+        {
+          "id": "wear_shoe_store-1",
+          "name": "hotwind热风(滨江天街店)",
+          "budgetCents": 22900,
+          "minutes": 40,
+          "emoji": "👟",
+          "tag": "综合",
+          "desc": "4.5分·滨江天街·男女鞋包",
+          "mall": "滨江天街"
+        },
+        {
+          "id": "wear_shoe_store-2",
+          "name": "Gucci女鞋店(武汉SKP)",
+          "budgetCents": 89900,
+          "minutes": 50,
+          "emoji": "👠",
+          "tag": "高端",
+          "desc": "4.0分·武汉SKP D2039·奢侈女鞋",
+          "mall": "武汉SKP"
+        },
+        {
+          "id": "wear_shoe_store-3",
+          "name": "DR·KONG江博士(销品茂店)",
+          "budgetCents": 22900,
+          "minutes": 40,
+          "emoji": "👟",
+          "tag": "童鞋",
+          "desc": "销品茂3层·健康童鞋",
+          "mall": "中商里·销品茂"
+        },
+        {
+          "id": "wear_shoe_store-4",
+          "name": "珂卡芙(销品茂店)",
+          "budgetCents": 18900,
+          "minutes": 40,
+          "emoji": "👠",
+          "tag": "女鞋",
+          "desc": "销品茂负1层·时尚女鞋",
+          "mall": "中商里·销品茂"
+        },
+        {
+          "id": "wear_shoe_store-5",
+          "name": "LACOSTE(滨江天街店)",
+          "budgetCents": 49900,
+          "minutes": 45,
+          "emoji": "👟",
+          "tag": "休闲",
+          "desc": "3.6分·滨江天街1号门·休闲鞋",
+          "mall": "滨江天街"
+        },
+        {
+          "id": "wear_shoe_store-6",
+          "name": "新世界百货徐东店鞋区",
+          "budgetCents": 29900,
+          "minutes": 45,
+          "emoji": "👞",
+          "tag": "综合",
+          "desc": "新世界百货1F·男女鞋/皮具",
+          "mall": "新世界百货"
+        },
+        {
+          "id": "wear_shoe_store-7",
+          "name": "波司登(亲橙万象汇店)鞋服",
+          "budgetCents": 39900,
+          "minutes": 45,
+          "emoji": "👟",
+          "tag": "冬季",
+          "desc": "亲橙万象汇1层·保暖鞋服",
+          "mall": "亲橙万象汇"
+        }
+      ]
+    },
+    {
+      "id": "wear_jewelry_gold",
+      "subcategory": "accessory",
+      "name": "黄金珠宝门店",
+      "emoji": "💍",
+      "time": "11:00",
+      "options": [
+        {
+          "id": "wear_jewelry_gold-1",
+          "name": "周大福(中商世界里·销品茂店)",
+          "budgetCents": 89900,
+          "minutes": 40,
+          "emoji": "💍",
+          "tag": "连锁",
+          "desc": "4.1分·销品茂1F·黄金钻石",
+          "mall": "中商里·销品茂"
+        },
+        {
+          "id": "wear_jewelry_gold-2",
+          "name": "周大福(新世界百货店)",
+          "budgetCents": 89900,
+          "minutes": 40,
+          "emoji": "💍",
+          "tag": "连锁",
+          "desc": "4.3分·新世界百货F1·黄金珠宝",
+          "mall": "新世界百货"
+        },
+        {
+          "id": "wear_jewelry_gold-3",
+          "name": "周大福(中商徐东平价店)",
+          "budgetCents": 89900,
+          "minutes": 40,
+          "emoji": "💍",
+          "tag": "连锁",
+          "desc": "4.2分·中商徐东平价F1",
+          "mall": "徐东社区"
+        },
+        {
+          "id": "wear_jewelry_gold-4",
+          "name": "周生生(武昌万象城店)",
+          "budgetCents": 89900,
+          "minutes": 40,
+          "emoji": "💍",
+          "tag": "高分",
+          "desc": "4.7分·万象城B1·黄金珠宝",
+          "mall": "武昌万象城"
+        },
+        {
+          "id": "wear_jewelry_gold-5",
+          "name": "六福珠宝(中商世界里·销品茂店)",
+          "budgetCents": 79900,
+          "minutes": 40,
+          "emoji": "💍",
+          "tag": "婚嫁",
+          "desc": "4.1分·销品茂1F",
+          "mall": "中商里·销品茂"
+        },
+        {
+          "id": "wear_jewelry_gold-6",
+          "name": "老凤祥(销品茂店)",
+          "budgetCents": 79900,
+          "minutes": 40,
+          "emoji": "💍",
+          "tag": "老字号",
+          "desc": "4.1分·销品茂1F·黄金银饰",
+          "mall": "中商里·销品茂"
+        },
+        {
+          "id": "wear_jewelry_gold-7",
+          "name": "中国黄金(中商世界里·销品茂店)",
+          "budgetCents": 69900,
+          "minutes": 40,
+          "emoji": "💍",
+          "tag": "保值",
+          "desc": "4.2分·销品茂1F",
+          "mall": "中商里·销品茂"
+        },
+        {
+          "id": "wear_jewelry_gold-8",
+          "name": "周六福珠宝(销品茂店)",
+          "budgetCents": 69900,
+          "minutes": 40,
+          "emoji": "💍",
+          "tag": "连锁",
+          "desc": "4.2分·销品茂一楼120号",
+          "mall": "中商里·销品茂"
+        },
+        {
+          "id": "wear_jewelry_gold-9",
+          "name": "金至尊(中商世界里·销品茂店)",
+          "budgetCents": 69900,
+          "minutes": 40,
+          "emoji": "💍",
+          "tag": "婚嫁",
+          "desc": "4.2分·销品茂1F",
+          "mall": "中商里·销品茂"
+        },
+        {
+          "id": "wear_jewelry_gold-10",
+          "name": "新金珠宝(中商世界里·销品茂店)",
+          "budgetCents": 69900,
+          "minutes": 40,
+          "emoji": "💍",
+          "tag": "武汉老字号",
+          "desc": "4.1分·销品茂1F·荆楚黄金",
+          "mall": "中商里·销品茂"
+        },
+        {
+          "id": "wear_jewelry_gold-11",
+          "name": "新金|臻藏(武昌万象城店)",
+          "budgetCents": 129900,
+          "minutes": 50,
+          "emoji": "💍",
+          "tag": "高端",
+          "desc": "4.1分·万象城B1·东方美学金饰",
+          "mall": "武昌万象城"
+        },
+        {
+          "id": "wear_jewelry_gold-12",
+          "name": "潮宏基(武昌万象城店)",
+          "budgetCents": 79900,
+          "minutes": 40,
+          "emoji": "💍",
+          "tag": "时尚",
+          "desc": "4.1分·万象城B1·K金珠宝",
+          "mall": "武昌万象城"
+        },
+        {
+          "id": "wear_jewelry_gold-13",
+          "name": "明牌珠宝(中商徐东平价店)",
+          "budgetCents": 69900,
+          "minutes": 40,
+          "emoji": "💍",
+          "tag": "婚嫁",
+          "desc": "4.0分·中商徐东平价F1",
+          "mall": "徐东社区"
+        },
+        {
+          "id": "wear_jewelry_gold-14",
+          "name": "周金生珠宝(徐东新世界店)",
+          "budgetCents": 59900,
+          "minutes": 40,
+          "emoji": "💍",
+          "tag": "综合",
+          "desc": "3.9分·新世界百货F1",
+          "mall": "新世界百货"
+        },
+        {
+          "id": "wear_jewelry_gold-15",
+          "name": "卡尼亚(销品茂店)",
+          "budgetCents": 59900,
+          "minutes": 40,
+          "emoji": "💍",
+          "tag": "钻石",
+          "desc": "4.2分·销品茂1F",
+          "mall": "中商里·销品茂"
+        },
+        {
+          "id": "wear_jewelry_gold-16",
+          "name": "L'PESH洛彼诗培育钻石(武昌万象城店)",
+          "budgetCents": 99900,
+          "minutes": 50,
+          "emoji": "💎",
+          "tag": "培育钻石",
+          "desc": "3.7分·万象城L2059",
+          "mall": "武昌万象城"
+        },
+        {
+          "id": "wear_jewelry_gold-17",
+          "name": "白岚(武昌万象城店)",
+          "budgetCents": 89900,
+          "minutes": 40,
+          "emoji": "💍",
+          "tag": "高级",
+          "desc": "4.5分·万象城L1·珠宝",
+          "mall": "武昌万象城"
+        },
+        {
+          "id": "wear_jewelry_gold-18",
+          "name": "EAU FLORA(武昌万象城店)",
+          "budgetCents": 99900,
+          "minutes": 45,
+          "emoji": "💎",
+          "tag": "设计",
+          "desc": "4.5分·万象城L1·高级珠宝",
+          "mall": "武昌万象城"
+        },
+        {
+          "id": "wear_jewelry_gold-19",
+          "name": "宫匠造办(武昌万象城店)",
+          "budgetCents": 69900,
+          "minutes": 40,
+          "emoji": "💍",
+          "tag": "古法",
+          "desc": "4.0分·万象城B1·古法金",
+          "mall": "武昌万象城"
+        },
+        {
+          "id": "wear_jewelry_gold-20",
+          "name": "Cartier(武汉SKP精品店)",
+          "budgetCents": 199900,
+          "minutes": 60,
+          "emoji": "💎",
+          "tag": "奢侈",
+          "desc": "4.2分·武汉SKP 1层D1001",
+          "mall": "武汉SKP"
+        }
+      ]
+    },
+    {
+      "id": "wear_fashion_accessory",
+      "subcategory": "accessory",
+      "name": "时尚饰品门店",
+      "emoji": "📿",
+      "time": "11:00",
+      "options": [
+        {
+          "id": "wear_fashion_accessory-1",
+          "name": "AJIDOU阿吉豆(武昌万象城店)",
+          "budgetCents": 19900,
+          "minutes": 30,
+          "emoji": "📿",
+          "tag": "配饰",
+          "desc": "4.2分·万象城L3·时尚饰品",
+          "mall": "武昌万象城"
+        },
+        {
+          "id": "wear_fashion_accessory-2",
+          "name": "萱子(武昌万象城店)",
+          "budgetCents": 15900,
+          "minutes": 30,
+          "emoji": "📿",
+          "tag": "发饰",
+          "desc": "4.3分·万象城L4·发饰配饰",
+          "mall": "武昌万象城"
+        },
+        {
+          "id": "wear_fashion_accessory-3",
+          "name": "萱子(武昌万象城B1店)",
+          "budgetCents": 15900,
+          "minutes": 30,
+          "emoji": "📿",
+          "tag": "饰品",
+          "desc": "万象城B1·饰品集合",
+          "mall": "武昌万象城"
+        },
+        {
+          "id": "wear_fashion_accessory-4",
+          "name": "Riotlily艾特里里(武昌万象城店)",
+          "budgetCents": 22900,
+          "minutes": 30,
+          "emoji": "📿",
+          "tag": "设计师",
+          "desc": "4.1分·万象城L2·设计师饰品",
+          "mall": "武昌万象城"
+        },
+        {
+          "id": "wear_fashion_accessory-5",
+          "name": "九木杂物社(武昌万象城店)",
+          "budgetCents": 9900,
+          "minutes": 30,
+          "emoji": "🎁",
+          "tag": "文创",
+          "desc": "4.6分·万象城B1·礼品饰品",
+          "mall": "武昌万象城"
+        },
+        {
+          "id": "wear_fashion_accessory-6",
+          "name": "OCE(武昌万象城店)",
+          "budgetCents": 12900,
+          "minutes": 30,
+          "emoji": "🎁",
+          "tag": "生活",
+          "desc": "4.8分·万象城B1079·生活方式",
+          "mall": "武昌万象城"
+        },
+        {
+          "id": "wear_fashion_accessory-7",
+          "name": "朱炳仁·铜(武昌万象城店)",
+          "budgetCents": 29900,
+          "minutes": 35,
+          "emoji": "🏺",
+          "tag": "非遗",
+          "desc": "4.8分·万象城L2·铜艺饰品",
+          "mall": "武昌万象城"
+        },
+        {
+          "id": "wear_fashion_accessory-8",
+          "name": "银小贝(武昌万象城店)",
+          "budgetCents": 15900,
+          "minutes": 30,
+          "emoji": "📿",
+          "tag": "银饰",
+          "desc": "4.0分·万象城L4·银饰",
+          "mall": "武昌万象城"
+        },
+        {
+          "id": "wear_fashion_accessory-9",
+          "name": "I+饰品(销品茂店)",
+          "budgetCents": 9900,
+          "minutes": 30,
+          "emoji": "📿",
+          "tag": "平价",
+          "desc": "销品茂4楼·饰品集合",
+          "mall": "中商里·销品茂"
+        },
+        {
+          "id": "wear_fashion_accessory-10",
+          "name": "雅思水晶(销品茂店)",
+          "budgetCents": 12900,
+          "minutes": 30,
+          "emoji": "💎",
+          "tag": "水晶",
+          "desc": "销品茂B1·水晶饰品",
+          "mall": "中商里·销品茂"
+        },
+        {
+          "id": "wear_fashion_accessory-11",
+          "name": "梵宸·手作首饰铺(新新花园店)",
+          "budgetCents": 15900,
+          "minutes": 35,
+          "emoji": "📿",
+          "tag": "手作",
+          "desc": "4.1分·徐东大街39号·手工首饰",
+          "mall": "徐东社区"
+        },
+        {
+          "id": "wear_fashion_accessory-12",
+          "name": "晶禧珠宝(漫时区店)",
+          "budgetCents": 19900,
+          "minutes": 35,
+          "emoji": "💎",
+          "tag": "珠宝",
+          "desc": "4.1分·友谊大道漫时区·珠宝玉石",
+          "mall": "友谊大道"
+        }
+      ]
+    },
+    {
+      "id": "wear_watch_bag",
+      "subcategory": "accessory",
+      "name": "名表箱包皮具",
+      "emoji": "⌚",
+      "time": "11:00",
+      "options": [
+        {
+          "id": "wear_watch_bag-1",
+          "name": "岁月流金珠宝钟表(徐东古玩城)",
+          "budgetCents": 29900,
+          "minutes": 40,
+          "emoji": "⌚",
+          "tag": "钟表",
+          "desc": "4.1分·欧亚达古玩城一馆42号",
+          "mall": "徐东古玩城"
+        },
+        {
+          "id": "wear_watch_bag-2",
+          "name": "亨吉利世界名表中心(武昌万象城)",
+          "budgetCents": 59900,
+          "minutes": 45,
+          "emoji": "⌚",
+          "tag": "名表",
+          "desc": "万象城1层·世界名表",
+          "mall": "武昌万象城"
+        },
+        {
+          "id": "wear_watch_bag-3",
+          "name": "浪琴(武昌万象城)",
+          "budgetCents": 39900,
+          "minutes": 45,
+          "emoji": "⌚",
+          "tag": "名表",
+          "desc": "万象城1层·腕表",
+          "mall": "武昌万象城"
+        },
+        {
+          "id": "wear_watch_bag-4",
+          "name": "新世界百货徐东店名表区",
+          "budgetCents": 39900,
+          "minutes": 45,
+          "emoji": "⌚",
+          "tag": "综合",
+          "desc": "新世界百货1F·名表眼镜",
+          "mall": "新世界百货"
+        },
+        {
+          "id": "wear_watch_bag-5",
+          "name": "La pagayo帕佳图(销品茂店)",
+          "budgetCents": 25900,
+          "minutes": 40,
+          "emoji": "👜",
+          "tag": "皮具",
+          "desc": "销品茂2层·雅致包袋",
+          "mall": "中商里·销品茂"
+        },
+        {
+          "id": "wear_watch_bag-6",
+          "name": "新世界百货徐东店皮具区",
+          "budgetCents": 29900,
+          "minutes": 40,
+          "emoji": "👜",
+          "tag": "皮具",
+          "desc": "新世界百货·女士皮具/男士皮具",
+          "mall": "新世界百货"
+        },
+        {
+          "id": "wear_watch_bag-7",
+          "name": "奢品汇(中商世界里店)",
+          "budgetCents": 49900,
+          "minutes": 45,
+          "emoji": "👜",
+          "tag": "集合",
+          "desc": "中商世界里·精品包袋服饰",
+          "mall": "中商里·销品茂"
+        },
+        {
+          "id": "wear_watch_bag-8",
+          "name": "BURBERRY(武汉SKP店)",
+          "budgetCents": 199900,
+          "minutes": 60,
+          "emoji": "👜",
+          "tag": "奢侈",
+          "desc": "4.3分·武汉SKP 1-3层",
+          "mall": "武汉SKP"
+        }
+      ]
+    }
+  ],
+  "tags": [
+    {
+      "id": "tag-1",
+      "name": "24小时"
+    },
+    {
+      "id": "tag-2",
+      "name": "就近"
+    },
+    {
+      "id": "tag-3",
+      "name": "超值"
+    },
+    {
+      "id": "tag-4",
+      "name": "过早"
+    },
+    {
+      "id": "tag-5",
+      "name": "实惠"
+    },
+    {
+      "id": "tag-6",
+      "name": "招牌"
+    },
+    {
+      "id": "tag-7",
+      "name": "地道"
+    },
+    {
+      "id": "tag-8",
+      "name": "便利店"
+    },
+    {
+      "id": "tag-9",
+      "name": "汤包"
+    },
+    {
+      "id": "tag-10",
+      "name": "汉味"
+    },
+    {
+      "id": "tag-11",
+      "name": "现炒"
+    },
+    {
+      "id": "tag-12",
+      "name": "老店"
+    },
+    {
+      "id": "tag-13",
+      "name": "高分"
+    },
+    {
+      "id": "tag-14",
+      "name": "老字号"
+    },
+    {
+      "id": "tag-15",
+      "name": "老武汉"
+    },
+    {
+      "id": "tag-16",
+      "name": "碳水"
+    },
+    {
+      "id": "tag-17",
+      "name": "特色"
+    },
+    {
+      "id": "tag-18",
+      "name": "古法"
+    },
+    {
+      "id": "tag-19",
+      "name": "现烤"
+    },
+    {
+      "id": "tag-20",
+      "name": "日式"
+    },
+    {
+      "id": "tag-21",
+      "name": "连锁"
+    },
+    {
+      "id": "tag-22",
+      "name": "人气"
+    },
+    {
+      "id": "tag-23",
+      "name": "下饭"
+    },
+    {
+      "id": "tag-24",
+      "name": "快餐"
+    },
+    {
+      "id": "tag-25",
+      "name": "快捷"
+    },
+    {
+      "id": "tag-26",
+      "name": "必吃榜"
+    },
+    {
+      "id": "tag-27",
+      "name": "低卡"
+    },
+    {
+      "id": "tag-28",
+      "name": "华中首店"
+    },
+    {
+      "id": "tag-29",
+      "name": "江景"
+    },
+    {
+      "id": "tag-30",
+      "name": "粤式"
+    },
+    {
+      "id": "tag-31",
+      "name": "精致"
+    },
+    {
+      "id": "tag-32",
+      "name": "高端"
+    },
+    {
+      "id": "tag-33",
+      "name": "粤菜"
+    },
+    {
+      "id": "tag-34",
+      "name": "主厨菜"
+    },
+    {
+      "id": "tag-35",
+      "name": "口碑"
+    },
+    {
+      "id": "tag-36",
+      "name": "湘菜"
+    },
+    {
+      "id": "tag-37",
+      "name": "豆花饭"
+    },
+    {
+      "id": "tag-38",
+      "name": "老牌"
+    },
+    {
+      "id": "tag-39",
+      "name": "放题"
+    },
+    {
+      "id": "tag-40",
+      "name": "排队王"
+    },
+    {
+      "id": "tag-41",
+      "name": "网红"
+    },
+    {
+      "id": "tag-42",
+      "name": "回转"
+    },
+    {
+      "id": "tag-43",
+      "name": "居酒屋"
+    },
+    {
+      "id": "tag-44",
+      "name": "韩料"
+    },
+    {
+      "id": "tag-45",
+      "name": "韩式"
+    },
+    {
+      "id": "tag-46",
+      "name": "烤肉"
+    },
+    {
+      "id": "tag-47",
+      "name": "云南味"
+    },
+    {
+      "id": "tag-48",
+      "name": "酸汤"
+    },
+    {
+      "id": "tag-49",
+      "name": "贵州味"
+    },
+    {
+      "id": "tag-50",
+      "name": "湖北味"
+    },
+    {
+      "id": "tag-51",
+      "name": "融合"
+    },
+    {
+      "id": "tag-52",
+      "name": "牛排"
+    },
+    {
+      "id": "tag-53",
+      "name": "西餐"
+    },
+    {
+      "id": "tag-54",
+      "name": "铁锅炖"
+    },
+    {
+      "id": "tag-55",
+      "name": "饺子"
+    },
+    {
+      "id": "tag-56",
+      "name": "服务"
+    },
+    {
+      "id": "tag-57",
+      "name": "市集"
+    },
+    {
+      "id": "tag-58",
+      "name": "社区"
+    },
+    {
+      "id": "tag-59",
+      "name": "牛骨头"
+    },
+    {
+      "id": "tag-60",
+      "name": "涮肉"
+    },
+    {
+      "id": "tag-61",
+      "name": "椒麻"
+    },
+    {
+      "id": "tag-62",
+      "name": "家常"
+    },
+    {
+      "id": "tag-63",
+      "name": "老味道"
+    },
+    {
+      "id": "tag-64",
+      "name": "地标"
+    },
+    {
+      "id": "tag-65",
+      "name": "土菜"
+    },
+    {
+      "id": "tag-66",
+      "name": "花园"
+    },
+    {
+      "id": "tag-67",
+      "name": "非遗"
+    },
+    {
+      "id": "tag-68",
+      "name": "农家"
+    },
+    {
+      "id": "tag-69",
+      "name": "鸡汤"
+    },
+    {
+      "id": "tag-70",
+      "name": "自助"
+    },
+    {
+      "id": "tag-71",
+      "name": "夜宵"
+    },
+    {
+      "id": "tag-72",
+      "name": "大排档"
+    },
+    {
+      "id": "tag-73",
+      "name": "海鲜"
+    },
+    {
+      "id": "tag-74",
+      "name": "串烤"
+    },
+    {
+      "id": "tag-75",
+      "name": "焖烤"
+    },
+    {
+      "id": "tag-76",
+      "name": "聚会"
+    },
+    {
+      "id": "tag-77",
+      "name": "全能"
+    },
+    {
+      "id": "tag-78",
+      "name": "汉派"
+    },
+    {
+      "id": "tag-79",
+      "name": "性价比"
+    },
+    {
+      "id": "tag-80",
+      "name": "手作"
+    },
+    {
+      "id": "tag-81",
+      "name": "新中式"
+    },
+    {
+      "id": "tag-82",
+      "name": "焙茶"
+    },
+    {
+      "id": "tag-83",
+      "name": "果汁"
+    },
+    {
+      "id": "tag-84",
+      "name": "意式"
+    },
+    {
+      "id": "tag-85",
+      "name": "平价"
+    },
+    {
+      "id": "tag-86",
+      "name": "中式"
+    },
+    {
+      "id": "tag-87",
+      "name": "烘焙"
+    },
+    {
+      "id": "tag-88",
+      "name": "健康"
+    },
+    {
+      "id": "tag-89",
+      "name": "甜品"
+    },
+    {
+      "id": "tag-90",
+      "name": "港式"
+    },
+    {
+      "id": "tag-91",
+      "name": "首店"
+    },
+    {
+      "id": "tag-92",
+      "name": "新锐"
+    },
+    {
+      "id": "tag-93",
+      "name": "糕点"
+    },
+    {
+      "id": "tag-94",
+      "name": "品质"
+    },
+    {
+      "id": "tag-95",
+      "name": "省钱"
+    },
+    {
+      "id": "tag-96",
+      "name": "通勤"
+    },
+    {
+      "id": "tag-97",
+      "name": "品牌"
+    },
+    {
+      "id": "tag-98",
+      "name": "休闲"
+    },
+    {
+      "id": "tag-99",
+      "name": "版型好"
+    },
+    {
+      "id": "tag-100",
+      "name": "舒适"
+    },
+    {
+      "id": "tag-101",
+      "name": "百搭"
+    },
+    {
+      "id": "tag-102",
+      "name": "新款"
+    },
+    {
+      "id": "tag-103",
+      "name": "甜美"
+    },
+    {
+      "id": "tag-104",
+      "name": "专业"
+    },
+    {
+      "id": "tag-105",
+      "name": "潮流"
+    },
+    {
+      "id": "tag-106",
+      "name": "正式"
+    },
+    {
+      "id": "tag-107",
+      "name": "经典"
+    },
+    {
+      "id": "tag-108",
+      "name": "防晒"
+    },
+    {
+      "id": "tag-109",
+      "name": "保暖"
+    },
+    {
+      "id": "tag-110",
+      "name": "花色"
+    },
+    {
+      "id": "tag-111",
+      "name": "实用"
+    },
+    {
+      "id": "tag-112",
+      "name": "干净"
+    },
+    {
+      "id": "tag-113",
+      "name": "方便"
+    },
+    {
+      "id": "tag-114",
+      "name": "差旅"
+    },
+    {
+      "id": "tag-115",
+      "name": "赶车"
+    },
+    {
+      "id": "tag-116",
+      "name": "早班机"
+    },
+    {
+      "id": "tag-117",
+      "name": "格调"
+    },
+    {
+      "id": "tag-118",
+      "name": "景观"
+    },
+    {
+      "id": "tag-119",
+      "name": "度假"
+    },
+    {
+      "id": "tag-120",
+      "name": "像家"
+    },
+    {
+      "id": "tag-121",
+      "name": "便利"
+    },
+    {
+      "id": "tag-122",
+      "name": "安静"
+    },
+    {
+      "id": "tag-123",
+      "name": "周末"
+    },
+    {
+      "id": "tag-124",
+      "name": "自然"
+    },
+    {
+      "id": "tag-125",
+      "name": "风景"
+    },
+    {
+      "id": "tag-126",
+      "name": "入门"
+    },
+    {
+      "id": "tag-127",
+      "name": "野趣"
+    },
+    {
+      "id": "tag-128",
+      "name": "清静"
+    },
+    {
+      "id": "tag-129",
+      "name": "新奇"
+    },
+    {
+      "id": "tag-130",
+      "name": "海景"
+    },
+    {
+      "id": "tag-131",
+      "name": "自由"
+    },
+    {
+      "id": "tag-132",
+      "name": "准时"
+    },
+    {
+      "id": "tag-133",
+      "name": "便宜"
+    },
+    {
+      "id": "tag-134",
+      "name": "晚归"
+    },
+    {
+      "id": "tag-135",
+      "name": "慢游"
+    },
+    {
+      "id": "tag-136",
+      "name": "短途"
+    },
+    {
+      "id": "tag-137",
+      "name": "日常"
+    },
+    {
+      "id": "tag-138",
+      "name": "赶飞机"
+    },
+    {
+      "id": "tag-139",
+      "name": "体面"
+    },
+    {
+      "id": "tag-140",
+      "name": "省心"
+    },
+    {
+      "id": "tag-141",
+      "name": "周到"
+    },
+    {
+      "id": "tag-142",
+      "name": "长途"
+    },
+    {
+      "id": "tag-143",
+      "name": "划算"
+    },
+    {
+      "id": "tag-144",
+      "name": "出游"
+    },
+    {
+      "id": "tag-145",
+      "name": "观景"
+    },
+    {
+      "id": "tag-146",
+      "name": "省时"
+    },
+    {
+      "id": "tag-147",
+      "name": "怀旧"
+    },
+    {
+      "id": "tag-148",
+      "name": "空间大"
+    },
+    {
+      "id": "tag-149",
+      "name": "灵活"
+    },
+    {
+      "id": "tag-150",
+      "name": "低碳"
+    },
+    {
+      "id": "tag-151",
+      "name": "锻炼"
+    },
+    {
+      "id": "tag-152",
+      "name": "放松"
+    },
+    {
+      "id": "tag-153",
+      "name": "省力"
+    },
+    {
+      "id": "tag-154",
+      "name": "能装"
+    },
+    {
+      "id": "tag-155",
+      "name": "运动"
+    },
+    {
+      "id": "tag-156",
+      "name": "挑战"
+    },
+    {
+      "id": "tag-157",
+      "name": "轻松"
+    },
+    {
+      "id": "tag-158",
+      "name": "齐全"
+    },
+    {
+      "id": "tag-159",
+      "name": "新鲜"
+    },
+    {
+      "id": "tag-160",
+      "name": "囤货"
+    },
+    {
+      "id": "tag-161",
+      "name": "应急"
+    },
+    {
+      "id": "tag-162",
+      "name": "规律"
+    },
+    {
+      "id": "tag-163",
+      "name": "彻底"
+    },
+    {
+      "id": "tag-164",
+      "name": "装修后"
+    },
+    {
+      "id": "tag-165",
+      "name": "工具"
+    },
+    {
+      "id": "tag-166",
+      "name": "器械全"
+    },
+    {
+      "id": "tag-167",
+      "name": "基础"
+    },
+    {
+      "id": "tag-168",
+      "name": "全面"
+    },
+    {
+      "id": "tag-169",
+      "name": "安心"
+    },
+    {
+      "id": "tag-170",
+      "name": "解乏"
+    },
+    {
+      "id": "tag-171",
+      "name": "大片"
+    },
+    {
+      "id": "tag-172",
+      "name": "私密"
+    },
+    {
+      "id": "tag-173",
+      "name": "设备"
+    },
+    {
+      "id": "tag-174",
+      "name": "社交"
+    },
+    {
+      "id": "tag-175",
+      "name": "环境好"
+    }
+  ]
+}

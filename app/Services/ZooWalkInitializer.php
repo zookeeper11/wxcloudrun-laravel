@@ -10,8 +10,8 @@ use Illuminate\Support\Facades\DB;
  */
 class ZooWalkInitializer
 {
-    // v6：多渠道扩充徐东方圆5公里门店（腾讯地图/大众点评/百度百科/政府推荐），每店带商场字段
-    const CACHE_KEY = 'zoowalk.schema.ready.v6';
+    // v7：新增穿衣/配饰门店（服饰/珠宝/饰品/名表箱包），覆盖徐东方圆5公里主要商场
+    const CACHE_KEY = 'zoowalk.schema.ready.v7';
 
     /** 确保 12 张表存在且目录有种子数据（v3 新增常驻计划表） */
     public static function ensure()
