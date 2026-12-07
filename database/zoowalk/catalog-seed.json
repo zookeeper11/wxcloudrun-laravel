@@ -6178,6 +6178,975 @@
           }
         }
       ]
+    },
+    {
+      "id": "cocktail_classic",
+      "subcategory": "drink",
+      "name": "调酒·经典鸡尾酒",
+      "emoji": "🍸",
+      "time": "20:00",
+      "options": [
+        {
+          "id": "cocktail_classic-1",
+          "name": "莫吉托 Mojito",
+          "budgetCents": 2800,
+          "minutes": 10,
+          "emoji": "🍹",
+          "tag": "经典·朗姆",
+          "desc": "薄荷青柠，清爽夏日",
+          "mall": "",
+          "recipe": {
+            "ingredients": "白朗姆酒60ml、青柠汁15ml、糖浆25ml、薄荷叶10片、苏打水适量、碎冰",
+            "steps": [
+              "薄荷叶轻拍出香（勿捣碎），放入杯中，加青柠汁和糖浆。",
+              "倒入白朗姆酒，加碎冰至八分满搅匀。",
+              "补满苏打水，轻搅，用薄荷叶与青柠片装饰。"
+            ],
+            "tips": "薄荷只轻拍不捣碎，避免苦涩；碎冰要足才清爽。"
+          },
+          "visual": {
+            "glass": "🍹",
+            "from": "#c9f0c0",
+            "to": "#5fbf7f",
+            "garnish": "🌿",
+            "deco": "青柠"
+          }
+        },
+        {
+          "id": "cocktail_classic-2",
+          "name": "玛格丽特 Margarita",
+          "budgetCents": 3200,
+          "minutes": 8,
+          "emoji": "🍸",
+          "tag": "经典·龙舌兰",
+          "desc": "盐边酸甜，墨西哥风情",
+          "mall": "",
+          "recipe": {
+            "ingredients": "龙舌兰50ml、君度橙酒30ml、青柠汁30ml、粗盐适量、冰块",
+            "steps": [
+              "用青柠片擦湿杯口，倒扣在粗盐中蘸出盐边。",
+              "龙舌兰、君度、青柠汁加冰倒入雪克壶摇匀。",
+              "过滤倒入盐边杯，青柠片装饰。"
+            ],
+            "tips": "盐边能提升龙舌兰香气；摇匀后需过滤去冰。"
+          },
+          "visual": {
+            "glass": "🍸",
+            "from": "#fbf0b8",
+            "to": "#e3c25e",
+            "garnish": "🧂",
+            "deco": "盐边"
+          }
+        },
+        {
+          "id": "cocktail_classic-3",
+          "name": "干马天尼 Dry Martini",
+          "budgetCents": 3800,
+          "minutes": 6,
+          "emoji": "🍸",
+          "tag": "经典·金酒",
+          "desc": "绅士之选，酒香纯粹",
+          "mall": "",
+          "recipe": {
+            "ingredients": "金酒60ml、干味美思30ml、绿橄榄或柠檬皮、冰块",
+            "steps": [
+              "调酒杯加冰，倒入金酒和干味美思。",
+              "用长匙搅匀至杯壁结霜，滤入冰镇鸡尾酒杯。",
+              "橄榄或柠檬皮装饰。"
+            ],
+            "tips": "味美思越少越\"干\"；酒杯务必冰镇。"
+          },
+          "visual": {
+            "glass": "🍸",
+            "from": "#f5efd0",
+            "to": "#d8cf9a",
+            "garnish": "🫒",
+            "deco": "橄榄"
+          }
+        },
+        {
+          "id": "cocktail_classic-4",
+          "name": "长岛冰茶 Long Island Iced Tea",
+          "budgetCents": 4200,
+          "minutes": 10,
+          "emoji": "🍹",
+          "tag": "经典·烈酒",
+          "desc": "五种基酒，后劲十足",
+          "mall": "",
+          "recipe": {
+            "ingredients": "伏特加20ml、金酒20ml、白朗姆20ml、龙舌兰20ml、君度20ml、柠檬汁30ml、糖浆10ml、可乐适量、冰块",
+            "steps": [
+              "除可乐外所有材料加冰倒入雪克壶摇匀。",
+              "滤入装满冰的高球杯。",
+              "倒入可乐至九分满，柠檬片装饰。"
+            ],
+            "tips": "名为\"茶\"实则高酒精，饮后勿驾车；可乐最后加保持气泡。"
+          },
+          "visual": {
+            "glass": "🍹",
+            "from": "#e0a45e",
+            "to": "#9c5320",
+            "garnish": "🍋",
+            "deco": "柠檬"
+          }
+        },
+        {
+          "id": "cocktail_classic-5",
+          "name": "内格罗尼 Negroni",
+          "budgetCents": 3600,
+          "minutes": 6,
+          "emoji": "🥃",
+          "tag": "经典·金酒",
+          "desc": "苦甜平衡，意式餐前酒",
+          "mall": "",
+          "recipe": {
+            "ingredients": "金酒30ml、金巴利30ml、甜红味美思30ml、橙片、冰块",
+            "steps": [
+              "古典杯加冰，倒入金酒、金巴利和红味美思。",
+              "轻搅至酒液冰凉，橙皮装饰。"
+            ],
+            "tips": "三种酒等量即可；橙皮挤油增香。"
+          },
+          "visual": {
+            "glass": "🥃",
+            "from": "#f07a5c",
+            "to": "#b32b2b",
+            "garnish": "🍊",
+            "deco": "橙片"
+          }
+        },
+        {
+          "id": "cocktail_classic-6",
+          "name": "大都会 Cosmopolitan",
+          "budgetCents": 3400,
+          "minutes": 8,
+          "emoji": "🍸",
+          "tag": "经典·伏特加",
+          "desc": "粉红佳人，果香微酸",
+          "mall": "",
+          "recipe": {
+            "ingredients": "伏特加50ml、君度20ml、蔓越莓汁30ml、青柠汁30ml、橙皮、冰块",
+            "steps": [
+              "所有材料加冰倒入雪克壶充分摇匀。",
+              "过滤倒入冰镇的浅碟香槟杯。",
+              "橙皮挤香放入杯中装饰。"
+            ],
+            "tips": "蔓越莓汁决定粉色泽；杯子需冰镇。"
+          },
+          "visual": {
+            "glass": "🍸",
+            "from": "#f9b8cf",
+            "to": "#d94f7a",
+            "garnish": "🍊",
+            "deco": "橙皮"
+          }
+        },
+        {
+          "id": "cocktail_classic-7",
+          "name": "血腥玛丽 Bloody Mary",
+          "budgetCents": 3000,
+          "minutes": 8,
+          "emoji": "🍹",
+          "tag": "经典·伏特加",
+          "desc": "咸辣番茄，早午餐伴侣",
+          "mall": "",
+          "recipe": {
+            "ingredients": "伏特加45ml、番茄汁90ml、柠檬汁15ml、伍斯特沙司2滴、塔巴斯科辣酱2滴、盐与黑胡椒少许、芹菜段、冰块",
+            "steps": [
+              "杯中加冰，依次倒入伏特加、番茄汁、柠檬汁。",
+              "加伍斯特沙司、辣酱、盐和胡椒搅匀。",
+              "芹菜段与柠檬片装饰。"
+            ],
+            "tips": "辣度按口味调整；直调法不需摇壶。"
+          },
+          "visual": {
+            "glass": "🍹",
+            "from": "#f47a6a",
+            "to": "#c0281e",
+            "garnish": "🥬",
+            "deco": "芹菜"
+          }
+        },
+        {
+          "id": "cocktail_classic-8",
+          "name": "龙舌兰日出 Tequila Sunrise",
+          "budgetCents": 3200,
+          "minutes": 8,
+          "emoji": "🍹",
+          "tag": "经典·龙舌兰",
+          "desc": "渐变日出，颜值担当",
+          "mall": "",
+          "recipe": {
+            "ingredients": "龙舌兰50ml、鲜橙汁120ml、石榴糖浆15ml、橙片、冰块",
+            "steps": [
+              "高球杯加冰，倒入橙汁和龙舌兰搅匀。",
+              "沿杯壁缓缓倒入石榴糖浆，让其自然沉底形成渐变。",
+              "橙片薄荷叶装饰。"
+            ],
+            "tips": "石榴糖浆最后倒、勿搅拌，才有日出分层。"
+          },
+          "visual": {
+            "glass": "🍹",
+            "from": "#ffc247",
+            "to": "#e8452f",
+            "garnish": "🍊",
+            "deco": "橙片"
+          }
+        },
+        {
+          "id": "cocktail_classic-9",
+          "name": "金汤力 Gin & Tonic",
+          "budgetCents": 2800,
+          "minutes": 5,
+          "emoji": "🍹",
+          "tag": "经典·金酒",
+          "desc": "清爽气泡，杜松柑橘",
+          "mall": "",
+          "recipe": {
+            "ingredients": "金酒45ml、汤力水120ml、青柠角、冰块",
+            "steps": [
+              "高球杯装满冰，倒入金酒。",
+              "缓缓注入冰镇汤力水，轻搅。",
+              "青柠角挤汁装饰。"
+            ],
+            "tips": "汤力水要冰镇现开；轻搅保气泡。"
+          },
+          "visual": {
+            "glass": "🍹",
+            "from": "#f2edcf",
+            "to": "#c8c99e",
+            "garnish": "🍋",
+            "deco": "青柠"
+          }
+        },
+        {
+          "id": "cocktail_classic-10",
+          "name": "白俄罗斯 White Russian",
+          "budgetCents": 3200,
+          "minutes": 6,
+          "emoji": "🥃",
+          "tag": "经典·伏特加",
+          "desc": "奶香咖啡，柔滑分层",
+          "mall": "",
+          "recipe": {
+            "ingredients": "伏特加40ml、咖啡利口酒25ml、鲜奶油15ml、冰块",
+            "steps": [
+              "古典杯加冰，倒入咖啡利口酒和伏特加搅匀。",
+              "鲜奶油沿匙背缓缓浮在最上层。"
+            ],
+            "tips": "奶油浮面形成分层；饮用前再搅拌。"
+          },
+          "visual": {
+            "glass": "🥃",
+            "from": "#e8d5b8",
+            "to": "#9c744a",
+            "garnish": "☕",
+            "deco": "奶浮"
+          }
+        },
+        {
+          "id": "cocktail_classic-11",
+          "name": "黑俄罗斯 Black Russian",
+          "budgetCents": 3000,
+          "minutes": 5,
+          "emoji": "🥃",
+          "tag": "经典·伏特加",
+          "desc": "极简两料，咖啡醇香",
+          "mall": "",
+          "recipe": {
+            "ingredients": "伏特加50ml、咖啡利口酒20ml、冰块",
+            "steps": [
+              "古典杯加冰，倒入伏特加和咖啡利口酒。",
+              "轻搅即可。"
+            ],
+            "tips": "只需两种材料，冰要足。"
+          },
+          "visual": {
+            "glass": "🥃",
+            "from": "#8a5a34",
+            "to": "#3d2413",
+            "garnish": "☕",
+            "deco": "咖啡"
+          }
+        },
+        {
+          "id": "cocktail_classic-12",
+          "name": "曼哈顿 Manhattan",
+          "budgetCents": 3800,
+          "minutes": 7,
+          "emoji": "🍸",
+          "tag": "经典·威士忌",
+          "desc": "醇厚微苦，经典美式",
+          "mall": "",
+          "recipe": {
+            "ingredients": "波本威士忌70ml、红味美思30ml、安哥拉苦精2滴、红樱桃、橙皮、冰块",
+            "steps": [
+              "调酒杯加冰，倒入威士忌、味美思和苦精。",
+              "搅匀滤入冰镇鸡尾酒杯。",
+              "樱桃与橙皮装饰。"
+            ],
+            "tips": "用黑麦威士忌更传统；苦精不可或缺。"
+          },
+          "visual": {
+            "glass": "🍸",
+            "from": "#d4674a",
+            "to": "#8e2f20",
+            "garnish": "🍒",
+            "deco": "樱桃"
+          }
+        },
+        {
+          "id": "cocktail_classic-13",
+          "name": "威士忌酸 Whisky Sour",
+          "budgetCents": 3600,
+          "minutes": 10,
+          "emoji": "🥃",
+          "tag": "经典·威士忌",
+          "desc": "酸甜绵密，泡沫细腻",
+          "mall": "",
+          "recipe": {
+            "ingredients": "波本威士忌50ml、柠檬汁30ml、糖浆20ml、蛋清15ml、柠檬皮、樱桃、冰块",
+            "steps": [
+              "所有材料不加冰先干摇发泡。",
+              "再加冰摇匀，滤入威士忌杯。",
+              "柠檬皮与樱桃装饰。"
+            ],
+            "tips": "干摇再湿摇，泡沫才绵密；介意蛋清可省略。"
+          },
+          "visual": {
+            "glass": "🥃",
+            "from": "#f0c46a",
+            "to": "#c18230",
+            "garnish": "🍋",
+            "deco": "柠檬"
+          }
+        },
+        {
+          "id": "cocktail_classic-14",
+          "name": "边车 Sidecar",
+          "budgetCents": 3600,
+          "minutes": 8,
+          "emoji": "🍸",
+          "tag": "经典·白兰地",
+          "desc": "干邑柑橘，优雅复古",
+          "mall": "",
+          "recipe": {
+            "ingredients": "干邑白兰地60ml、君度30ml、柠檬汁30ml、橙皮、冰块",
+            "steps": [
+              "所有材料加冰摇匀。",
+              "过滤倒入冰镇浅碟杯，橙皮装饰。"
+            ],
+            "tips": "可用橙味利口酒替代君度； cocktail 需冰镇。"
+          },
+          "visual": {
+            "glass": "🍸",
+            "from": "#f2c964",
+            "to": "#d29422",
+            "garnish": "🍊",
+            "deco": "橙皮"
+          }
+        },
+        {
+          "id": "cocktail_classic-15",
+          "name": "戴吉利 Daiquiri",
+          "budgetCents": 3000,
+          "minutes": 7,
+          "emoji": "🍸",
+          "tag": "经典·朗姆",
+          "desc": "三料经典，酸甜平衡",
+          "mall": "",
+          "recipe": {
+            "ingredients": "白朗姆酒45ml、糖浆15ml、青柠汁25ml、冰块",
+            "steps": [
+              "所有材料加冰摇匀。",
+              "过滤倒入冰镇鸡尾酒杯。"
+            ],
+            "tips": "海明威最爱；青柠现榨风味最佳。"
+          },
+          "visual": {
+            "glass": "🍸",
+            "from": "#f5f0d8",
+            "to": "#dce0a8",
+            "garnish": "🍋",
+            "deco": "青柠"
+          }
+        },
+        {
+          "id": "cocktail_classic-16",
+          "name": "卡匹林纳 Caipirinha",
+          "budgetCents": 3000,
+          "minutes": 8,
+          "emoji": "🥃",
+          "tag": "经典·巴西",
+          "desc": "巴西国饮，青柠酸甜",
+          "mall": "",
+          "recipe": {
+            "ingredients": "卡莎萨朗姆60ml、青柠1个、白糖2勺、碎冰",
+            "steps": [
+              "青柠去蒂切块，与糖一起在杯中轻捣出汁。",
+              "加碎冰，倒入卡莎萨搅匀。",
+              "青柠片装饰。"
+            ],
+            "tips": "青 lime 带皮捣压才香；用伏特加替代即为 Caipiroska。"
+          },
+          "visual": {
+            "glass": "🥃",
+            "from": "#d9f0a8",
+            "to": "#88b84a",
+            "garnish": "🍋",
+            "deco": "青柠"
+          }
+        },
+        {
+          "id": "cocktail_classic-17",
+          "name": "B-52 轰炸机",
+          "budgetCents": 3200,
+          "minutes": 6,
+          "emoji": "🥃",
+          "tag": "经典·分层",
+          "desc": "三层分层，烈焰效果",
+          "mall": "",
+          "recipe": {
+            "ingredients": "咖啡利口酒20ml、百利甜20ml、伏特加20ml",
+            "steps": [
+              "按密度依次沿匙背缓慢倒入烈酒杯：咖啡利口酒→百利甜→伏特加。",
+              "形成清晰三层即可。"
+            ],
+            "tips": "顺序不能错；顶部伏特加可点燃（注意安全）。"
+          },
+          "visual": {
+            "glass": "🥃",
+            "from": "#6b4423",
+            "to": "#e8c86a",
+            "garnish": "🔥",
+            "deco": "三层"
+          }
+        },
+        {
+          "id": "cocktail_classic-18",
+          "name": "红粉佳人 Pink Lady",
+          "budgetCents": 3200,
+          "minutes": 10,
+          "emoji": "🍸",
+          "tag": "经典·金酒",
+          "desc": "粉嫩泡沫，酸甜柔美",
+          "mall": "",
+          "recipe": {
+            "ingredients": "金酒45ml、柠檬汁15ml、石榴糖浆15ml、蛋清15ml、红樱桃、冰块",
+            "steps": [
+              "所有材料加冰摇匀至起泡。",
+              "过滤倒入鸡尾酒杯，樱桃装饰。"
+            ],
+            "tips": "摇匀力度要够，泡沫才细腻。"
+          },
+          "visual": {
+            "glass": "🍸",
+            "from": "#f9c4d2",
+            "to": "#e0698f",
+            "garnish": "🍒",
+            "deco": "樱桃"
+          }
+        },
+        {
+          "id": "cocktail_classic-19",
+          "name": "绿色蚱蜢 Grasshopper",
+          "budgetCents": 3200,
+          "minutes": 8,
+          "emoji": "🍸",
+          "tag": "经典·甜酒",
+          "desc": "薄荷奶油，甜品鸡尾酒",
+          "mall": "",
+          "recipe": {
+            "ingredients": "可可甜酒30ml、薄荷甜酒30ml、鲜奶油30ml、冰块",
+            "steps": [
+              "所有材料加冰充分摇匀。",
+              "过滤倒入冰镇鸡尾酒杯。"
+            ],
+            "tips": "三种材料等量；冷藏饮用更佳。"
+          },
+          "visual": {
+            "glass": "🍸",
+            "from": "#bfe8c8",
+            "to": "#5fae7a",
+            "garnish": "🌿",
+            "deco": "薄荷"
+          }
+        },
+        {
+          "id": "cocktail_classic-20",
+          "name": "法国75 French 75",
+          "budgetCents": 3600,
+          "minutes": 8,
+          "emoji": "🍾",
+          "tag": "经典·香槟",
+          "desc": "气泡优雅，法式风情",
+          "mall": "",
+          "recipe": {
+            "ingredients": "金酒30ml、柠檬汁15ml、糖浆10ml、香槟60ml、柠檬皮、冰块",
+            "steps": [
+              "金酒、柠檬汁、糖浆加冰摇匀，滤入香槟笛杯。",
+              "缓缓注入冰镇香槟，轻搅。",
+              "柠檬皮装饰。"
+            ],
+            "tips": "香槟要冰镇；类似鸡尾酒后劲强劲。"
+          },
+          "visual": {
+            "glass": "🍾",
+            "from": "#f7e7a8",
+            "to": "#e8c25a",
+            "garnish": "🍋",
+            "deco": "柠檬"
+          }
+        },
+        {
+          "id": "cocktail_classic-21",
+          "name": "新加坡司令 Singapore Sling",
+          "budgetCents": 3800,
+          "minutes": 10,
+          "emoji": "🍹",
+          "tag": "经典·金酒",
+          "desc": "果香复杂，南洋风味",
+          "mall": "",
+          "recipe": {
+            "ingredients": "金酒40ml、樱桃白兰地15ml、君度10ml、柠檬汁25ml、菠萝汁40ml、石榴糖浆10ml、苏打水适量、冰块",
+            "steps": [
+              "除苏打水外所有材料加冰摇匀。",
+              "滤入高球杯，补苏打水。",
+              "菠萝片与樱桃装饰。"
+            ],
+            "tips": "配方较多，比例可按口味微调。"
+          },
+          "visual": {
+            "glass": "🍹",
+            "from": "#f6a878",
+            "to": "#d8503c",
+            "garnish": "🍍",
+            "deco": "菠萝"
+          }
+        }
+      ]
+    },
+    {
+      "id": "cocktail_long",
+      "subcategory": "drink",
+      "name": "调酒·长饮清爽",
+      "emoji": "🍹",
+      "time": "20:00",
+      "options": [
+        {
+          "id": "cocktail_long-1",
+          "name": "椰林飘香 Pina Colada",
+          "budgetCents": 3400,
+          "minutes": 10,
+          "emoji": "🍹",
+          "tag": "长饮·热带",
+          "desc": "椰香菠萝，度假味道",
+          "mall": "",
+          "recipe": {
+            "ingredients": "白朗姆酒30ml、椰奶30ml、菠萝汁90ml、碎冰、菠萝片、樱桃",
+            "steps": [
+              "所有材料加碎冰放入搅拌机打至顺滑。",
+              "倒入高球杯，菠萝片与樱桃装饰。"
+            ],
+            "tips": "用椰浆代替椰奶更浓稠；可做成冰沙口感。"
+          },
+          "visual": {
+            "glass": "🍹",
+            "from": "#fbf4dc",
+            "to": "#e6d9a8",
+            "garnish": "🍍",
+            "deco": "菠萝"
+          }
+        },
+        {
+          "id": "cocktail_long-2",
+          "name": "自由古巴 Cuba Libre",
+          "budgetCents": 2800,
+          "minutes": 6,
+          "emoji": "🍹",
+          "tag": "长饮·朗姆",
+          "desc": "可乐青柠，简单爽快",
+          "mall": "",
+          "recipe": {
+            "ingredients": "白朗姆酒50ml、可乐120ml、青柠角、冰块",
+            "steps": [
+              "高球杯加冰，倒入朗姆酒。",
+              "注入可乐，挤入青柠汁装饰。"
+            ],
+            "tips": "可乐现开气泡足；朗姆与可乐经典搭配。"
+          },
+          "visual": {
+            "glass": "🍹",
+            "from": "#c98a5a",
+            "to": "#7a3c1c",
+            "garnish": "🍋",
+            "deco": "青柠"
+          }
+        },
+        {
+          "id": "cocktail_long-3",
+          "name": "金菲士 Gin Fizz",
+          "budgetCents": 3000,
+          "minutes": 8,
+          "emoji": "🍹",
+          "tag": "长饮·金酒",
+          "desc": "清爽气泡，柠檬芬芳",
+          "mall": "",
+          "recipe": {
+            "ingredients": "金酒45ml、糖浆10ml、柠檬汁30ml、苏打水80ml、柠檬片、冰块",
+            "steps": [
+              "金酒、糖浆、柠檬汁加冰摇匀。",
+              "滤入高球杯，补苏打水，柠檬片装饰。"
+            ],
+            "tips": "加蛋清即成皇家菲士，泡沫更绵。"
+          },
+          "visual": {
+            "glass": "🍹",
+            "from": "#f3edd0",
+            "to": "#d0d0a0",
+            "garnish": "🍋",
+            "deco": "柠檬"
+          }
+        },
+        {
+          "id": "cocktail_long-4",
+          "name": "汤姆柯林斯 Tom Collins",
+          "budgetCents": 3000,
+          "minutes": 8,
+          "emoji": "🍹",
+          "tag": "长饮·金酒",
+          "desc": "酸甜气泡，清爽长饮",
+          "mall": "",
+          "recipe": {
+            "ingredients": "金酒45ml、柠檬汁30ml、糖浆15ml、苏打水100ml、柠檬片、冰块",
+            "steps": [
+              "金酒、柠檬汁、糖浆加冰摇匀滤入高球杯。",
+              "补满苏打水，柠檬片装饰。"
+            ],
+            "tips": "用旧汤姆金酒风味更经典。"
+          },
+          "visual": {
+            "glass": "🍹",
+            "from": "#f0ecc8",
+            "to": "#c6cb98",
+            "garnish": "🍋",
+            "deco": "柠檬"
+          }
+        },
+        {
+          "id": "cocktail_long-5",
+          "name": "黑暗风暴 Dark & Stormy",
+          "budgetCents": 3000,
+          "minutes": 6,
+          "emoji": "🍹",
+          "tag": "长饮·朗姆",
+          "desc": "姜味辛辣，海上风暴",
+          "mall": "",
+          "recipe": {
+            "ingredients": "黑朗姆酒60ml、姜汁啤酒100ml、青柠角、冰块",
+            "steps": [
+              "高球杯加冰，倒入黑朗姆。",
+              "注入姜汁啤酒，青柠角装饰。"
+            ],
+            "tips": "姜汁啤酒是关键，勿用姜汁汽水替代。"
+          },
+          "visual": {
+            "glass": "🍹",
+            "from": "#a9763c",
+            "to": "#4a2a12",
+            "garnish": "🍋",
+            "deco": "青柠"
+          }
+        },
+        {
+          "id": "cocktail_long-6",
+          "name": "蓝色夏威夷 Blue Hawaii",
+          "budgetCents": 3400,
+          "minutes": 10,
+          "emoji": "🍹",
+          "tag": "长饮·热带",
+          "desc": "湛蓝渐变，海岛风情",
+          "mall": "",
+          "recipe": {
+            "ingredients": "白朗姆酒40ml、蓝橙力口酒20ml、菠萝汁80ml、椰奶20ml、碎冰、菠萝片",
+            "steps": [
+              "所有材料加碎冰摇匀。",
+              "倒入高球杯，菠萝片与樱桃装饰。"
+            ],
+            "tips": "蓝橙酒决定颜色；分层倒入效果更佳。"
+          },
+          "visual": {
+            "glass": "🍹",
+            "from": "#7fd8f0",
+            "to": "#2a7fc8",
+            "garnish": "🍍",
+            "deco": "菠萝"
+          }
+        },
+        {
+          "id": "cocktail_long-7",
+          "name": "哈维撞墙 Harvey Wallbanger",
+          "budgetCents": 3200,
+          "minutes": 8,
+          "emoji": "🍹",
+          "tag": "长饮·伏特加",
+          "desc": "橙香漂浮，经典长饮",
+          "mall": "",
+          "recipe": {
+            "ingredients": "伏特加45ml、橙汁90ml、加里亚诺15ml、橙片樱桃、冰块",
+            "steps": [
+              "高球杯加冰，倒入伏特加和橙汁搅匀。",
+              "缓缓倒入加里亚诺浮在上层，橙片樱桃装饰。"
+            ],
+            "tips": "加里亚诺要漂浮不搅入。"
+          },
+          "visual": {
+            "glass": "🍹",
+            "from": "#f7b84a",
+            "to": "#e0801c",
+            "garnish": "🍊",
+            "deco": "橙片"
+          }
+        },
+        {
+          "id": "cocktail_long-8",
+          "name": "漂浮椰香 Pina Colada Float",
+          "budgetCents": 3600,
+          "minutes": 10,
+          "emoji": "🥥",
+          "tag": "长饮·热带",
+          "desc": "椰奶浮顶，双重口感",
+          "mall": "",
+          "recipe": {
+            "ingredients": "白朗姆酒40ml、菠萝汁80ml、椰奶30ml、碎冰、菠萝片",
+            "steps": [
+              "朗姆酒与菠萝汁加冰摇匀倒入杯中。",
+              "椰奶沿匙背缓缓浮在上层。",
+              "菠萝片装饰。"
+            ],
+            "tips": "椰奶浮面形成分层，饮前搅匀。"
+          },
+          "visual": {
+            "glass": "🥥",
+            "from": "#fbf6e4",
+            "to": "#e0d2a8",
+            "garnish": "🍍",
+            "deco": "椰香"
+          }
+        }
+      ]
+    },
+    {
+      "id": "cocktail_virgin",
+      "subcategory": "drink",
+      "name": "调酒·无酒精",
+      "emoji": "🍋",
+      "time": "15:00",
+      "options": [
+        {
+          "id": "cocktail_virgin-1",
+          "name": "无酒精莫吉托 Virgin Mojito",
+          "budgetCents": 1800,
+          "minutes": 8,
+          "emoji": "🍹",
+          "tag": "无酒精·清爽",
+          "desc": "零酒精薄荷青柠",
+          "mall": "",
+          "recipe": {
+            "ingredients": "薄荷叶10片、青柠汁20ml、糖浆20ml、苏打水适量、碎冰",
+            "steps": [
+              "薄荷轻拍入杯，加青柠汁和糖浆。",
+              "加碎冰，补满苏打水搅匀。",
+              "薄荷与青柠装饰。"
+            ],
+            "tips": "不含酒精，适合开车与儿童；薄荷勿捣碎。"
+          },
+          "visual": {
+            "glass": "🍹",
+            "from": "#cdf0c4",
+            "to": "#6cc084",
+            "garnish": "🌿",
+            "deco": "薄荷"
+          }
+        },
+        {
+          "id": "cocktail_virgin-2",
+          "name": "无酒精玛格丽特 Virgin Margarita",
+          "budgetCents": 1800,
+          "minutes": 7,
+          "emoji": "🍸",
+          "tag": "无酒精·酸甜",
+          "desc": "盐边青柠，清爽无酒精",
+          "mall": "",
+          "recipe": {
+            "ingredients": "青柠汁40ml、橙味糖浆20ml、苏打水适量、粗盐、冰块",
+            "steps": [
+              "杯口用青柠擦湿蘸盐边。",
+              "青柠汁与橙味糖浆加冰摇匀，滤入杯中。",
+              "补少许苏打水，青柠片装饰。"
+            ],
+            "tips": "用橙味糖浆替代君度，保留风味无酒精。"
+          },
+          "visual": {
+            "glass": "🍸",
+            "from": "#fbefb4",
+            "to": "#e3ca62",
+            "garnish": "🧂",
+            "deco": "盐边"
+          }
+        },
+        {
+          "id": "cocktail_virgin-3",
+          "name": "经典柠檬汽水 Classic Lemonade",
+          "budgetCents": 1200,
+          "minutes": 6,
+          "emoji": "🍋",
+          "tag": "无酒精·气泡",
+          "desc": "青柠黄柠，解渴气泡",
+          "mall": "",
+          "recipe": {
+            "ingredients": "青柠1个、黄柠1个、糖浆30ml、苏打水适量、薄荷叶、冰块",
+            "steps": [
+              "青柠黄柠挤汁，加糖浆和冰摇匀。",
+              "倒入杯中补苏打水，柠檬片薄荷装饰。"
+            ],
+            "tips": "两种柠檬搭配层次更丰富；冰要足。"
+          },
+          "visual": {
+            "glass": "🍋",
+            "from": "#f9ed9e",
+            "to": "#e5c23e",
+            "garnish": "🌿",
+            "deco": "柠檬"
+          }
+        },
+        {
+          "id": "cocktail_virgin-4",
+          "name": "西瓜鸡尾酒 Watermelon Cooler",
+          "budgetCents": 1500,
+          "minutes": 8,
+          "emoji": "🍉",
+          "tag": "无酒精·果味",
+          "desc": "西瓜清甜，夏日解暑",
+          "mall": "",
+          "recipe": {
+            "ingredients": "西瓜200g、柠檬汁15ml、糖浆15ml、薄荷叶、冰块",
+            "steps": [
+              "西瓜去籽打成泥，过滤取汁。",
+              "加柠檬汁糖浆和冰摇匀。",
+              "薄荷装饰。"
+            ],
+            "tips": "西瓜汁现打现喝；可加少许盐水更清甜。"
+          },
+          "visual": {
+            "glass": "🍉",
+            "from": "#ffb3b8",
+            "to": "#e8455c",
+            "garnish": "🍉",
+            "deco": "西瓜"
+          }
+        },
+        {
+          "id": "cocktail_virgin-5",
+          "name": "水果宾治 Fruit Punch",
+          "budgetCents": 1600,
+          "minutes": 8,
+          "emoji": "🍍",
+          "tag": "无酒精·果味",
+          "desc": "混合果汁，缤纷果香",
+          "mall": "",
+          "recipe": {
+            "ingredients": "菠萝汁60ml、橙汁60ml、石榴糖浆10ml、苏打水适量、水果块、冰块",
+            "steps": [
+              "菠萝汁橙汁加冰摇匀倒入杯中。",
+              "补苏打水，加水果块装饰。"
+            ],
+            "tips": "可用任意时令水果点缀。"
+          },
+          "visual": {
+            "glass": "🍍",
+            "from": "#ffcf6e",
+            "to": "#ef7040",
+            "garnish": "🍊",
+            "deco": "水果"
+          }
+        },
+        {
+          "id": "cocktail_virgin-6",
+          "name": "草莓代基里 Strawberry Daiquiri",
+          "budgetCents": 1800,
+          "minutes": 9,
+          "emoji": "🍓",
+          "tag": "无酒精·果味",
+          "desc": "草莓酸甜，冰沙口感",
+          "mall": "",
+          "recipe": {
+            "ingredients": "草莓100g、青柠汁20ml、糖浆20ml、碎冰",
+            "steps": [
+              "草莓、青柠汁、糖浆加碎冰打成冰沙。",
+              "倒入杯中，草莓装饰。"
+            ],
+            "tips": "用冷冻草莓口感更绵密。"
+          },
+          "visual": {
+            "glass": "🍓",
+            "from": "#ffb0bd",
+            "to": "#d93a5c",
+            "garnish": "🍓",
+            "deco": "草莓"
+          }
+        },
+        {
+          "id": "cocktail_virgin-7",
+          "name": "蓝莓气泡 Blueberry Fizz",
+          "budgetCents": 1600,
+          "minutes": 7,
+          "emoji": "🫐",
+          "tag": "无酒精·气泡",
+          "desc": "蓝莓果香，气泡清爽",
+          "mall": "",
+          "recipe": {
+            "ingredients": "蓝莓50g、柠檬汁20ml、糖浆15ml、苏打水适量、冰块",
+            "steps": [
+              "蓝莓压出汁，加柠檬汁糖浆摇匀。",
+              "倒入杯中补苏打水，蓝莓装饰。"
+            ],
+            "tips": "蓝莓可提前冷冻，风味更浓。"
+          },
+          "visual": {
+            "glass": "🫐",
+            "from": "#b8a8e8",
+            "to": "#5a4a9c",
+            "garnish": "🫐",
+            "deco": "蓝莓"
+          }
+        },
+        {
+          "id": "cocktail_virgin-8",
+          "name": "椰香菠萝 Virgin Colada",
+          "budgetCents": 1800,
+          "minutes": 9,
+          "emoji": "🥥",
+          "tag": "无酒精·热带",
+          "desc": "椰奶菠萝，无酒精热带",
+          "mall": "",
+          "recipe": {
+            "ingredients": "椰奶30ml、菠萝汁90ml、碎冰、菠萝片、樱桃",
+            "steps": [
+              "椰奶与菠萝汁加碎冰打匀。",
+              "倒入杯中，菠萝片樱桃装饰。"
+            ],
+            "tips": "不含朗姆酒，浓郁椰香。"
+          },
+          "visual": {
+            "glass": "🥥",
+            "from": "#fbf4de",
+            "to": "#e2d5a4",
+            "garnish": "🍍",
+            "deco": "菠萝"
+          }
+        }
+      ]
     }
   ],
   "tags": [
