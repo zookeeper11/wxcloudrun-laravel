@@ -23,6 +23,7 @@ Route::put('/draft', 'ZooWalkController@putDraft');
 Route::put('/plans', 'ZooWalkController@putPlans');
 Route::put('/ratings', 'ZooWalkController@putRatings');
 Route::put('/places', 'ZooWalkController@putPlaces');
+Route::put('/routines', 'ZooWalkController@putRoutines');
 Route::get('/debug/headers', 'ZooWalkController@debugHeaders');
 
 // ---------- 账号 / 传音筒 / 日程响应 API ----------

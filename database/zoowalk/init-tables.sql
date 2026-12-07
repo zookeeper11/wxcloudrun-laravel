@@ -137,8 +137,21 @@ CREATE TABLE IF NOT EXISTS `zoowalk_responses` (
     KEY `idx_resp_client` (`client_id`, `updated_at`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci COMMENT='日程响应状态';
 
+-- 13. 常驻计划（老师课表 / 健身计划 / 吃药看病）
+CREATE TABLE IF NOT EXISTS `zoowalk_routines` (
+    `id`          VARCHAR(96)  NOT NULL COMMENT '计划 ID',
+    `client_id`   VARCHAR(64)  NOT NULL COMMENT '所属客户端',
+    `type`        VARCHAR(16)  NOT NULL DEFAULT 'class' COMMENT '类型：class/fitness/medical',
+    `title`       VARCHAR(128) NOT NULL DEFAULT '' COMMENT '计划名称',
+    `payload`     LONGTEXT     NOT NULL COMMENT '完整计划对象 JSON（含节次/科目/重复规则）',
+    `created_at`  BIGINT       NOT NULL COMMENT '创建时间戳（毫秒）',
+    `updated_at`  BIGINT       NOT NULL COMMENT '更新时间戳（毫秒）',
+    PRIMARY KEY (`id`),
+    KEY `idx_routines_client` (`client_id`, `type`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci COMMENT='常驻计划模板';
+
 -- ============================================================
 -- 执行完成后，可用以下命令核对：
---   SHOW TABLES;  -- 应显示 11 张表
+--   SHOW TABLES;  -- 应显示 12 张表
 --   SELECT COUNT(*) FROM zoowalk_catalog;
 -- ============================================================

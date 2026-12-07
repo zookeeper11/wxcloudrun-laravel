@@ -92,6 +92,10 @@ class ZooWalkController extends Controller
             'SELECT payload FROM zoowalk_places WHERE client_id = ? ORDER BY created_at DESC',
             [$clientId]
         );
+        $routineRows = DB::select(
+            'SELECT payload FROM zoowalk_routines WHERE client_id = ? ORDER BY updated_at DESC',
+            [$clientId]
+        );
 
         $catalog = null;
         if (count($catalogRows) > 0) {
@@ -117,6 +121,7 @@ class ZooWalkController extends Controller
             'plans'            => $this->parseList($planRows),
             'ratings'          => $ratings,
             'places'           => $this->parseList($placeRows),
+            'routines'         => $this->parseList($routineRows),
             'serverTime'       => $this->now(),
         ]);
     }
@@ -275,6 +280,46 @@ class ZooWalkController extends Controller
                         substr((string) (isset($place['name']) ? $place['name'] : ''), 0, 128),
                         $payload,
                         (int) (isset($place['createdAt']) ? $place['createdAt'] : $now),
+                        $now,
+                    ]
+                );
+            }
+        });
+        return $this->ok(['count' => count($raw), 'updatedAt' => $now]);
+    }
+
+    /** PUT /api/routines —— 常驻计划整体覆盖（事务） */
+    public function putRoutines(Request $request)
+    {
+        $clientId = $this->clientIdOf($request);
+        if ($clientId === null) {
+            return $this->fail(400, 'INVALID_CLIENT', '客户端标识无效');
+        }
+        $raw = $request->input('routines');
+        if (!is_array($raw) || strlen(json_encode($raw)) > self::MAX_PAYLOAD) {
+            return $this->fail(400, 'INVALID_PAYLOAD', '常驻计划内容无效或过大');
+        }
+        $now = $this->now();
+        DB::transaction(function () use ($clientId, $raw, $now) {
+            DB::delete('DELETE FROM zoowalk_routines WHERE client_id = ?', [$clientId]);
+            foreach ($raw as $routine) {
+                if (!is_array($routine)) {
+                    continue;
+                }
+                $payload = $this->payloadOf($routine);
+                if ($payload === null) {
+                    throw new \InvalidArgumentException('常驻计划内容无效');
+                }
+                DB::insert(
+                    'INSERT INTO zoowalk_routines (id, client_id, type, title, payload, created_at, updated_at)
+                     VALUES (?, ?, ?, ?, ?, ?, ?)',
+                    [
+                        substr((string) (isset($routine['id']) ? $routine['id'] : ''), 0, 96),
+                        $clientId,
+                        substr((string) (isset($routine['type']) ? $routine['type'] : 'class'), 0, 16),
+                        substr((string) (isset($routine['title']) ? $routine['title'] : ''), 0, 128),
+                        $payload,
+                        (int) (isset($routine['createdAt']) ? $routine['createdAt'] : $now),
                         $now,
                     ]
                 );
