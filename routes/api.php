@@ -24,3 +24,17 @@ Route::put('/plans', 'ZooWalkController@putPlans');
 Route::put('/ratings', 'ZooWalkController@putRatings');
 Route::put('/places', 'ZooWalkController@putPlaces');
 Route::get('/debug/headers', 'ZooWalkController@debugHeaders');
+
+// ---------- 账号 / 传音筒 / 日程响应 API ----------
+Route::post('/user/register', 'SocialController@register');
+Route::get('/user/profile', 'SocialController@profile');
+Route::get('/user/search', 'SocialController@searchUser');
+Route::get('/groups', 'SocialController@listGroups');
+Route::post('/groups', 'SocialController@createGroup');
+Route::get('/groups/{id}/members', 'SocialController@listMembers');
+Route::post('/groups/{id}/members', 'SocialController@addMember');
+Route::delete('/groups/{id}/members/{memberId}', 'SocialController@removeMember');
+Route::post('/pushes', 'SocialController@createPush');
+Route::get('/pushes', 'SocialController@listPushes');
+Route::get('/pushes/{id}', 'SocialController@getPush');
+Route::post('/pushes/{id}/response', 'SocialController@respond');

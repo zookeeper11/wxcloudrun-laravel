@@ -10,9 +10,9 @@ use Illuminate\Support\Facades\DB;
  */
 class ZooWalkInitializer
 {
-    const CACHE_KEY = 'zoowalk.schema.ready.v1';
+    const CACHE_KEY = 'zoowalk.schema.ready.v2';
 
-    /** 确保 6 张表存在且目录有种子数据 */
+    /** 确保 11 张表存在且目录有种子数据（v2 新增账号/分组/推送/响应表） */
     public static function ensure()
     {
         // 进程内缓存：一次请求内不重复检测
@@ -36,7 +36,7 @@ class ZooWalkInitializer
         $localDone = true;
     }
 
-    /** 用 CREATE TABLE IF NOT EXISTS 建 6 张表（兼容已有表） */
+    /** 用 CREATE TABLE IF NOT EXISTS 建 11 张表（兼容已有表） */
     private static function createTables()
     {
         $sqlFile = database_path('zoowalk/init-tables.sql');
