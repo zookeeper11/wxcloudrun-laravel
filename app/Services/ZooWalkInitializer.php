@@ -10,7 +10,8 @@ use Illuminate\Support\Facades\DB;
  */
 class ZooWalkInitializer
 {
-    const CACHE_KEY = 'zoowalk.schema.ready.v3';
+    // v4：导入武汉君临国际(徐东)周边餐饮菜单，强制刷新默认目录种子
+    const CACHE_KEY = 'zoowalk.schema.ready.v4';
 
     /** 确保 12 张表存在且目录有种子数据（v3 新增常驻计划表） */
     public static function ensure()
@@ -55,13 +56,9 @@ class ZooWalkInitializer
         }
     }
 
-    /** 目录为空时导入种子 JSON */
+    /** 导入/刷新默认目录种子 JSON（v4：每次缓存 key 升级时强制覆盖一次） */
     private static function seedCatalog()
     {
-        $row = DB::select('SELECT COUNT(*) AS cnt FROM zoowalk_catalog WHERE scope_key = ?', ['default']);
-        if (count($row) > 0 && (int) $row[0]->cnt > 0) {
-            return;
-        }
         $seedFile = database_path('zoowalk/catalog-seed.json');
         if (!is_file($seedFile)) {
             return;
