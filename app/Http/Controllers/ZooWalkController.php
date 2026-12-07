@@ -11,6 +11,7 @@ use Illuminate\Support\Facades\DB;
  * 用户身份：优先取云托管网关注入的 X-WX-OPENID（微信保证可信、免登录）；
  *           公网域名调用时回退 X-Client-Id，保持兼容。
  * 管理员：  口令只在服务端校验，通过后下发 HMAC 短期令牌；写目录时校验令牌。
+ *           当前为全局只读模式：ADMIN_EDIT_ENABLED=false 时禁止一切管理员登录与目录写入。
  * 数据库：  使用云托管 MySQL，连接参数来自环境变量
  *           MYSQL_ADDRESS / MYSQL_USERNAME / MYSQL_PASSWORD / MYSQL_DATABASE。
  */
@@ -19,6 +20,11 @@ class ZooWalkController extends Controller
     const MAX_PAYLOAD = 6 * 1024 * 1024; // 6 MB
     const DEFAULT_SCOPE = 'default';
     const TOKEN_TTL = 2592000; // 30 天（秒）
+
+    // ===== 全局只读开关（与前端 utils/admin.js 保持一致）=====
+    // false：禁止管理员登录、禁止写目录，任何令牌/口令都无法解锁编辑功能。
+    // true ：恢复原管理员机制。改这一处即可，无需改动其他接口。
+    const ADMIN_EDIT_ENABLED = false;
 
     // ============ 8 个接口 ============
 
@@ -37,6 +43,10 @@ class ZooWalkController extends Controller
     /** POST /api/admin/login */
     public function adminLogin(Request $request)
     {
+        // 全局只读模式：直接拒绝登录，任何口令都无法换取管理员令牌。
+        if (!self::ADMIN_EDIT_ENABLED) {
+            return $this->fail(403, 'EDIT_DISABLED', '当前为只读模式，编辑功能已关闭');
+        }
         // 优先读云托管环境变量；未配置时使用内置兜底值，保证管理员功能开箱可用。
         $key = (string) env('ZOOWALK_ADMIN_KEY', 'zdvgzxvfHJSFDGSDcbbcawerf');
         $password = (string) env('ZOOWALK_ADMIN_PASSWORD', 'rsktorp6841');
@@ -316,6 +326,10 @@ class ZooWalkController extends Controller
 
     private function requireAdmin(Request $request)
     {
+        // 全局只读模式：所有写目录操作统一拒绝，令牌/口令均无法绕过。
+        if (!self::ADMIN_EDIT_ENABLED) {
+            return $this->fail(403, 'EDIT_DISABLED', '当前为只读模式，目录不可修改');
+        }
         $key = (string) env('ZOOWALK_ADMIN_KEY', 'zdvgzxvfHJSFDGSDcbbcawerf');
         if ($key === '') {
             return $this->fail(503, 'ADMIN_NOT_CONFIGURED', '服务端未配置 ZOOWALK_ADMIN_KEY');
