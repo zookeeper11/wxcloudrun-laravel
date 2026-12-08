@@ -26,6 +26,10 @@ Route::put('/places', 'ZooWalkController@putPlaces');
 Route::put('/routines', 'ZooWalkController@putRoutines');
 Route::get('/debug/headers', 'ZooWalkController@debugHeaders');
 
+// ---------- 天阙山 · 问鼎录 · 天梯榜 ----------
+Route::get('/rank', 'GameController@index');
+Route::post('/rank', 'GameController@report');
+
 // ---------- 账号 / 传音筒 / 日程响应 API ----------
 Route::post('/user/register', 'SocialController@register');
 Route::get('/user/profile', 'SocialController@profile');
